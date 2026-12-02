@@ -1,0 +1,1 @@
+${content=__content__}__art_styles_builder_00b_master_part_color_light_lines__

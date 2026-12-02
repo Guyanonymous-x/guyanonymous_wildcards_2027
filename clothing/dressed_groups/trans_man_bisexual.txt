@@ -1,0 +1,4 @@
+a person. __trans_body_man__ __m_prompt_master_by_age__ __ctx_he_any__
+__m_prompt_master_by_age__ A person. __trans_body_man__ __ctx_he_any__
+A portrait of a person. __m_prompt_master_by_age__ __trans_body_man__
+A person. __m_prompt_master_by_age__ __trans_body_man__ __ctx_he_any__

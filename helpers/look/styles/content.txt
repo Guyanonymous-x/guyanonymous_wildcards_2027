@@ -1,0 +1,6 @@
+__any_create_random_mix_10_45_45_person_w_clothes__ __pose_prompt_no_support__ __setting_prompt__
+__setting_prompt__
+__wx_prompt__
+At the center is __art_subject_animal__. __setting_prompt__
+At the center is __art_subject_myth__. __setting_prompt__
+At the center is __art_subject_object__. __setting_prompt__

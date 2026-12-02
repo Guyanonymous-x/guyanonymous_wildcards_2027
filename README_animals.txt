@@ -1,8 +1,8 @@
-Guyanonymous' Wildcards 2027: Animals and Nature v1.0
+Guyanonymous' Wildcards 2027: Animals and Nature v2.0
 =====================================================
 
-File: Guyanonymous_Wildcards_2027_Animals_v1.0.zip (version v1.0)
-An add-on. Needs: People v1.0, Clothing v1.0 and Helpers v1.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Animals_v2.0.zip (version v2.0)
+An add-on. Needs: People v2.0, Clothing v2.0 and Helpers v2.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: animals and plants.
 
@@ -26,7 +26,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __cb_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_animals.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __cb_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_animals_v2.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------
@@ -38,7 +38,7 @@ This README file sits at the top of the zip, so it can show in Dynamic Prompts' 
 
 Dynamic Prompts is not required, but it makes things easier
 -----------------------------------------------------------
-So does Guyanonymous' Prompt Studio Extension, soon at https://github.com/Guyanonymous-x/guyanonymous_prompt_studio_sdwebui_extension. Both are examples of extensions that can be used with this wildcard project.
+So does Guyanonymous' Prompt Studio Extension, at https://github.com/Guyanonymous-x/guyanonymous_prompt_studio_sdwebui_extension. Both are examples of extensions that can be used with this wildcard project.
 Tested with sd-dynamic-prompts v2.17.1 in Forge Neo.
 The other tested way to use these lists: Guyanonymous' Prompt Studio v3.4 (https://github.com/Guyanonymous-x/guyanonymous_prompt_studio). In it, bare names find their lists in any subfolder and the names inside picked lines are filled.
 To switch Dynamic Prompts on: Extensions tab, Installed, tick sd-dynamic-prompts, then Apply and restart UI.
@@ -61,10 +61,10 @@ Basic wildcards extension (stable-diffusion-webui-wildcards): only the first nam
   __f_create_random_woman_short_age25_34__
 
 Dynamic Prompts: every name is filled, down to the last list
-  A woman, 28 years old, in her late twenties, from Vietnam, has light brown skin with warm golden undertones, medium brown eyes with a slightly lighter centre and jet black dark shiny hair, styled as waist-length hair with a V-shaped cut at the back, with a center part, and has a build described as rangy build with good posture. Her face stays smooth, with only faint expression lines.
+  A woman, 28 years old, from Vietnam, has light brown skin with warm golden undertones, medium brown eyes with a slightly lighter centre and jet black dark shiny hair, styled as waist-length hair with a V-shaped cut at the back, with a center part, and has a build described as rangy build with good posture. Her face stays smooth, with only faint expression lines.
 
 Guyanonymous' Prompt Studio: every name is filled the same way (another random pick)
-  A woman, 30 years old, in her early thirties, from Germany, has tan skin with a matte look, with cool blue-pink undertones, brown-hazel eyes with a lighter inner ring and jet black dark shiny hair, styled as mid-back-length hair with long face-framing layers, slicked back and tucked behind the ears, and has a build described as thick heavy-set build. The woman's complexion is clear and taut, with bright, clear eyes.
+  A woman, 30 years old, from Germany, has tan skin with a matte look, with cool blue-pink undertones, brown-hazel eyes with a lighter inner ring and jet black dark shiny hair, styled as mid-back-length hair with long face-framing layers, slicked back and tucked behind the ears, and has a build described as thick heavy-set build. The woman's complexion is clear and taut, with bright, clear eyes.
 
 Works with
 ----------
