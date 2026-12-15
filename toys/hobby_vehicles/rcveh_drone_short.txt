@@ -1,0 +1,1 @@
+a quadcopter drone, a small flying machine lifted by four propellers, about as wide as a dinner plate. __rcveh_drone_var__.

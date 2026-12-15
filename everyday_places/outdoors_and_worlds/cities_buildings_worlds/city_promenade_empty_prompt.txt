@@ -1,0 +1,1 @@
+The location is a waterfront promenade, __city_promenade_layout__. The ground is __city_promenade_surface__. Details include __city_promenade_detail__. The buildings are __city_style__. __city_conditions_empty_sentence__. The benches and the long walk stand empty.

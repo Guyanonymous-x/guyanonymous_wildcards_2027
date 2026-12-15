@@ -1,0 +1,6 @@
+__fveh_rare_glider_named_prompt__
+__fveh_rare_glider_look_prompt__
+__fveh_historic_glider_named_prompt__
+__fveh_historic_glider_look_prompt__
+__fveh_scorned_glider_named_prompt__
+__fveh_scorned_glider_look_prompt__

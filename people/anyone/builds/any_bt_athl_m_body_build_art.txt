@@ -1,12 +1,12 @@
 a toned build with a long torso
 a broad build with a defined waist
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a firm toned sturdy build
 a strong build with good posture
 a solid build with strong shoulders
 a slender graceful build
 a broad shoulder athletic build
-a hourglass build with long legs
+an hourglass build with long legs
 a lean build with strong shoulders
 an athletic toned fit muscular build
 an inverted-triangle build with sloping shoulders
@@ -36,7 +36,7 @@ a medium build with a long torso
 a medium build with a defined waist
 a sturdy build with strong shoulders
 a narrow-shouldered build with weight carried low
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a curvy build with long legs
 a toned build with sturdy thighs
 a muscular build with a short torso
@@ -110,7 +110,7 @@ a barrel-chested build with sloping shoulders
 a rangy build with weight carried high
 a narrow-shouldered build with slim thighs
 a muscular build with a deep chest
-a hourglass build with a long torso
+an hourglass build with a long torso
 a pear-shaped build with short legs
 a willowy build with sturdy thighs
 a willowy build with strong shoulders
@@ -135,7 +135,7 @@ an athletic build with wide hips
 a medium build with narrow hips
 a barrel-chested build with a straight waist
 a medium build with sloping shoulders
-a hourglass build with short legs
+an hourglass build with short legs
 a medium build with narrow hips
 a bent, shrunken build with a curved spine
 a medium build with strong shoulders
@@ -150,7 +150,7 @@ a stooped build with a curved upper back and rounded shoulders
 a medium build with sturdy thighs
 a solid build with weight carried low
 a solid build with a flat stomach
-a hourglass build with slim thighs
+an hourglass build with slim thighs
 a medium build with weight carried high
 a light build with slim thighs
 a balanced build with short legs
@@ -216,7 +216,7 @@ a rangy build with long legs
 a balanced build with a deep chest
 a sturdy build with long legs
 a slight build with a deep chest
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a rangy build with short legs
 a toned build with weight carried low
 a curvy build with a short torso
@@ -244,7 +244,7 @@ a rugged weathered laborer's build
 a wiry build with a soft midsection
 a light build with long legs
 a curvy build with a deep chest
-a hourglass build with wide hips
+an hourglass build with wide hips
 a medium build with sloping shoulders
 a rangy build with long legs
 a runner's lean sinewy build
@@ -265,7 +265,7 @@ a medium build with good posture
 a slender build with a narrow chest
 a curvy build with narrow hips
 a rangy build with a narrow chest
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a rangy build with short legs
 a slender build with a straight waist
 a thick-set build with long legs

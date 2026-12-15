@@ -28,7 +28,7 @@ plump soft rounded build
 narrow-shouldered build with good posture
 sturdy build with long legs
 hourglass curvy proportioned build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 hourglass curvy proportioned build
 fleshy heavy full-figured build
 long-limbed build with good posture
@@ -80,7 +80,7 @@ shapely build with thick thighs and a small waist
 heavyset build with good posture
 full-curved build with a rounded rear in profile
 stocky build with a short torso
-delicate sturdy small build
+small, delicate-boned but sturdy build
 plump soft rounded build
 soft-curved build with a full chest line and wide hips
 soft build with sloping shoulders
@@ -120,7 +120,7 @@ plump soft rounded build
 soft plump chubby build
 soft rounded full build
 balanced build with a soft midsection
-delicate sturdy small build
+small, delicate-boned but sturdy build
 hourglass curvy proportioned build
 slender graceful build
 shapely build with smooth, rounded curves at chest and hips
@@ -140,7 +140,7 @@ shapely build with thick thighs and a small waist
 hourglass curvy proportioned build
 full-curved build with a rounded rear in profile
 soft plump chubby build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 soft-curved build with a full chest line and wide hips
 plump soft rounded build
 plump soft rounded build
@@ -205,7 +205,7 @@ soft-curved build with a rounded rear in profile
 shapely build with thick thighs and a small waist
 full-figured build with weight carried high
 soft rounded full build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 pear-shaped heavy-bottom build
 full-curved build with a rounded rear in profile
 slight build with a deep chest
@@ -307,7 +307,7 @@ hourglass curvy proportioned build
 rounded build with a soft midsection
 broad build with a defined waist
 soft build with a narrow chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 muscular build with sturdy thighs
 solid build with weight carried low
 hourglass curvy proportioned build
@@ -347,7 +347,7 @@ strong build with good posture
 hourglass build with sturdy thighs
 sturdy build with strong shoulders
 broad-shouldered build with a deep chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 full-figured build with sturdy thighs
 thick heavy-set build
 toned build with a flat stomach
@@ -398,7 +398,7 @@ solid build with a generally even distribution of weight
 soft build with weight carried low
 curvy build with good posture
 heavyset build with a narrow chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 medium build with a long torso
 plump soft rounded build
 sturdy stocky build
@@ -406,7 +406,7 @@ shapely build with soft, full upper arms and a defined waist
 balanced build with short legs
 broad shoulder athletic build
 medium build with weight carried high
-delicate sturdy small build
+small, delicate-boned but sturdy build
 sturdy stocky build
 soft-curved build with a narrow waist above wide hips
 soft rounded full build
@@ -419,7 +419,7 @@ soft fleshy voluptuous build
 solid build with good posture
 medium build with weight carried high
 broad shoulder athletic build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 shapely build with smooth, rounded curves at chest and hips
 plump soft rounded build
 curvy build with wide hips
@@ -442,10 +442,10 @@ soft-curved build with a rounded rear in profile
 hourglass curvy proportioned build
 shapely build with thick thighs and a small waist
 hourglass curvy proportioned build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 soft plump chubby build
 stocky build with a short torso
-delicate sturdy small build
+small, delicate-boned but sturdy build
 barrel-chested build with wide hips
 full-curved build with a rounded rear in profile
 athletic build with wide hips
@@ -512,7 +512,7 @@ long-limbed build with a soft midsection
 hourglass curvy proportioned build
 soft rounded full build
 hourglass curvy proportioned build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 rounded build with short legs
 pear-shaped heavy-bottom build
 rounded build with a deep chest
@@ -547,7 +547,7 @@ hourglass curvy proportioned build
 slender graceful build
 hourglass build with wide hips
 medium build with strong shoulders
-delicate sturdy small build
+small, delicate-boned but sturdy build
 full-figured build with a long torso
 average build with good posture
 muscular build with a deep chest
@@ -745,7 +745,7 @@ athletic build with wide hips
 sturdy stocky build
 average build with strong shoulders
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 hourglass curvy proportioned build
 sturdy build with wide hips
 rounded build with a deep chest
@@ -827,7 +827,7 @@ soft build with a generally even distribution of weight
 apple-shaped build with strong shoulders
 slender build with strong shoulders
 barrel-chested build with a soft midsection
-delicate sturdy small build
+small, delicate-boned but sturdy build
 plump soft rounded build
 slender build with weight carried high
 pear-shaped heavy-bottom build
@@ -889,7 +889,7 @@ soft-curved build with rounded buttocks and full thighs
 narrow-shouldered build with weight carried low
 shapely build with a full chest and wide hips
 shapely build with rounded buttocks and full thighs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 soft plump chubby build
 hourglass curvy proportioned build
 narrow-shouldered build with good posture
@@ -978,7 +978,7 @@ athletic build with wide hips
 soft rounded full build
 average build with strong shoulders
 medium build with a deep chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 soft plump chubby build
 plump soft rounded build
 medium build with a defined waist

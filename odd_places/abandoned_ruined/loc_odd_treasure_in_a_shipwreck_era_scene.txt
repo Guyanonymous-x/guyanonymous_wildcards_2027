@@ -1,0 +1,1 @@
+__loc_odd_treasure_in_a_shipwreck_clean__ The location is __loc_odd_treasure_in_a_shipwreck_condition__. The loose items include __loc_odd_treasure_in_a_shipwreck_items__.

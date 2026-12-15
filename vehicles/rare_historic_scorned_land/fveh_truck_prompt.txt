@@ -1,0 +1,6 @@
+__fveh_rare_truck_named_prompt__
+__fveh_rare_truck_look_prompt__
+__fveh_historic_truck_named_prompt__
+__fveh_historic_truck_look_prompt__
+__fveh_scorned_truck_named_prompt__
+__fveh_scorned_truck_look_prompt__

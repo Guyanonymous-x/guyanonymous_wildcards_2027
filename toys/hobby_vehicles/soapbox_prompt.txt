@@ -1,0 +1,5 @@
+__soapbox_classic_prompt__
+__soapbox_plank_cart_prompt__
+__soapbox_bathtub_prompt__
+__soapbox_rocket_prompt__
+__soapbox_gravity_racer_prompt__

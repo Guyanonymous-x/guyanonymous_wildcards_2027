@@ -1,0 +1,3 @@
+__diorama_trestle_bridge_short__
+__diorama_trestle_bridge_medium__
+__diorama_trestle_bridge_long__

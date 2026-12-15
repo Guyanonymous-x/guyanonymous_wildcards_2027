@@ -1,0 +1,1 @@
+The location is a hedge maze. Its materials are __loc_outdoor_hedge_maze_materials__. __loc_outdoor_hedge_maze_light__. __loc_outdoor_hedge_maze_signature__. On view is __loc_outdoor_hedge_maze_sign__.

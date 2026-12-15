@@ -1,0 +1,4 @@
+The picture shows __diorama_town_street_medium__ __diorama_town_street_set__.
+The picture shows __diorama_town_street_long__ __diorama_town_street_set__.
+The picture shows __diorama_town_street_medium__ __diorama_town_street_place__. __diorama_wrong__.
+The picture shows __diorama_town_street_medium__ __diorama_town_street_place__. __diorama_with__.

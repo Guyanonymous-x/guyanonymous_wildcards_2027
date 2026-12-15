@@ -1,0 +1,6 @@
+The picture contains one person, Amara. Amara is __f_create_random_woman_short_named__ Amara wears __clothing_uniform_era_nurse__.
+The picture contains one person, Amara. Amara is __f_create_random_woman_short_named__ Amara wears __clothing_uniform_era_nurse__. Amara stands with the whole body in the frame, space above her head and a strip of floor below her feet.
+The picture contains one person, Daniel. Daniel is __m_create_random_man_short_named__ Daniel wears __clothing_uniform_era_nurse__.
+The picture contains one person, Daniel. Daniel is __m_create_random_man_short_named__ Daniel wears __clothing_uniform_era_nurse__. Daniel stands with the whole body in the frame, space above his head and a strip of floor below his feet.
+The picture contains one person, Kai. Kai is __any_create_random_mix_10_45_45_person_short_named__ Kai wears __clothing_uniform_era_nurse__.
+The picture contains one person, Kai. Kai is __any_create_random_mix_10_45_45_person_short_named__ Kai wears __clothing_uniform_era_nurse__. Kai stands with the whole body in the frame, space above Kai's head and a strip of floor below Kai's feet.

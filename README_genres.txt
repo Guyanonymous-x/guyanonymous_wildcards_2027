@@ -1,12 +1,12 @@
-Guyanonymous' Wildcards 2027: Genres and Fantasy v2.0
+Guyanonymous' Wildcards 2027: Genres and Fantasy v3.0
 =====================================================
 
-File: Guyanonymous_Wildcards_2027_Genres_v2.0.zip (version v2.0)
-An add-on. Needs: People v2.0, Clothing v2.0 and Helpers v2.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Genres_v3.0.zip (version v3.0)
+An add-on. Needs: People v3.0, Clothing v3.0 and Helpers v3.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: fantasy species, genre packs, peoples, aliens, superheroes, tropes and comics, anthro animals, role play, cryptids and other genres.
 
-12,485 lists in 12 folders. 2,263 of them end in _prompt: each of those builds a whole prompt.
+12,582 lists in 12 folders. 2,263 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
   aliens (1,482)
@@ -14,7 +14,7 @@ Top folders (lists in each):
   cryptids (436)
   fantasy_species (2,104)
   genre_packs (2,580)
-  other_genres (340)
+  other_genres (437)
   peoples (1,997)
   pickers (2)
   role_play (590)
@@ -34,7 +34,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __cy_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_genres_v2.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __cy_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_genres_v3.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

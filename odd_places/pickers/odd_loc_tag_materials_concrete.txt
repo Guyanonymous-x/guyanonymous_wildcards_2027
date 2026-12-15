@@ -29,3 +29,4 @@ __loc_odd_scrapyard_crusher_bay_scene__
 __loc_odd_airship_hangar_scene__
 __loc_odd_whaling_station_flensing_deck_scene__
 __loc_odd_safe_room_scene__
+__loc_odd_secret_archive_scene__

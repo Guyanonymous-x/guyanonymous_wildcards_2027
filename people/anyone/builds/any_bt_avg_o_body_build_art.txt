@@ -1,7 +1,7 @@
 an inverted-triangle build with short legs
 a soft rounded full build
 a barrel-chested build with sturdy thighs
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a broad build with weight carried low
 a barrel-chested build with sloping shoulders
 a solid build with a defined waist
@@ -40,7 +40,7 @@ a rangy build with good posture
 a softened build with a thickened middle and thinner limbs
 a slight build with weight carried high
 a rounded build with a deep chest
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a full-figured build with a generally even distribution of weight
 an apple-shaped build with sturdy thighs
 a solid build with good posture
@@ -87,7 +87,7 @@ a medium build with strong shoulders
 a delicate build with wide hips
 a soft build with a soft midsection
 a sturdy build with weight carried high
-a hourglass build with long legs
+an hourglass build with long legs
 a soft fleshy voluptuous build
 a bent, shrunken build with a curved spine
 a thick-set build with long legs
@@ -135,13 +135,13 @@ a stocky build with long legs
 a rectangular build with a generally even distribution of weight
 a broad-shouldered build with a deep chest
 a toned build with wide hips
-a hourglass build with a long torso
+an hourglass build with a long torso
 a curvy build with a short torso
 an apple-shaped build with long legs
 a slender build with weight carried low
 a soft build with sloping shoulders
 a broad build with a defined waist
-a hourglass build with short legs
+an hourglass build with short legs
 a solid build with a deep chest
 a curvy build with long legs
 a strong build with slim thighs
@@ -200,7 +200,7 @@ a light build with a long torso
 a medium build with a short torso
 a toned build with short legs
 a broad-shouldered build with a long torso
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a medium build with a soft midsection
 a slender build with a generally even distribution of weight
 a slender build with a straight waist
@@ -220,8 +220,8 @@ a slender build with weight carried high
 a medium build with sloping shoulders
 a barrel-chested build with a flat stomach
 a medium build with strong shoulders
-a hourglass build with strong shoulders
-a hourglass build with wide hips
+an hourglass build with strong shoulders
+an hourglass build with wide hips
 a V-shaped build with sloping shoulders
 a sturdy build with a straight waist
 a medium build with sturdy thighs
@@ -251,7 +251,7 @@ a full-figured build with wide hips
 a narrow-shouldered build with narrow hips
 a toned build with a long torso
 an athletic build with sloping shoulders
-a hourglass build with slim thighs
+an hourglass build with slim thighs
 a long-limbed build with a soft midsection
 an athletic build with wide hips
 a narrow-shouldered build with slim thighs

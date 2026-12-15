@@ -1,0 +1,8 @@
+__mtrain_ho_steam_prompt__
+__mtrain_n_diesel_freight_prompt__
+__mtrain_o_scale_passenger_prompt__
+__mtrain_z_scale_prompt__
+__mtrain_g_garden_prompt__
+__mtrain_live_steam_prompt__
+__mtrain_ho_freight_cars_prompt__
+__mtrain_tinplate_clockwork_prompt__

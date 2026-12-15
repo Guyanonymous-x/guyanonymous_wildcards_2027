@@ -1,0 +1,3 @@
+__mtrain_tinplate_clockwork_short__
+__mtrain_tinplate_clockwork_medium__
+__mtrain_tinplate_clockwork_long__

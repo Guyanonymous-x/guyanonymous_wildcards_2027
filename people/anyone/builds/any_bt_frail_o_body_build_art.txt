@@ -43,7 +43,7 @@ a frail build with long, thin limbs
 a long-limbed build with a long torso
 a stick-thin build with a slight forward stoop
 an emaciated build with flat buttocks and narrow hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a skeletal build with ribs and hip bones showing
 an underweight build with knees and elbows wider than the limbs
 a slender build with a flat stomach
@@ -182,7 +182,7 @@ a delicate build with weight carried low
 a lean build with a narrow chest
 a delicate build with wide hips
 a slender build with a defined waist
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 an extremely thin, loosely clothed, stooped build with a sharply curved upper back
 a delicate build with short legs
 a delicate build with a defined waist

@@ -1,0 +1,3 @@
+__slotcar_drag_short__
+__slotcar_drag_medium__
+__slotcar_drag_long__

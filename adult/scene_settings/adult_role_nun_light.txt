@@ -1,0 +1,3 @@
+Soft light from one side lights the room.
+Dim light lights the room, the corners in shadow.
+Bright even light lights the room.

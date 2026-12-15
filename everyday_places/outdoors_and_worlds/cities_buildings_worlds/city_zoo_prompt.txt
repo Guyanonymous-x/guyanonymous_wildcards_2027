@@ -1,0 +1,1 @@
+The location is a city zoo. The layout is __city_zoo_layout__. The ground is __city_zoo_surface__. Details include __city_zoo_detail__. The scene has __city_zoo_activity__. Signage is __city_zoo_sign__. The buildings are __city_style__. __city_conditions_sentence__.

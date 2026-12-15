@@ -1,0 +1,1 @@
+The location is an aquarium hall, __city_aquarium_layout__. The ground is __city_aquarium_surface__. Details include __city_aquarium_detail__. The hall stands empty in front of the glass.

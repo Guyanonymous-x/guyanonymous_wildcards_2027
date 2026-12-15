@@ -1,0 +1,1 @@
+The location is a waterfront promenade. The layout is __city_promenade_layout__. The ground is __city_promenade_surface__. Details include __city_promenade_detail__. The scene has __city_promenade_activity__. Signage is __city_promenade_sign__. The buildings are __city_style__. __city_conditions_sentence__.

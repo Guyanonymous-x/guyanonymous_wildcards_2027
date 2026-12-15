@@ -1,0 +1,4 @@
+The picture shows __soapbox_rocket_medium__ __soapbox_rocket_set__.
+The picture shows __soapbox_rocket_long__ __soapbox_rocket_set__.
+The picture shows __soapbox_rocket_medium__ __soapbox_rocket_place__. __soapbox_wrong__.
+The picture shows __soapbox_rocket_medium__ __soapbox_rocket_place__. __soapbox_with__.

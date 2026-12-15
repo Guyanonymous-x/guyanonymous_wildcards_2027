@@ -1,0 +1,1 @@
+The location is a shipwreck holding treasure, the broken hold of an old sailing ship on the seabed with its gold and silver spilled across the sand. Its materials are __loc_odd_treasure_in_a_shipwreck_materials__. __loc_odd_treasure_in_a_shipwreck_light__. __loc_odd_treasure_in_a_shipwreck_signature__.

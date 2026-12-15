@@ -1,0 +1,4 @@
+The picture shows __slotcar_drag_medium__ __slotcar_drag_set__.
+The picture shows __slotcar_drag_long__ __slotcar_drag_set__.
+The picture shows __slotcar_drag_medium__ __slotcar_drag_place__. __slotcar_wrong__.
+The picture shows __slotcar_drag_medium__ __slotcar_drag_place__. __slotcar_with__.

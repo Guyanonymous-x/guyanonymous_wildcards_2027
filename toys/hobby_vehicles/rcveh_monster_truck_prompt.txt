@@ -1,0 +1,4 @@
+The picture shows __rcveh_monster_truck_medium__ __rcveh_monster_truck_set__.
+The picture shows __rcveh_monster_truck_long__ __rcveh_monster_truck_set__.
+The picture shows __rcveh_monster_truck_medium__ __rcveh_monster_truck_place__. __rcveh_wrong__.
+The picture shows __rcveh_monster_truck_medium__ __rcveh_monster_truck_place__. __rcveh_with__.

@@ -171,7 +171,7 @@ a long-limbed build with a long torso
 a slim narrow build
 a balanced build with short legs
 a rangy build with good posture
-a hourglass build with long legs
+an hourglass build with long legs
 an average everyday build
 an average everyday build
 a slim narrow build
@@ -259,7 +259,7 @@ a delicate build with a defined waist
 an inverted-triangle build with a long torso
 a slim narrow build
 an athletic build with weight carried high
-a hourglass build with wide hips
+an hourglass build with wide hips
 a slight build with narrow hips
 a lean build with a narrow chest
 a willowy build with a defined waist
@@ -273,7 +273,7 @@ a slight build with a narrow chest
 a slender wiry build
 a rectangular build with a generally even distribution of weight
 a toned build with a flat stomach
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a light build with long legs
 a rangy build with a narrow chest
 a medium build with a deep chest
@@ -354,9 +354,9 @@ a medium build with sloping shoulders
 a medium build with narrow hips
 a rugged weathered laborer's build
 an average everyday build
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a slender wiry build
-a hourglass build with wide hips
+an hourglass build with wide hips
 a V-shaped build with a narrow chest
 a slim narrow build
 an average build with good posture
@@ -368,7 +368,7 @@ a narrow-shouldered build with narrow hips
 a trim build with a small waist and slim thighs
 an average everyday build
 an average everyday build
-a hourglass build with a long torso
+an hourglass build with a long torso
 a fine-boned build with light shoulders and long legs
 an average everyday build
 a V-shaped build with a flat stomach
@@ -433,7 +433,7 @@ a delicate build with a defined waist
 a lean athletic build
 an athletic build with weight carried high
 a soft build with a generally even distribution of weight
-a hourglass build with a long torso
+an hourglass build with a long torso
 a soft build with a short torso
 a V-shaped build with a flat stomach
 a toned fit build
@@ -444,7 +444,7 @@ an average build with strong shoulders
 a wiry build with a generally even distribution of weight
 a slender wiry build
 a rounded build with a narrow chest
-a hourglass build with slim thighs
+an hourglass build with slim thighs
 a skinny bony build
 a delicate build with wide hips
 a medium build with sturdy thighs
@@ -480,11 +480,11 @@ a rangy build with good posture
 a narrow-shouldered build with weight carried low
 a curvy build with a short torso
 a balanced build with a long torso
-a hourglass build with long legs
+an hourglass build with long legs
 a curvy build with good posture
 a curvy build with long legs
 a V-shaped build with weight carried high
-a hourglass build with short legs
+an hourglass build with short legs
 a willowy build with a flat stomach
 a soft build with a defined waist
 a curvy build with sturdy thighs
@@ -496,7 +496,7 @@ a delicate build with strong shoulders
 a medium build with a short torso
 a slender build with narrow hips
 an average everyday build
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a lean build with strong shoulders
 a light build with slim thighs
 an average everyday build
@@ -615,7 +615,7 @@ a medium build with a generally even distribution of weight
 a wiry build with strong shoulders
 a slim narrow build
 a delicate build with weight carried high
-a hourglass build with slim thighs
+an hourglass build with slim thighs
 a lithe build with long, narrow limbs
 an average everyday build
 a svelte build with a flat stomach and narrow hips
@@ -675,7 +675,7 @@ a delicate build with a long torso
 a slender wiry build
 a wiry build with a soft midsection
 a rugged weathered laborer's build
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a slender wiry build
 a slim narrow build
 a rounded build with a narrow chest
@@ -792,7 +792,7 @@ a medium build with a short torso
 a slim narrow build
 a delicate build with strong shoulders
 an average everyday build
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a soft build with a straight waist
 a rangy build with a soft midsection
 a rectangular build with good posture
@@ -868,14 +868,14 @@ a slim narrow build
 an average everyday build
 a runner's lean sinewy build
 a slim narrow build
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a slender build with weight carried low
 a rectangular build with strong shoulders
 a soft rounded build
 a slim narrow build
 a delicate build with wide hips
 a slender wiry build
-a hourglass build with slim thighs
+an hourglass build with slim thighs
 a lean athletic build
 an average everyday build
 a slim narrow build
@@ -918,7 +918,7 @@ a slim narrow build
 a rangy build with a narrow chest
 a toned fit build
 a strong build with good posture
-a hourglass build with short legs
+an hourglass build with short legs
 a swimmer's build with broad shoulders and a narrow waist
 an average everyday build
 a slim narrow build
@@ -933,7 +933,7 @@ a rectangular build with narrow hips
 an inverted-triangle build with a defined waist
 a willowy build with strong shoulders
 a wiry build with strong shoulders
-a hourglass build with slim thighs
+an hourglass build with slim thighs
 a lithe build with long, narrow limbs
 a slight build with narrow hips
 a soft build with a straight waist

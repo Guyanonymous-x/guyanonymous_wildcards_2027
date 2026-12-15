@@ -1,0 +1,1 @@
+a friction-powered toy race car, a plastic car with a heavy metal flywheel inside that spins up when the car is pushed hard along the floor, about as long as a hand. __toyrace_friction_var__.

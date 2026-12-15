@@ -132,3 +132,5 @@ an optician in a feminine cut (shop), in a white coat over a shirt and tie and t
 an optician in a feminine cut (shop), wearing a white coat over a shirt and tie, trousers and polished shoes, tailored in a feminine cut with a nipped-in waist
 an optician in a feminine cut (shop), wearing a white coat over a shirt and tie, trousers and polished shoes, tailored in a feminine cut with a nipped-in waist and carrying a pair of test frames
 an optician in a feminine cut, dressed in a white coat over a shirt and tie with trousers
+__clothing_uniform_era_plague__, tailored in a feminine cut with a nipped-in waist
+__clothing_uniform_era_nurse__, tailored in a feminine cut with a nipped-in waist

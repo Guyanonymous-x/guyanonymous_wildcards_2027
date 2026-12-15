@@ -1,0 +1,4 @@
+The picture shows __mtrain_g_garden_medium__ __mtrain_g_garden_set__.
+The picture shows __mtrain_g_garden_long__ __mtrain_g_garden_set__.
+The picture shows __mtrain_g_garden_medium__ __mtrain_g_garden_place__. __mtrain_wrong__.
+The picture shows __mtrain_g_garden_medium__ __mtrain_g_garden_place__. __mtrain_with__.

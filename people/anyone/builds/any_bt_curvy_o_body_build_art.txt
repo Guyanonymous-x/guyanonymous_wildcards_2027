@@ -1,5 +1,5 @@
 a shapely build with full hips and a narrow waist
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a broad-shouldered build with a long torso
 a plump soft rounded build
 a pear-shaped heavy-bottom build
@@ -49,7 +49,7 @@ a soft fleshy voluptuous build
 a balanced build with weight carried high
 a medium build with sturdy thighs
 a rounded build with long legs
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a barrel-chested build with a defined waist
 a broad-shouldered build with strong shoulders
 a solid build with weight carried low
@@ -104,14 +104,14 @@ a bent, shrunken build with a curved spine
 a slender build with a defined waist
 a slight build with short legs
 a barrel-chested build with a long torso
-a hourglass build with wide hips
+an hourglass build with wide hips
 a medium build with weight carried high
 a light build with a defined waist
 a pear-shaped build with weight carried low
 an athletic build with sloping shoulders
-a hourglass build with short legs
+an hourglass build with short legs
 a sturdy build with long legs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a curvy build with a narrow chest
 a medium build with a short torso
 a broad build with a long torso
@@ -157,7 +157,7 @@ a thick-set build with short legs
 a delicate build with a short torso
 a delicate build with wide hips
 a stocky build with good posture
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rounded build with weight carried low
 a firm toned sturdy build
 a long-limbed build with a soft midsection
@@ -216,29 +216,29 @@ a stocky build with a deep chest
 an apple-shaped build with long legs
 a heavyset build with a long torso
 a heavyset build with sloping shoulders
-a hourglass build with a long torso
-a hourglass build with sturdy thighs
+an hourglass build with a long torso
+an hourglass build with sturdy thighs
 an apple-shaped build with sloping shoulders
 a heavyset build with sloping shoulders
 an apple-shaped build with a long torso
 a heavyset build with sturdy thighs
-a hourglass build with a long torso
+an hourglass build with a long torso
 a full-figured build with weight carried low
 a rounded build with a deep chest
 a slender build with weight carried high
-a hourglass build with long legs
+an hourglass build with long legs
 a solid build with a generally even distribution of weight
-a hourglass build with short legs
-a hourglass build with strong shoulders
+an hourglass build with short legs
+an hourglass build with strong shoulders
 a light build with long legs
-a hourglass build with sturdy thighs
-a hourglass build with wide hips
+an hourglass build with sturdy thighs
+an hourglass build with wide hips
 a muscular build with sturdy thighs
 a slight build with weight carried high
 a solid build with good posture
 a solid build with wide hips
 a delicate build with weight carried high
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a light build with a defined waist
 a light build with a long torso
 a medium build with a long torso
@@ -265,7 +265,7 @@ a slender build with weight carried low
 a sturdy build with strong shoulders
 a long-limbed build with good posture
 an athletic build with a soft midsection
-a hourglass build with long legs
+an hourglass build with long legs
 a long-limbed build with sloping shoulders
 a medium build with a deep chest
 a toned build with a flat stomach

@@ -1,0 +1,4 @@
+The picture shows __toyrace_tin_racer_medium__ __toyrace_tin_racer_set__.
+The picture shows __toyrace_tin_racer_long__ __toyrace_tin_racer_set__.
+The picture shows __toyrace_tin_racer_medium__ __toyrace_tin_racer_place__. __toyrace_wrong__.
+The picture shows __toyrace_tin_racer_medium__ __toyrace_tin_racer_place__. __toyrace_with__.

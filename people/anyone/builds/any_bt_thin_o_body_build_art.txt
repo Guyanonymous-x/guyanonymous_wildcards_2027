@@ -28,7 +28,7 @@ a fragile build with loose skin over thin muscles
 a slender build with a flat stomach
 a bony emaciated thin build
 a frail build with a narrow waist and sharp hip bones
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 an emaciated build with a slight forward stoop
 a rangy build with weight carried high
 a skeletal build with flat buttocks and narrow hips
@@ -188,7 +188,7 @@ a delicate build with short legs
 a delicate build with weight carried high
 a delicate build with weight carried low
 a delicate build with wide hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 an extremely thin, loosely clothed, stooped build with a sharply curved upper back
 a lean build with a flat stomach
 a delicate build with short legs

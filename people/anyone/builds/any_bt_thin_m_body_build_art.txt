@@ -1,6 +1,6 @@
 a slender graceful build
 a scrawny build with ribs and hip bones showing
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a spindly build with knees and elbows wider than the limbs
 a fragile build with a hollow stomach
 a frail build with a narrow, flat chest
@@ -205,7 +205,7 @@ a small-framed, frail, bird-boned build with thin, loose skin
 a delicate build with weight carried high
 a delicate build with weight carried low
 a delicate build with wide hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 an extremely thin, loosely clothed, stooped build with a sharply curved upper back
 a lean build with a flat stomach
 a lean build with a narrow chest

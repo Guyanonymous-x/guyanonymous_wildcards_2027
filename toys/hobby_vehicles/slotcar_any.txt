@@ -1,0 +1,5 @@
+__slotcar_1_32_sports__
+__slotcar_1_32_formula__
+__slotcar_1_24_raceway__
+__slotcar_ho_scale__
+__slotcar_drag__

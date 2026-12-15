@@ -1,0 +1,3 @@
+__mtrain_n_diesel_freight_short__
+__mtrain_n_diesel_freight_medium__
+__mtrain_n_diesel_freight_long__

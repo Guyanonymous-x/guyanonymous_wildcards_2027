@@ -534,3 +534,4 @@ an imam in a feminine cut (mosque), in a long white thobe with a cloak and sanda
 an imam in a feminine cut (mosque), wearing a long white thobe with a cloak, a turban and sandals, cut for a feminine figure with a fitted waist
 an imam in a feminine cut (mosque), wearing a long white thobe with a cloak, a turban and sandals, cut for a feminine figure with a fitted waist and carrying prayer beads
 an imam in a feminine cut, dressed in a long white thobe with a cloak
+__clothing_uniform_era_nun__, cut for a feminine figure with a fitted waist

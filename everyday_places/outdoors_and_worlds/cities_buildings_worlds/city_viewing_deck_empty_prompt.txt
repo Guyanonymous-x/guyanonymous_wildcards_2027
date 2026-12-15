@@ -1,0 +1,1 @@
+The location is a city viewing deck, __city_viewing_deck_layout__. The ground is __city_viewing_deck_surface__. Details include __city_viewing_deck_detail__. The buildings are __city_style__. __city_conditions_empty_sentence__. The rail and the deck stand empty.

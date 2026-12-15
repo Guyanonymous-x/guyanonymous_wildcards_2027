@@ -1,0 +1,3 @@
+__diorama_rock_course_short__
+__diorama_rock_course_medium__
+__diorama_rock_course_long__

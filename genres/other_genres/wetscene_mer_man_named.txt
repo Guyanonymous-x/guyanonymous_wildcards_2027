@@ -1,0 +1,4 @@
+__wetscene_merfolk_rock_man_named__
+__wetscene_merfolk_surface_man_named__
+__wetscene_merfolk_deep_man_named__
+__wetscene_merfolk_shallows_man_named__

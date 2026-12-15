@@ -81,7 +81,7 @@ skinny bony fragile build
 extremely thin, loosely clothed, stooped build with a sharply curved upper back
 stick-thin build with ribs and hip bones showing
 emaciated build with knees and elbows wider than the limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 skeletal build with a hollow stomach
 underweight build with a narrow, flat chest
 slender build with a flat stomach
@@ -177,7 +177,7 @@ small-framed, frail, bird-boned build with thin, loose skin
 extremely thin, loosely clothed, stooped build with a sharply curved upper back
 fragile build with knees and elbows wider than the limbs
 rectangular build with a long torso
-delicate sturdy small build
+small, delicate-boned but sturdy build
 frail build with a hollow stomach
 stick-thin build with a narrow, flat chest
 wiry build with good posture
@@ -492,7 +492,7 @@ skeletal build with ribs and hip bones showing
 severely underweight frail build
 light build with a long torso
 small-framed, frail, bird-boned build with thin, loose skin
-delicate sturdy small build
+small, delicate-boned but sturdy build
 underweight build with knees and elbows wider than the limbs
 skinny bony fragile build
 rail-thin build with a hollow stomach
@@ -565,7 +565,7 @@ slender delicate frail body build
 skeletal build with a hollow stomach
 small-framed, frail, bird-boned build with thin, loose skin
 severely underweight frail build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 underweight build with a narrow, flat chest
 extremely thin, loosely clothed, stooped build with a sharply curved upper back
 severely underweight frail build
@@ -635,7 +635,7 @@ fragile build with ribs and hip bones showing
 severely underweight frail build
 slender delicate frail body build
 frail build with knees and elbows wider than the limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender delicate frail body build
 shrunken frame with a short, curved back and thin, loose skin
 stick-thin build with a hollow stomach
@@ -671,7 +671,7 @@ spindly build with ribs and hip bones showing
 severely underweight frail build
 skinny bony fragile build
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender delicate frail body build
 wiry build with slim thighs
 slender delicate frail body build
@@ -862,7 +862,7 @@ extremely thin, loosely clothed, stooped build with a sharply curved upper back
 bony build with ribs and hip bones showing
 slender delicate frail body build
 bent, shrunken build with a curved spine
-delicate sturdy small build
+small, delicate-boned but sturdy build
 gaunt build with knees and elbows wider than the limbs
 skinny bony fragile build
 severely underweight frail build

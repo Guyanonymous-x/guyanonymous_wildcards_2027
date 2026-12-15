@@ -1,0 +1,8 @@
+__adult_car_generic__ inching through rush-hour traffic on a downtown avenue with wide sidewalks
+__adult_car_generic__ cruising slowly down a leafy residential street with sidewalks and front lawns
+__adult_car_generic__ rolling down a seaside boulevard beside a wide promenade and a strip of grass
+__adult_car_generic__ crawling along a main street of shops with striped awnings and plain glass windows
+__adult_car_generic__ driving past a riverside park on a two-lane road with a footpath along the curb
+__adult_car_generic__ creeping through a slow line of traffic on a bridge with a pedestrian walkway
+__adult_car_generic__ cruising past a row of brownstone houses on a city street with a bike lane
+__adult_car_generic__ rolling slowly through a suburban neighborhood past mailboxes and front lawns

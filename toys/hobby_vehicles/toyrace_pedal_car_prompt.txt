@@ -1,0 +1,4 @@
+The picture shows __toyrace_pedal_car_medium__ __toyrace_pedal_car_set__.
+The picture shows __toyrace_pedal_car_long__ __toyrace_pedal_car_set__.
+The picture shows __toyrace_pedal_car_medium__ __toyrace_pedal_car_place__. __toyrace_wrong__.
+The picture shows __toyrace_pedal_car_medium__ __toyrace_pedal_car_place__. __toyrace_with__.

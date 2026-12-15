@@ -1,0 +1,1 @@
+The location is a pleasure pier, __city_pier_layout__. The ground is __city_pier_surface__. Details include __city_pier_detail__. The buildings are __city_style__. __city_conditions_empty_sentence__. The deck and the benches stand empty.

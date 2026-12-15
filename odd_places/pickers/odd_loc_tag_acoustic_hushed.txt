@@ -13,3 +13,4 @@ __loc_odd_diorama_hall_scene__
 __loc_odd_camera_obscura_scene__
 __loc_odd_panorama_rotunda_scene__
 __loc_odd_hunting_lodge_trophy_room_scene__
+__loc_odd_amber_room_scene__

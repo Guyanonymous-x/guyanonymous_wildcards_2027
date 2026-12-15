@@ -132,7 +132,7 @@ a heavily overweight obese build
 a dad-bod soft midsection build
 a heavy big-bellied build
 an overweight thick-set build
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 an overweight thick-set build
 a stocky solid build
 a round-bodied build with a deep belly fold above the hips
@@ -438,7 +438,7 @@ a full-figured build with wide hips
 a curvy build with good posture
 a heavily overweight obese build
 an inverted-triangle build with sloping shoulders
-a hourglass build with a long torso
+an hourglass build with a long torso
 a barrel-chested build with a straight waist
 an obese pear- or apple-shaped build with soft broad hips and belly
 a soft rounded build
@@ -510,7 +510,7 @@ a thick-set build with short legs
 a heavily overweight obese build
 a heavyset build with a thick waist
 a big, heavily built obese figure with a prominent belly
-a hourglass build with a long torso
+an hourglass build with a long torso
 a dad-bod soft midsection build
 an overweight thick-set build
 an obese large build with a wide soft body and thick limbs
@@ -529,20 +529,20 @@ an overweight thick-set build
 a solid build with weight carried low
 a stiff, slightly shrunken build with a short, straight back
 a full-figured build with a deep chest
-a hourglass build with long legs
+an hourglass build with long legs
 an overweight thick-set build
 a barrel-chested build with sturdy thighs
 a full-figured build with weight carried high
 a softened build with a thickened middle and thinner limbs
-a hourglass build with short legs
+an hourglass build with short legs
 a stiff, slightly shrunken build with a short, straight back
 an overweight thick-set build
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a soft build with weight carried low
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a softened build with a thickened middle and thinner limbs
 a sturdy build with weight carried high
-a hourglass build with wide hips
+an hourglass build with wide hips
 a heavy big-bellied build
 an overweight thick-set build
 a dad-bod soft midsection build
@@ -568,7 +568,7 @@ a sturdy build with wide hips
 a heavily overweight obese build
 a stiff, slightly shrunken build with a short, straight back
 an inverted-triangle build with weight carried low
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a long-limbed build with a long torso
 an overweight thick-set build
 a long-limbed build with a soft midsection
@@ -647,7 +647,7 @@ a curvy build with narrow hips
 an apple-shaped build with long legs
 a heavy big-bellied build
 a medium build with a deep chest
-a hourglass build with short legs
+an hourglass build with short legs
 a heavy big-bellied build
 a stocky build with long legs
 a dad-bod soft midsection build
@@ -895,13 +895,13 @@ a curvy build with narrow hips
 a big-bellied build with wide, soft hips
 a medium build with weight carried high
 a rounded build with long legs
-a hourglass build with wide hips
+an hourglass build with wide hips
 a balanced build with a soft midsection
 an overweight thick-set build
 a shrunken frame with a short, curved back and thin, loose skin
 a padded build with a broad back and soft rolls at the sides
 a soft rounded build
-a hourglass build with long legs
+an hourglass build with long legs
 an obese large build with a wide soft body and thick limbs
 a curvy build with a narrow chest
 a thick-bodied build with weight spread evenly over the whole body
@@ -967,7 +967,7 @@ a dad-bod soft midsection build
 a heavyset build with a deep chest
 a heavily overweight obese build
 a dad-bod soft midsection build
-a hourglass build with wide hips
+an hourglass build with wide hips
 a big, heavily built obese figure with a prominent belly
 a stooped build with a curved upper back and rounded shoulders
 a heavily overweight obese build

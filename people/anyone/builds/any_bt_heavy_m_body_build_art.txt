@@ -22,7 +22,7 @@ a broad-bodied build with weight spread evenly over the whole body
 a heavyset build with a deep chest
 a big, heavily built obese figure with a prominent belly
 a heavy build with thick thighs that press together
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a stooped build with a curved upper back and rounded shoulders
 an inverted-triangle build with short legs
 a broad-shouldered build with a long torso
@@ -67,7 +67,7 @@ a broad-bodied build with a large, soft belly
 a square blocky thick build
 a balanced build with a soft midsection
 a fleshy build with wide, soft hips
-a hourglass build with short legs
+an hourglass build with short legs
 a stocky build with good posture
 a broad build with a long torso
 a plump build with a broad back and soft rolls at the sides
@@ -103,7 +103,7 @@ a barrel-chested build with a soft midsection
 a heavy big-bellied build
 a long-limbed build with a long torso
 a soft build with a short torso
-a hourglass build with a long torso
+an hourglass build with a long torso
 an inverted-triangle build with sloping shoulders
 a heavy thick-set broad build
 a solid build with a generally even distribution of weight
@@ -141,7 +141,7 @@ a broad build with a deep chest
 a curvy build with good posture
 a heavyset build with sturdy thighs
 a heavyset build with narrow hips
-a hourglass build with a long torso
+an hourglass build with a long torso
 a heavyset build with a full, rounded stomach
 a heavyset build with good posture
 a narrow-shouldered build with good posture
@@ -151,16 +151,16 @@ a curvy build with narrow hips
 a medium build with weight carried high
 an inverted-triangle build with a long torso
 a shrunken frame with a short, curved back and thin, loose skin
-a hourglass build with long legs
-a hourglass build with short legs
-a hourglass build with strong shoulders
+an hourglass build with long legs
+an hourglass build with short legs
+an hourglass build with strong shoulders
 a thick-set build with long legs
 a balanced build with a deep chest
-a hourglass build with sturdy thighs
-a hourglass build with wide hips
+an hourglass build with sturdy thighs
+an hourglass build with wide hips
 a medium build with a deep chest
 a solid build with a deep chest
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a broad-shouldered build with a straight waist
 an inverted-triangle build with a long torso
 an inverted-triangle build with narrow hips
@@ -183,7 +183,7 @@ a long-limbed build with good posture
 a thick-set build with good posture
 a curvy build with a long torso
 a rounded build with a deep chest
-a hourglass build with long legs
+an hourglass build with long legs
 an apple-shaped build with long legs
 a long-limbed build with sloping shoulders
 a soft build with a soft midsection
@@ -217,7 +217,7 @@ a heavyset build with a thick waist
 an obese large build with a wide soft body and thick limbs
 an obese pear- or apple-shaped build with soft broad hips and belly
 a sturdy build with long legs
-a hourglass build with wide hips
+an hourglass build with wide hips
 a medium build with a long torso
 an overweight thick-set build
 a broad-shouldered build with strong shoulders
@@ -249,7 +249,7 @@ a rounded build with a deep chest
 a rounded build with a narrow chest
 a rounded build with a soft midsection
 a rounded build with a straight waist
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a rounded build with long legs
 a rounded build with short legs
 a rounded build with weight carried low
@@ -277,7 +277,7 @@ a solid build with a generally even distribution of weight
 a rectangular build with good posture
 a solid build with good posture
 a sturdy build with weight carried low
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a solid build with strong shoulders
 a solid build with weight carried low
 a solid build with wide hips

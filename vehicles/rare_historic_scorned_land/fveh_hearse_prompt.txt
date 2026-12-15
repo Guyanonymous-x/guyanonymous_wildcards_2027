@@ -1,0 +1,2 @@
+__fveh_hearse_named_prompt__
+__fveh_hearse_look_prompt__

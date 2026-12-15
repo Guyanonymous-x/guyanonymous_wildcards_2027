@@ -1,0 +1,6 @@
+__fveh_rare_plane_named_prompt__
+__fveh_rare_plane_look_prompt__
+__fveh_historic_plane_named_prompt__
+__fveh_historic_plane_look_prompt__
+__fveh_scorned_plane_named_prompt__
+__fveh_scorned_plane_look_prompt__

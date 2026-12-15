@@ -1,0 +1,1 @@
+The location is an old town square. The layout is __city_old_town_square_layout__. The ground is __city_old_town_square_surface__. Details include __city_old_town_square_detail__. The scene has __city_old_town_square_activity__. Signage is __city_old_town_square_sign__. __city_conditions_sentence__.

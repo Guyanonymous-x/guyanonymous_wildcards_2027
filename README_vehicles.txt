@@ -1,22 +1,26 @@
-Guyanonymous' Wildcards 2027: Vehicles v2.0
+Guyanonymous' Wildcards 2027: Vehicles v3.0
 ===========================================
 
-File: Guyanonymous_Wildcards_2027_Vehicles_v2.0.zip (version v2.0)
-An add-on. Needs: People v2.0, Clothing v2.0 and Helpers v2.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Vehicles_v3.0.zip (version v3.0)
+An add-on. Needs: People v3.0, Clothing v3.0 and Helpers v3.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: vehicles (detailed, everyday, historic types, imagined, named real) and the vehicle brands.
 
-5,619 lists in 8 folders. 2,401 of them end in _prompt: each of those builds a whole prompt.
+16,347 lists in 12 folders. 4,087 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
   brands (1,288)
   detailed (2,076)
   everyday (365)
+  famous_cars (2,974)
+  famous_cycles (2,857)
   helpers (10)
   historic_types (238)
   imagined (514)
   named_real (1,127)
   pickers (1)
+  rare_historic_scorned_land (2,494)
+  rare_historic_scorned_rail_air_sea (2,403)
 
 Good first ones:
   __vx_prompt__
@@ -30,7 +34,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __vx_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_vehicles_v2.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __vx_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_vehicles_v3.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

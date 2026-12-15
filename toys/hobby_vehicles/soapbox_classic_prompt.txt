@@ -1,0 +1,4 @@
+The picture shows __soapbox_classic_medium__ __soapbox_classic_set__.
+The picture shows __soapbox_classic_long__ __soapbox_classic_set__.
+The picture shows __soapbox_classic_medium__ __soapbox_classic_place__. __soapbox_wrong__.
+The picture shows __soapbox_classic_medium__ __soapbox_classic_place__. __soapbox_with__.

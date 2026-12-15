@@ -98,3 +98,6 @@ __costume_gnome__
 __costume_lumberjack__
 __costume_beekeeper__
 __costume_cardqueen__
+__costume_nurse__
+__costume_nun__
+__costume_plaguegear__

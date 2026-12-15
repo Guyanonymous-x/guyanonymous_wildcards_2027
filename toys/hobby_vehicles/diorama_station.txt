@@ -1,0 +1,3 @@
+__diorama_station_short__
+__diorama_station_medium__
+__diorama_station_long__

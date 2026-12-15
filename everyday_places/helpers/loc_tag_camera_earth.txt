@@ -21,3 +21,4 @@ __loc_dwelling_underground_or_bermed_house_scene__
 __loc_dwelling_turf_house_scene__
 __loc_secret_cockfighting_pit_scene__
 __loc_wealth_ice_house_scene__
+__loc_outdoor_corn_maze_scene__

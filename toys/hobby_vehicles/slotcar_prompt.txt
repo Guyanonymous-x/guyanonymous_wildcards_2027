@@ -1,0 +1,5 @@
+__slotcar_1_32_sports_prompt__
+__slotcar_1_32_formula_prompt__
+__slotcar_1_24_raceway_prompt__
+__slotcar_ho_scale_prompt__
+__slotcar_drag_prompt__

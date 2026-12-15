@@ -1,0 +1,4 @@
+The picture shows __rcveh_drift_car_medium__ __rcveh_drift_car_set__.
+The picture shows __rcveh_drift_car_long__ __rcveh_drift_car_set__.
+The picture shows __rcveh_drift_car_medium__ __rcveh_drift_car_place__. __rcveh_wrong__.
+The picture shows __rcveh_drift_car_medium__ __rcveh_drift_car_place__. __rcveh_with__.

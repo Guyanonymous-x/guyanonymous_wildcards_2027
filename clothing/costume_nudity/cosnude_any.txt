@@ -98,3 +98,5 @@ __cosnude_gnome__
 __cosnude_lumberjack__
 __cosnude_beekeeper__
 __cosnude_cardqueen__
+__cosnude_nurse__
+__cosnude_nun__

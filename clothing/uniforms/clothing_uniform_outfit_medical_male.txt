@@ -132,3 +132,5 @@ an optician in a masculine cut (shop), in a white coat over a shirt and tie and 
 an optician in a masculine cut (shop), wearing a white coat over a shirt and tie, trousers and polished shoes, tailored in a masculine cut with a straight waist
 an optician in a masculine cut (shop), wearing a white coat over a shirt and tie, trousers and polished shoes, tailored in a masculine cut with a straight waist and carrying a pair of test frames
 an optician in a masculine cut, dressed in a white coat over a shirt and tie with trousers
+__clothing_uniform_era_plague__, in a masculine cut with a roomy chest and shoulders
+__clothing_uniform_era_nurse__, in a masculine cut with a roomy chest and shoulders

@@ -1,0 +1,4 @@
+The picture shows __toyrace_formula_medium__ __toyrace_formula_set__.
+The picture shows __toyrace_formula_long__ __toyrace_formula_set__.
+The picture shows __toyrace_formula_medium__ __toyrace_formula_place__. __toyrace_wrong__.
+The picture shows __toyrace_formula_medium__ __toyrace_formula_place__. __toyrace_with__.

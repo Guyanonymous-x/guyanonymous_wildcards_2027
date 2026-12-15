@@ -1,17 +1,17 @@
-Guyanonymous' Wildcards 2027: People v2.0
+Guyanonymous' Wildcards 2027: People v3.0
 =========================================
 
-File: Guyanonymous_Wildcards_2027_CORE_People_v2.0.zip (version v2.0)
-Part of the core: People, Clothing and Helpers are always installed together, all three at v2.0.
+File: Guyanonymous_Wildcards_2027_CORE_People_v3.0.zip (version v3.0)
+Part of the core: People, Clothing and Helpers are always installed together, all three at v3.0.
 
 What it holds: the bare physical appearance of people, without clothing: women, men, gender_diverse (trans, intersex, nonbinary) and anyone; by age band with Body, face_and_skin, Hair, Aids and Whole folders; shared features, builds, heritage, ages, plain nudity, body states, groups and life events.
 
-18,110 lists in 300 folders. 260 of them end in _prompt: each of those builds a whole prompt.
+18,174 lists in 300 folders. 260 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
   ages (1,367)
   anyone (2,792)
-  body (652)
+  body (716)
   demographics (63)
   features (649)
   gender_diverse (815)
@@ -35,7 +35,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __ill_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_people_v2.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __ill_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_people_v3.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

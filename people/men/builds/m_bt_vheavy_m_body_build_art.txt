@@ -64,7 +64,7 @@ a solid build with a generally even distribution of weight
 a stocky build with good posture
 a thick-bodied build with weight spread evenly over the whole body
 an overweight thick-set build
-a hourglass build with short legs
+an hourglass build with short legs
 a narrow-shouldered build with weight carried low
 a broad-bodied build with a deep belly fold above the hips
 a curvy build with wide hips
@@ -132,7 +132,7 @@ a thick-bodied build with a large, soft belly
 a heavily overweight obese build
 a heavily overweight obese build
 a heavily overweight obese build
-a hourglass build with long legs
+an hourglass build with long legs
 a heavily overweight obese build
 a severely obese very large build with a wide, heavy body
 a sturdy build with weight carried low
@@ -402,9 +402,9 @@ a heavily overweight obese build
 an overweight thick-set build
 a heavy big-bellied build
 an overweight thick-set build
-a hourglass build with a long torso
-a hourglass build with long legs
-a hourglass build with strong shoulders
+an hourglass build with a long torso
+an hourglass build with long legs
+an hourglass build with strong shoulders
 an inverted-triangle build with sloping shoulders
 a rectangular build with good posture
 a thick-set build with good posture
@@ -412,10 +412,10 @@ a morbidly obese massive build, rounded in every direction
 a heavily overweight obese build
 an obese large build with a wide soft body and thick limbs
 a barrel-chested sturdy build
-a hourglass build with short legs
-a hourglass build with strong shoulders
-a hourglass build with a long torso
-a hourglass build with sturdy thighs
+an hourglass build with short legs
+an hourglass build with strong shoulders
+an hourglass build with a long torso
+an hourglass build with sturdy thighs
 a heavyset build with a straight waist
 a heavily overweight obese build
 a morbidly obese massive build, rounded in every direction
@@ -426,7 +426,7 @@ an overweight thick-set build
 a heavily overweight obese build
 an overweight thick-set build
 a burly heavyset build
-a hourglass build with wide hips
+an hourglass build with wide hips
 a heavily overweight obese build
 a thick-set build with good posture
 an overweight thick-set build
@@ -633,7 +633,7 @@ a round-bodied build with weight spread evenly over the whole body
 a rounded build with weight carried low
 a burly heavyset build
 a narrow-shouldered build with narrow hips
-a hourglass build with wide hips
+an hourglass build with wide hips
 a thick-bodied build with a deep belly fold above the hips
 a heavy big-bellied build
 a rectangular build with a long torso
@@ -749,7 +749,7 @@ a heavy big-bellied build
 a stocky build with long legs
 an obese pear- or apple-shaped build with soft broad hips and belly
 an overweight thick-set build
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a heavy big-bellied build
 a full-figured build with a deep chest
 a thick-set build with good posture
@@ -898,21 +898,21 @@ a big, heavily built obese figure with a prominent belly
 a super-sized heavily obese build with deep soft folds
 a heavily overweight obese build
 a stooped build with a curved upper back and rounded shoulders
-a hourglass build with a long torso
+an hourglass build with a long torso
 an overweight thick-set build
 a heavily overweight obese build
 a heavily overweight obese build
-a hourglass build with long legs
+an hourglass build with long legs
 an apple-shaped build with narrow hips
-a hourglass build with short legs
+an hourglass build with short legs
 a dad-bod soft midsection build
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a heavily overweight obese build
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a sturdy build with a straight waist
 a full-figured build with a deep chest
 an obese large build with a wide soft body and thick limbs
-a hourglass build with wide hips
+an hourglass build with wide hips
 a curvy build with a short torso
 a heavily overweight obese build
 a dad-bod soft midsection build

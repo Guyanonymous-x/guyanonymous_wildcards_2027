@@ -1,0 +1,4 @@
+The picture shows __rcveh_buggy_medium__ __rcveh_buggy_set__.
+The picture shows __rcveh_buggy_long__ __rcveh_buggy_set__.
+The picture shows __rcveh_buggy_medium__ __rcveh_buggy_place__. __rcveh_wrong__.
+The picture shows __rcveh_buggy_medium__ __rcveh_buggy_place__. __rcveh_with__.

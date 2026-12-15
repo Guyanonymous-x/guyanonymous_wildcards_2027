@@ -1,0 +1,6 @@
+__fveh_rare_boat_named_prompt__
+__fveh_rare_boat_look_prompt__
+__fveh_historic_boat_named_prompt__
+__fveh_historic_boat_look_prompt__
+__fveh_scorned_boat_named_prompt__
+__fveh_scorned_boat_look_prompt__

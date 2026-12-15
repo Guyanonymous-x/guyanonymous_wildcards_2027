@@ -1,0 +1,3 @@
+__toyrace_friction_short__
+__toyrace_friction_medium__
+__toyrace_friction_long__

@@ -1,5 +1,5 @@
 a full-figured build with weight carried low
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a shapely build with full hips and a narrow waist
 a toned build with wide hips
 a soft-curved build with rounded buttocks and full thighs
@@ -18,7 +18,7 @@ a slender build with a defined waist
 a delicate build with a defined waist
 a narrow-shouldered build with good posture
 a sturdy build with long legs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a fleshy heavy full-figured build
 a long-limbed build with good posture
 a shapely build with a deep curve at the waist
@@ -74,7 +74,7 @@ a slender build with a narrow chest
 a barrel-chested build with sloping shoulders
 an apple-shaped build with sloping shoulders
 an apple-shaped build with strong shoulders
-a hourglass build with long legs
+an hourglass build with long legs
 a stocky build with good posture
 a solid build with wide hips
 a long-limbed build with sloping shoulders
@@ -117,7 +117,7 @@ a stocky build with a deep chest
 a solid build with a flat stomach
 an apple-shaped build with sturdy thighs
 a balanced build with a long torso
-a hourglass build with a long torso
+an hourglass build with a long torso
 a toned build with a long torso
 a delicate build with wide hips
 a balanced build with a soft midsection
@@ -139,7 +139,7 @@ a barrel-chested build with a long torso
 a stooped build with a curved upper back and rounded shoulders
 a soft build with short legs
 a heavyset build with sturdy thighs
-a hourglass build with wide hips
+an hourglass build with wide hips
 a balanced build with sloping shoulders
 a broad-shouldered build with strong shoulders
 a slight build with weight carried high
@@ -157,7 +157,7 @@ a balanced build with a deep chest
 a barrel-chested build with sturdy thighs
 a barrel-chested build with weight carried high
 a barrel-chested build with wide hips
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a barrel-chested sturdy build
 a broad-shouldered build with a deep chest
 a full-figured build with sturdy thighs
@@ -192,7 +192,7 @@ a solid build with a defined waist
 a medium build with a soft midsection
 a broad-shouldered build with a long torso
 a pear-shaped build with short legs
-a hourglass build with short legs
+an hourglass build with short legs
 a broad-shouldered build with strong shoulders
 a full-figured build with a long torso
 a curvy build with a deep chest
@@ -235,13 +235,13 @@ a delicate build with strong shoulders
 a delicate build with weight carried high
 a stiff, slightly shrunken build with a short, straight back
 a slender build with weight carried high
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a slight build with a short torso
 a delicate build with weight carried low
 a solid build with a deep chest
 a medium build with a deep chest
 a delicate build with wide hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a firm toned sturdy build
 a fleshy heavy full-figured build
 a light build with strong shoulders
@@ -281,21 +281,21 @@ a heavyset build with sturdy thighs
 an average everyday build
 an overweight thick-set build
 a barrel-chested sturdy build
-a hourglass build with a long torso
+an hourglass build with a long torso
 a dad-bod soft midsection build
-a hourglass build with long legs
-a hourglass build with short legs
-a hourglass build with strong shoulders
+an hourglass build with long legs
+an hourglass build with short legs
+an hourglass build with strong shoulders
 a soft rounded build
 a gentle soft low-slung build
 a stocky solid build
 a toned fit build
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a rugged weathered laborer's build
 a muscular build with broad shoulders
-a hourglass build with wide hips
+an hourglass build with wide hips
 a sturdy muscular build
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a light build with a defined waist
 a light build with a long torso
 a light build with a narrow chest

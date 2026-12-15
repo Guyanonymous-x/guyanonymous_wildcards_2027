@@ -1,0 +1,3 @@
+__slotcar_1_32_formula_short__
+__slotcar_1_32_formula_medium__
+__slotcar_1_32_formula_long__

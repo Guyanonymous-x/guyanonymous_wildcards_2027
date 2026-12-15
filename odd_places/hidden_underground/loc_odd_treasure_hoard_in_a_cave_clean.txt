@@ -1,0 +1,1 @@
+The location is a treasure hoard in a cave, a heap of gold, silver and jewels hidden deep inside a rock cave. Its materials are __loc_odd_treasure_hoard_in_a_cave_materials__. __loc_odd_treasure_hoard_in_a_cave_light__. __loc_odd_treasure_hoard_in_a_cave_signature__.

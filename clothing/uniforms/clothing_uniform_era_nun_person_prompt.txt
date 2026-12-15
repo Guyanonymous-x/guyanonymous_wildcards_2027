@@ -1,0 +1,6 @@
+The picture contains one person, Teresa. Teresa is __f_create_random_woman_short_named__ Teresa wears __clothing_uniform_era_nun__.
+The picture contains one person, Teresa. Teresa is __f_create_random_woman_short_named__ Teresa wears __clothing_uniform_era_nun__. Teresa stands with the whole body in the frame, space above her head and a strip of floor below her feet.
+The picture contains one person, Mei. Mei is __f_create_random_woman_short_named__ Mei wears __clothing_uniform_era_nun__.
+The picture contains one person, Mei. Mei is __f_create_random_woman_short_named__ Mei wears __clothing_uniform_era_nun__. Mei stands with the whole body in the frame, space above her head and a strip of floor below her feet.
+The picture contains one person, Sasha. Sasha is __any_create_random_mix_10_45_45_person_short_named__ Sasha wears __clothing_uniform_era_nun__.
+The picture contains one person, Sasha. Sasha is __any_create_random_mix_10_45_45_person_short_named__ Sasha wears __clothing_uniform_era_nun__. Sasha stands with the whole body in the frame, space above Sasha's head and a strip of floor below Sasha's feet.

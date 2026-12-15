@@ -132,3 +132,5 @@ an optician (shop), in a white coat over a shirt and tie and trousers and polish
 an optician (shop), wearing a white coat over a shirt and tie, trousers and polished shoes
 an optician (shop), wearing a white coat over a shirt and tie, trousers and polished shoes and carrying a pair of test frames
 an optician, dressed in a white coat over a shirt and tie with trousers
+__clothing_uniform_era_plague__
+__clothing_uniform_era_nurse__

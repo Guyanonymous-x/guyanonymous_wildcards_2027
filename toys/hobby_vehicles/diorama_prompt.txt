@@ -1,0 +1,8 @@
+__diorama_mountain_tunnel_prompt__
+__diorama_town_street_prompt__
+__diorama_station_prompt__
+__diorama_trestle_bridge_prompt__
+__diorama_farm_prompt__
+__diorama_winter_village_prompt__
+__diorama_raceway_grandstand_prompt__
+__diorama_rock_course_prompt__

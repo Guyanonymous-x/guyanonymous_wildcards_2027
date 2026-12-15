@@ -1,0 +1,1 @@
+The location is the Amber Room in the Catherine Palace at Tsarskoye Selo near Saint Petersburg, a palace room whose walls are covered in panels of polished amber. Its materials are __loc_odd_amber_room_materials__. __loc_odd_amber_room_light__. __loc_odd_amber_room_signature__.

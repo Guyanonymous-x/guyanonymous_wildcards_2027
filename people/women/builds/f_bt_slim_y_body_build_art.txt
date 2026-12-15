@@ -6,7 +6,7 @@ an average build with strong shoulders
 a rectangular build with narrow hips
 a slender graceful build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slight build with sturdy thighs
 a willowy build with a flat stomach
 a medium build with a deep chest
@@ -22,20 +22,20 @@ a slender graceful build
 a curvy build with narrow hips
 a slender build with narrow hips
 a slender build with a generally even distribution of weight
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a medium build with a generally even distribution of weight
 a toned build with sturdy thighs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a V-shaped build with short legs
 a slender graceful build
 a rangy build with a soft midsection
 a slender athletic build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a svelte build with a small waist and slim thighs
 a trim build with light shoulders and long legs
 a willowy build with a soft midsection
 a delicate build with a long torso
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 an inverted-triangle build with sloping shoulders
 a stooped build with a curved upper back and rounded shoulders
 a slender build with weight carried low
@@ -52,38 +52,38 @@ a slender graceful build
 a lithe build with light shoulders and long legs
 a slender graceful build
 a long-limbed build with a soft midsection
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rangy build with long legs
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender build with a defined waist
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 an inverted-triangle build with a long torso
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a svelte build with a smooth, narrow torso
 a slender graceful build
 an inverted-triangle build with weight carried low
 an inverted-triangle build with a long torso
 a slender graceful build
 a trim build with long, narrow limbs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a willowy build with a flat stomach
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a fine-boned build with a flat stomach and narrow hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a light build with a narrow chest
 a slender athletic build
 a lithe build with a smooth, narrow torso
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a lean wiry athletic build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slight build with a deep chest
 a soft build with a straight waist
 a V-shaped build with narrow hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a curvy build with a short torso
 a willowy build with a narrow chest
 a bent, shrunken build with a curved spine
@@ -93,14 +93,14 @@ a slender graceful build
 a medium build with a long torso
 a slender graceful build
 a slender build with narrow hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a long-limbed build with a long torso
 an athletic build with a straight waist
 a slender build with a narrow chest
 a delicate build with wide hips
 a balanced build with a long torso
 a shrunken frame with a short, curved back and thin, loose skin
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rectangular build with good posture
 a delicate build with a short torso
 a narrow-shouldered build with good posture
@@ -122,9 +122,9 @@ a softened build with a thickened middle and thinner limbs
 a lithe build with long, narrow limbs
 a svelte build with a flat stomach and narrow hips
 a trim build with a small waist and slim thighs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a delicate build with weight carried low
 a fine-boned build with light shoulders and long legs
 a lithe build with a flat stomach and narrow hips
@@ -133,17 +133,17 @@ a light build with slim thighs
 a soft build with a generally even distribution of weight
 a slender athletic build
 an inverted-triangle build with narrow hips
-a delicate sturdy small build
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a tall gangly awkward build
 a svelte build with a small waist and slim thighs
 a pear-shaped build with a straight waist
 a trim build with light shoulders and long legs
 a medium build with narrow hips
 a delicate build with a defined waist
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a fine-boned build with a smooth, narrow torso
 a slender graceful build
 a tall gangly awkward build
@@ -161,21 +161,21 @@ a slender graceful build
 a fine-boned build with long, narrow limbs
 a slender graceful build
 a delicate build with short legs
-a delicate sturdy small build
-a delicate sturdy small build
-a hourglass curvy proportioned build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
+an hourglass curvy proportioned build
 a rectangular build with a generally even distribution of weight
 a lithe build with light shoulders and long legs
 a slender graceful build
 a medium build with a soft midsection
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a svelte build with a smooth, narrow torso
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a trim build with long, narrow limbs
 a slender graceful build
 a slender graceful build
 a fine-boned build with a flat stomach and narrow hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a balanced build with a straight waist
 a lithe build with a smooth, narrow torso
@@ -185,7 +185,7 @@ a slender graceful build
 a willowy build with weight carried high
 a wiry build with strong shoulders
 an athletic build with a straight waist
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a slender build with weight carried low
 a trim build with a small waist and slim thighs
 a fine-boned build with light shoulders and long legs
@@ -197,12 +197,12 @@ a rectangular build with narrow hips
 a toned build with a flat stomach
 a curvy build with a long torso
 a svelte build with a small waist and slim thighs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a light build with slim thighs
 a trim build with light shoulders and long legs
 a V-shaped build with narrow hips
 a narrow-shouldered build with a defined waist
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a curvy build with good posture
 a rectangular build with sloping shoulders
 a soft build with a short torso
@@ -214,13 +214,13 @@ a slender graceful build
 a slight build with a narrow chest
 a slender build with a straight waist
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a wiry build with weight carried high
 a willowy build with a flat stomach
 a toned build with sturdy thighs
 an average build with good posture
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a slender graceful build
 a slender graceful build
@@ -231,24 +231,24 @@ a slender graceful build
 a fine-boned build with long, narrow limbs
 an athletic build with a defined waist
 a slender graceful build
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a delicate build with weight carried high
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a lithe build with light shoulders and long legs
 a svelte build with a smooth, narrow torso
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a balanced build with sloping shoulders
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a light build with a narrow chest
 a slight build with a narrow chest
 a wiry build with long legs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a trim build with long, narrow limbs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a fine-boned build with a flat stomach and narrow hips
 a slender build with narrow hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a strong build with good posture
 a medium build with a soft midsection
 a lithe build with a smooth, narrow torso
@@ -257,7 +257,7 @@ a narrow-shouldered build with a defined waist
 a firm toned sturdy build
 a lean build with a narrow chest
 a narrow-shouldered build with good posture
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a light build with sturdy thighs
 a medium build with sturdy thighs
 an athletic build with a soft midsection
@@ -268,12 +268,12 @@ a slender graceful build
 a slender graceful build
 a slender graceful build
 an athletic build with a defined waist
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender build with a flat stomach
 a slender athletic build
-a hourglass build with short legs
+an hourglass build with short legs
 an average build with strong shoulders
-a hourglass build with slim thighs
+an hourglass build with slim thighs
 a wiry build with slim thighs
 a slender build with a straight waist
 a V-shaped build with narrow hips
@@ -283,26 +283,26 @@ a curvy build with wide hips
 a delicate build with strong shoulders
 a wiry build with sturdy thighs
 a long-limbed build with good posture
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a lean build with strong shoulders
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a light build with strong shoulders
 a slender build with a straight waist
 a balanced build with a long torso
 a rounded build with a straight waist
 a medium build with strong shoulders
 a slender graceful build
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a rectangular build with narrow hips
 a long-limbed build with good posture
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a delicate build with weight carried high
-a delicate sturdy small build
-a hourglass curvy proportioned build
+a small, delicate-boned but sturdy build
+an hourglass curvy proportioned build
 a V-shaped build with narrow hips
 a pear-shaped build with a defined waist
 a slender graceful build
@@ -310,29 +310,29 @@ a rectangular build with strong shoulders
 a wiry build with slim thighs
 a light build with long legs
 a rounded build with a soft midsection
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a narrow-shouldered build with slim thighs
 a slender athletic build
 a curvy build with slim thighs
 a curvy build with slim thighs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a narrow-shouldered build with narrow hips
-a delicate sturdy small build
-a hourglass curvy proportioned build
+a small, delicate-boned but sturdy build
+an hourglass curvy proportioned build
 a light build with a long torso
 a slender build with strong shoulders
 a slender graceful build
 a soft build with a defined waist
 a slender build with a generally even distribution of weight
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a strong build with good posture
 a strong build with slim thighs
 a slender graceful build
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a light build with a narrow chest
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 an athletic build with wide hips
 a willowy build with strong shoulders
 a rectangular build with sloping shoulders
@@ -351,14 +351,14 @@ a medium build with a long torso
 a curvy build with sturdy thighs
 a stooped build with a curved upper back and rounded shoulders
 a slight build with sturdy thighs
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a lithe build with long, narrow limbs
 a curvy build with wide hips
 a slender athletic build
 a medium build with sturdy thighs
 a long-limbed build with sloping shoulders
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a medium build with narrow hips
 a delicate build with wide hips
 an inverted-triangle build with narrow hips
@@ -370,12 +370,12 @@ a slender delicate frail body build
 a slender graceful build
 a slender build with weight carried high
 a slender graceful build
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a V-shaped build with a flat stomach
-a hourglass build with short legs
-a delicate sturdy small build
+an hourglass build with short legs
+a small, delicate-boned but sturdy build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slight build with narrow hips
 a trim build with a small waist and slim thighs
 a slender graceful build
@@ -386,22 +386,22 @@ a fine-boned build with light shoulders and long legs
 a soft build with weight carried low
 a lithe build with a flat stomach and narrow hips
 a narrow-shouldered build with weight carried low
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a slender graceful build
 a svelte build with a small waist and slim thighs
 a lean build with a flat stomach
 a firm toned sturdy build
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a soft build with a short torso
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rangy build with a soft midsection
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a trim build with light shoulders and long legs
 a rounded build with long legs
 a firm toned sturdy build
 a long-limbed build with good posture
 an athletic build with wide hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a balanced build with a straight waist
 a fine-boned build with a smooth, narrow torso
@@ -418,19 +418,19 @@ a rounded build with a deep chest
 a svelte build with light shoulders and long legs
 a soft build with sloping shoulders
 a rangy build with a flat stomach
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a trim build with a smooth, narrow torso
 a slender graceful build
 a long-limbed build with a defined waist
 a fine-boned build with long, narrow limbs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a slender build with a straight waist
 a slender graceful build
 a toned build with wide hips
 a rectangular build with narrow hips
 a lean build with a narrow chest
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a rangy build with short legs
 a slender build with weight carried high
@@ -442,7 +442,7 @@ a slender build with a narrow chest
 a medium build with weight carried high
 a slender graceful build
 a curvy build with slim thighs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rectangular build with a short torso
 a fine-boned build with a flat stomach and narrow hips
 a lithe build with a smooth, narrow torso
@@ -460,23 +460,23 @@ a narrow-shouldered build with good posture
 a curvy build with a defined waist
 an athletic build with weight carried high
 a balanced build with weight carried high
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a wiry build with sturdy thighs
 a curvy build with wide hips
 a delicate build with strong shoulders
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a balanced build with a deep chest
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a wiry build with a soft midsection
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a toned build with a long torso
 a lean build with strong shoulders
 a medium build with a defined waist
 a light build with strong shoulders
 a slender build with weight carried high
 a delicate build with weight carried low
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a delicate build with weight carried low
 a slight build with a deep chest
 an inverted-triangle build with narrow hips
@@ -492,7 +492,7 @@ a rounded build with short legs
 a V-shaped build with a flat stomach
 a slender graceful build
 a wiry build with good posture
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a pear-shaped build with short legs
 a slender build with narrow hips
 a slender graceful build
@@ -507,37 +507,37 @@ a curvy build with a narrow chest
 a rounded build with a soft midsection
 a skinny bony fragile build
 a slender build with strong shoulders
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a curvy build with slim thighs
 a slender graceful build
 a curvy build with a short torso
 a V-shaped build with a narrow chest
 a slender delicate frail body build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a small-framed, frail, bird-boned build with thin, loose skin
 a light build with a defined waist
 an inverted-triangle build with a flat stomach
-a hourglass curvy proportioned build
-a delicate sturdy small build
+an hourglass curvy proportioned build
+a small, delicate-boned but sturdy build
 a curvy build with a generally even distribution of weight
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a soft build with a defined waist
 a narrow-shouldered build with weight carried low
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a strong build with good posture
 a strong build with slim thighs
 a slight build with short legs
 a shrunken frame with a short, curved back and thin, loose skin
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a willowy build with strong shoulders
 a slender build with a generally even distribution of weight
 an inverted-triangle build with narrow hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender build with weight carried high
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a wiry build with strong shoulders
 a long-limbed build with sloping shoulders
 a light build with a narrow chest
@@ -550,7 +550,7 @@ a soft build with short legs
 a trim build with a small waist and slim thighs
 a slender graceful build
 a medium build with good posture
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a delicate build with weight carried high
 a fine-boned build with light shoulders and long legs
 a balanced build with weight carried high
@@ -561,9 +561,9 @@ a delicate build with a long torso
 a slender graceful build
 a trim build with light shoulders and long legs
 a fine-boned build with a smooth, narrow torso
-a hourglass build with a long torso
+an hourglass build with a long torso
 a lithe build with a small waist and slim thighs
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a svelte build with light shoulders and long legs
 a medium build with a generally even distribution of weight
 a slight build with a short torso
@@ -571,41 +571,41 @@ an inverted-triangle build with a flat stomach
 a wiry build with weight carried high
 a V-shaped build with weight carried high
 an average build with good posture
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rangy build with a flat stomach
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a trim build with a smooth, narrow torso
 a stiff, slightly shrunken build with a short, straight back
 a slender athletic build
 a slender build with a narrow chest
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a delicate build with a short torso
 a curvy build with narrow hips
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a fine-boned build with long, narrow limbs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a lithe build with light shoulders and long legs
 a slender graceful build
 a delicate build with strong shoulders
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a delicate build with wide hips
 a svelte build with a smooth, narrow torso
-a hourglass build with slim thighs
-a delicate sturdy small build
+an hourglass build with slim thighs
+a small, delicate-boned but sturdy build
 a long-limbed build with a long torso
 a trim build with long, narrow limbs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a slender graceful build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a fine-boned build with a flat stomach and narrow hips
 a lithe build with a smooth, narrow torso
 a slight build with narrow hips
-a hourglass build with wide hips
+an hourglass build with wide hips
 a wiry build with a generally even distribution of weight
 a slender build with weight carried low
 a medium build with a long torso
@@ -613,21 +613,21 @@ a firm toned sturdy build
 a slender graceful build
 a medium build with a generally even distribution of weight
 an athletic build with a defined waist
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a pear-shaped build with weight carried low
 an athletic build with a generally even distribution of weight
 a soft build with a narrow chest
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a slender graceful build
 a medium build with narrow hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a balanced build with sloping shoulders
 a tall gangly awkward build
 a medium build with good posture
 a curvy build with long legs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rangy build with weight carried high
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a V-shaped build with weight carried low
 a slender athletic build
 a long-limbed build with a soft midsection
@@ -637,13 +637,13 @@ a slender graceful build
 a V-shaped build with a straight waist
 an inverted-triangle build with weight carried low
 a light build with a defined waist
-a delicate sturdy small build
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a delicate build with short legs
 an athletic build with a straight waist
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rangy build with a narrow chest
 an athletic build with slim thighs
 a slender graceful build
@@ -651,41 +651,41 @@ an athletic build with sloping shoulders
 a delicate build with weight carried low
 a lean build with a narrow chest
 an athletic build with weight carried high
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 an athletic build with wide hips
 a slender build with weight carried high
 a slender graceful build
 an inverted-triangle build with a flat stomach
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a soft build with a narrow chest
-a delicate sturdy small build
-a hourglass curvy proportioned build
+a small, delicate-boned but sturdy build
+an hourglass curvy proportioned build
 a toned build with wide hips
 a wiry build with long legs
-a hourglass build with wide hips
+an hourglass build with wide hips
 a slender graceful build
 an average build with strong shoulders
 a medium build with a generally even distribution of weight
 a narrow-shouldered build with narrow hips
 a firm toned sturdy build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a lean build with strong shoulders
 a slender graceful build
 a slender graceful build
 a slender athletic build
 a bent, shrunken build with a curved spine
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a curvy build with a deep chest
 a medium build with a short torso
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rectangular build with a short torso
 a soft build with a soft midsection
 a rounded build with a soft midsection
-a hourglass build with a long torso
-a delicate sturdy small build
+an hourglass build with a long torso
+a small, delicate-boned but sturdy build
 a delicate build with weight carried high
 a curvy build with a defined waist
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a curvy build with long legs
 a curvy build with wide hips
 a medium build with a deep chest
@@ -696,39 +696,39 @@ a medium build with sloping shoulders
 a narrow-shouldered build with slim thighs
 a balanced build with a soft midsection
 a delicate build with strong shoulders
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a soft build with sloping shoulders
 a firm toned sturdy build
 a rangy build with a flat stomach
-a hourglass build with strong shoulders
-a delicate sturdy small build
+an hourglass build with strong shoulders
+a small, delicate-boned but sturdy build
 a slender graceful build
 a medium build with sloping shoulders
 a slender athletic build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a lean build with strong shoulders
 a light build with strong shoulders
 a medium build with strong shoulders
 a slender graceful build
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a lean wiry athletic build
 a slender build with weight carried low
 a medium build with a long torso
 a slight build with a short torso
 a slight build with short legs
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a toned build with short legs
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a delicate build with a short torso
 a light build with strong shoulders
 an athletic build with a generally even distribution of weight
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a toned build with short legs
 a pear-shaped build with a defined waist
 a medium build with sturdy thighs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 an average build with good posture
 a pear-shaped build with a straight waist
 a slender graceful build
@@ -744,27 +744,27 @@ a rounded build with a straight waist
 a rounded build with a soft midsection
 a slender graceful build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a medium build with strong shoulders
 a rounded build with wide hips
 a skinny bony fragile build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a light build with long legs
 a slender build with strong shoulders
 a V-shaped build with a straight waist
 a V-shaped build with a narrow chest
 a V-shaped build with a narrow chest
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a slender build with weight carried low
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a soft build with weight carried low
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a delicate build with a long torso
 a slender delicate frail body build
 a medium build with a deep chest
@@ -773,11 +773,11 @@ a slender graceful build
 a slender graceful build
 a balanced build with a deep chest
 a soft build with a defined waist
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 an average build with good posture
 a strong build with good posture
 a strong build with slim thighs
-a hourglass build with long legs
+an hourglass build with long legs
 a rounded build with a deep chest
 a soft build with a straight waist
 a rangy build with a narrow chest
@@ -791,7 +791,7 @@ a lithe build with long, narrow limbs
 a svelte build with a flat stomach and narrow hips
 a trim build with a small waist and slim thighs
 a fine-boned build with light shoulders and long legs
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 an athletic build with weight carried high
 a lithe build with a flat stomach and narrow hips
 a svelte build with a small waist and slim thighs
@@ -804,51 +804,51 @@ a rectangular build with a long torso
 a rangy build with weight carried high
 a medium build with a short torso
 a medium build with sloping shoulders
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slight build with a narrow chest
 a delicate build with weight carried high
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a willowy build with strong shoulders
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a willowy build with sturdy thighs
 a rounded build with short legs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a fine-boned build with a smooth, narrow torso
 a lithe build with a small waist and slim thighs
 a slight build with weight carried high
 a svelte build with light shoulders and long legs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a balanced build with short legs
 a narrow-shouldered build with slim thighs
 a slender graceful build
 a trim build with a smooth, narrow torso
 a fine-boned build with long, narrow limbs
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a narrow-shouldered build with narrow hips
 a rangy build with good posture
 a slender graceful build
 a slender athletic build
 a slender build with a narrow chest
-a hourglass build with slim thighs
-a delicate sturdy small build
+an hourglass build with slim thighs
+a small, delicate-boned but sturdy build
 a rectangular build with strong shoulders
 a slender graceful build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a lithe build with light shoulders and long legs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a svelte build with a smooth, narrow torso
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a V-shaped build with a defined waist
 a rounded build with a narrow chest
 a delicate build with a short torso
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a V-shaped build with a narrow chest
 a light build with sturdy thighs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a balanced build with weight carried high
 a slender graceful build
@@ -857,28 +857,28 @@ a slender graceful build
 a slight build with a narrow chest
 a rounded build with short legs
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a delicate build with short legs
 a slender graceful build
 a medium build with a short torso
 a trim build with long, narrow limbs
 a rectangular build with sturdy thighs
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a fine-boned build with a flat stomach and narrow hips
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a lithe build with a smooth, narrow torso
 an inverted-triangle build with a defined waist
 a slender graceful build
 a delicate build with a long torso
 a delicate build with wide hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a toned build with weight carried low
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a wiry build with good posture
 a lean build with a flat stomach
 a slender graceful build
@@ -886,42 +886,42 @@ a V-shaped build with a deep chest
 a light build with a long torso
 a V-shaped build with a defined waist
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a V-shaped build with a straight waist
 a delicate build with weight carried low
 a lean build with a flat stomach
 a skinny bony fragile build
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a stiff, slightly shrunken build with a short, straight back
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender build with a flat stomach
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a delicate build with short legs
 a lean wiry athletic build
-a hourglass build with long legs
+an hourglass build with long legs
 a medium build with weight carried high
 a medium build with narrow hips
 a slender graceful build
 a narrow-shouldered build with weight carried low
 a willowy build with a defined waist
 a curvy build with a generally even distribution of weight
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a medium build with a short torso
 a slender build with narrow hips
 a rangy build with a flat stomach
 a slender graceful build
 a slender graceful build
 a delicate build with a long torso
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender build with a straight waist
 a V-shaped build with short legs
 a slender graceful build
 a medium build with good posture
 a rangy build with a narrow chest
-a hourglass curvy proportioned build
-a delicate sturdy small build
+an hourglass curvy proportioned build
+a small, delicate-boned but sturdy build
 a balanced build with a long torso
 a small-framed, frail, bird-boned build with thin, loose skin
 a light build with slim thighs
@@ -937,19 +937,19 @@ a toned build with weight carried low
 a V-shaped build with sloping shoulders
 a curvy build with a deep chest
 a V-shaped build with weight carried high
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a lean wiry athletic build
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a willowy build with weight carried high
 a slender graceful build
 a slender build with a flat stomach
 a slender graceful build
 a soft build with short legs
-a hourglass build with slim thighs
-a delicate sturdy small build
+an hourglass build with slim thighs
+a small, delicate-boned but sturdy build
 a slender graceful build
 a soft build with a soft midsection
 a pear-shaped build with a defined waist
@@ -959,12 +959,12 @@ a slight build with narrow hips
 a narrow-shouldered build with weight carried low
 a slender graceful build
 a slender graceful build
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a slender graceful build
 an athletic build with a defined waist
 a slender graceful build
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 an athletic build with a generally even distribution of weight
 an athletic build with a soft midsection
 an athletic build with a straight waist
@@ -972,29 +972,29 @@ a narrow-shouldered build with slim thighs
 an athletic build with slim thighs
 an athletic build with sloping shoulders
 a slender graceful build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a V-shaped build with a deep chest
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 an athletic build with weight carried high
 a slender graceful build
 a slender graceful build
 a medium build with weight carried high
 a medium build with narrow hips
 an athletic build with wide hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a balanced build with a deep chest
 an average build with strong shoulders
 a slender graceful build
 a medium build with sturdy thighs
 a soft build with a defined waist
-a hourglass curvy proportioned build
+an hourglass curvy proportioned build
 a slender athletic build
-a delicate sturdy small build
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a balanced build with a soft midsection
 a rounded build with wide hips
 a narrow-shouldered build with good posture
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a slender graceful build
 a bent, shrunken build with a curved spine

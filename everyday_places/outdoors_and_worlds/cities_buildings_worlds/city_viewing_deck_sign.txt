@@ -1,0 +1,4 @@
+a sign by the lift doors reading "Viewing Deck Level __name_number_small__"
+a small plaque on the rail reading "__name_town__ Tower"
+a painted sign on the wall reading "Please Do Not Lean Over the Edge"
+an arrow sign reading "Way Down" pointing to the stairs

@@ -169,7 +169,7 @@ a heavyset build with sloping shoulders
 an average everyday build
 a heavyset build with sturdy thighs
 an average everyday build
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 an overweight thick-set build
 a light build with a defined waist
 an overweight thick-set build
@@ -189,7 +189,7 @@ a curvy build with a deep chest
 a pear-shaped build with weight carried low
 a light build with strong shoulders
 a light build with sturdy thighs
-a hourglass build with wide hips
+an hourglass build with wide hips
 a dad-bod soft midsection build
 an overweight thick-set build
 a long-limbed build with a defined waist
@@ -384,7 +384,7 @@ an overweight thick-set build
 a soft build with weight carried low
 an average everyday build
 a dad-bod soft midsection build
-a hourglass build with wide hips
+an hourglass build with wide hips
 a barrel-chested sturdy build
 an average everyday build
 a stocky build with a deep chest
@@ -425,7 +425,7 @@ an athletic build with a defined waist
 a soft rounded build
 an athletic build with a generally even distribution of weight
 a stocky build with a short torso
-a hourglass build with a long torso
+an hourglass build with a long torso
 an average everyday build
 a full-figured build with weight carried low
 an average everyday build
@@ -448,7 +448,7 @@ a toned build with a flat stomach
 a heavyset build with good posture
 a dad-bod soft midsection build
 an average build with strong shoulders
-a hourglass build with long legs
+an hourglass build with long legs
 an overweight thick-set build
 a dad-bod soft midsection build
 a curvy build with a short torso
@@ -513,22 +513,22 @@ a rounded build with short legs
 a thick-set build with long legs
 a heavyset build with sturdy thighs
 a balanced build with sloping shoulders
-a hourglass build with a long torso
+an hourglass build with a long torso
 a soft rounded build
 a sturdy build with wide hips
 a soft build with sloping shoulders
 an apple-shaped build with a short torso
 a gentle soft low-slung build
 an overweight thick-set build
-a hourglass build with long legs
+an hourglass build with long legs
 a rugged weathered laborer's build
 a barrel-chested sturdy build
-a hourglass build with short legs
-a hourglass build with strong shoulders
+an hourglass build with short legs
+an hourglass build with strong shoulders
 a heavyset build with a long torso
 a dad-bod soft midsection build
 an overweight thick-set build
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 an average build with good posture
 a medium build with weight carried high
 a stiff, slightly shrunken build with a short, straight back
@@ -546,7 +546,7 @@ a stooped build with a curved upper back and rounded shoulders
 a soft build with sloping shoulders
 a thick-set build with long legs
 a light build with sturdy thighs
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a delicate build with strong shoulders
 a long-limbed build with a defined waist
 a long-limbed build with a long torso
@@ -619,7 +619,7 @@ a dad-bod soft midsection build
 an athletic build with a soft midsection
 a rounded build with a narrow chest
 a medium build with a deep chest
-a hourglass build with a long torso
+an hourglass build with a long torso
 an apple-shaped build with sloping shoulders
 a barrel-chested sturdy build
 a rounded build with a deep chest
@@ -784,8 +784,8 @@ a pear-shaped build with a defined waist
 an average everyday build
 a soft-curved build with a full chest line and wide hips
 a soft rounded build
-a hourglass build with strong shoulders
-a hourglass build with sturdy thighs
+an hourglass build with strong shoulders
+an hourglass build with sturdy thighs
 a sturdy build with weight carried low
 an overweight thick-set build
 a rounded build with a soft midsection
@@ -801,7 +801,7 @@ a slight build with a deep chest
 a dad-bod soft midsection build
 a heavyset build with sturdy thighs
 a curvy build with long legs
-a hourglass build with short legs
+an hourglass build with short legs
 a gentle soft low-slung build
 a sturdy muscular build
 an average everyday build
@@ -927,7 +927,7 @@ a barrel-chested build with weight carried high
 a dad-bod soft midsection build
 an average everyday build
 a full-figured build with a deep chest
-a hourglass build with long legs
+an hourglass build with long legs
 an athletic build with a defined waist
 a barrel-chested build with wide hips
 a bent, shrunken build with a curved spine
@@ -937,7 +937,7 @@ a long-limbed build with sloping shoulders
 a broad-shouldered build with strong shoulders
 a curvy build with a defined waist
 a slight build with sturdy thighs
-a hourglass build with wide hips
+an hourglass build with wide hips
 a stocky build with long legs
 a full-figured build with sturdy thighs
 an average everyday build
@@ -948,7 +948,7 @@ an overweight thick-set build
 a delicate build with a defined waist
 a delicate build with a long torso
 a delicate build with a long torso
-a hourglass build with short legs
+an hourglass build with short legs
 a delicate build with a short torso
 a delicate build with short legs
 a delicate build with strong shoulders

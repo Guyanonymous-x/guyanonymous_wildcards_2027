@@ -1,0 +1,6 @@
+__fveh_rare_bus_named_prompt__
+__fveh_rare_bus_look_prompt__
+__fveh_historic_bus_named_prompt__
+__fveh_historic_bus_look_prompt__
+__fveh_scorned_bus_named_prompt__
+__fveh_scorned_bus_look_prompt__

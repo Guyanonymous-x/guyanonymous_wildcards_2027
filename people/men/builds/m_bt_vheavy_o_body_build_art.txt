@@ -132,7 +132,7 @@ a padded build with a round face and a full neck
 a very large heavy build with a broad body that fills the frame
 a curvy build with narrow hips
 a heavy big-bellied build
-a hourglass build with long legs
+an hourglass build with long legs
 an obese large build with a wide soft body and thick limbs
 a round-bodied build with weight spread evenly over the whole body
 an apple-shaped build with a short torso
@@ -471,7 +471,7 @@ an apple-shaped build with narrow hips
 an overweight thick-set build
 a heavily overweight obese build
 a super-sized heavily obese build with deep soft folds
-a hourglass build with short legs
+an hourglass build with short legs
 a heavyset build with a long torso
 a dad-bod soft midsection build
 a rectangular build with sturdy thighs
@@ -498,14 +498,14 @@ a burly heavyset build
 a softened build with a thickened middle and thinner limbs
 a stooped build with a curved upper back and rounded shoulders
 a dad-bod soft midsection build
-a hourglass build with a long torso
+an hourglass build with a long torso
 a big, heavily built obese figure with a prominent belly
 an overweight thick-set build
-a hourglass build with long legs
+an hourglass build with long legs
 an overweight thick-set build
 a rectangular build with a short torso
 a heavily overweight obese build
-a hourglass build with short legs
+an hourglass build with short legs
 a soft rounded build
 a heavily overweight obese build
 a broad build with a soft midsection
@@ -513,14 +513,14 @@ an inverted-triangle build with weight carried low
 a heavily overweight obese build
 a heavy big-bellied build
 a heavily overweight obese build
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a soft rounded build
 a gentle soft low-slung build
 a thick-set build with good posture
 a rounded build with short legs
 a heavy big-bellied build
 an overweight thick-set build
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 an overweight thick-set build
 a super-sized heavily obese build with deep soft folds
 a stocky build with good posture
@@ -528,7 +528,7 @@ an obese pear- or apple-shaped build with soft broad hips and belly
 a heavily overweight obese build
 a heavy big-bellied build
 a full-figured build with weight carried low
-a hourglass build with wide hips
+an hourglass build with wide hips
 an overweight thick-set build
 a softened build with a thickened middle and thinner limbs
 an overweight thick-set build
@@ -555,7 +555,7 @@ a burly heavyset build
 a powerlifter thick strong build
 an inverted-triangle build with a long torso
 a rounded build with long legs
-a hourglass build with sturdy thighs
+an hourglass build with sturdy thighs
 a rectangular build with narrow hips
 a heavily overweight obese build
 a severely obese very large build with a wide, heavy body
@@ -673,7 +673,7 @@ a stocky build with a deep chest
 a stocky build with a short torso
 a stocky build with a straight waist
 an apple-shaped build with a long torso
-a hourglass build with a long torso
+an hourglass build with a long torso
 a very heavy rounded obese build
 a big, heavily built obese figure with a prominent belly
 a stocky build with good posture
@@ -850,7 +850,7 @@ a very large heavy build with a broad body that fills the frame
 a sturdy build with a narrow chest
 a strong build with good posture
 a heavy big-bellied build
-a hourglass build with strong shoulders
+an hourglass build with strong shoulders
 a heavily overweight obese build
 a heavy build with wide, soft hips
 an apple-shaped build with long legs
@@ -961,7 +961,7 @@ a fleshy build with a deep belly fold above the hips
 a plump build with a large, soft belly
 a long-limbed build with good posture
 a morbidly obese massive build, rounded in every direction
-a hourglass build with wide hips
+an hourglass build with wide hips
 a soft build with a soft midsection
 a curvy build with good posture
 a heavy big-bellied build

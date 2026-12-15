@@ -21,3 +21,4 @@ __loc_odd_orangery_scene__
 __loc_odd_dime_museum_scene__
 __loc_odd_diorama_hall_scene__
 __loc_odd_camera_obscura_scene__
+__loc_odd_amber_room_scene__

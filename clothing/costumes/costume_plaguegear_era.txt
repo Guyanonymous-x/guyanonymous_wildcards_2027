@@ -1,0 +1,17 @@
+a Black Death physician's long dark wool gown, wool hood and close white linen coif
+a Venice lazaretto attendant's long smock of stiff waxed linen, dark wool tunic and close white linen cap
+a 1619 Paris plague doctor's long waxed leather coat, wide-brimmed leather hat and beaked leather mask with round glass eye lenses
+a 1656 Rome plague doctor's ankle-length waxed black coat, wide-brimmed black hat and pale leather beaked mask with round glass eye lenses
+a 1665 London plague searcher's dark brown wool gown, white linen apron, white linen coif and slim red-painted wooden wand
+a 1665 London plague body bearer's coarse dark wool jacket, long brown leather apron and linen cloth tied over the nose and mouth
+a 1720 Marseille plague doctor's long dark cordovan leather coat, leather hood and leather mask with round glass eye lenses and a long nose case
+a 1910 Manchurian plague doctor's white cotton gown, white cotton cap and white gauze-and-cotton-wool mask tied behind the head
+a 1918 influenza nurse's long white cotton gown, white cotton cap and white mask of several layers of gauze
+a 1950s isolation ward's long white cotton gown, white cloth mask, white cloth cap and red rubber gloves
+a 1980s laboratory's loose bright blue plastic pressure suit with a clear face window and a coiled yellow air hose
+a 2003 SARS ward's white paper gown, white N95 respirator, a cup-shaped filter mask, clear plastic goggles and blue paper cap
+a 2014 Ebola worker's white hooded coverall, heavy yellow rubber apron, clear goggles, two layers of blue gloves and white rubber boots
+a 2020 COVID-19 ward's long blue plastic isolation gown, white N95 respirator, a cup-shaped filter mask, clear plastic face shield and blue gloves
+a 2050s outbreak suit of thin white fabric fitted to the body, with a clear round bubble hood and a flat white fan pack at the back of the neck
+a 2080s sealed full-body containment suit of smooth matte gray material, with thin glowing blue strips along every seam and a rounded helmet with a wide dark visor
+a 22nd-century quarantine officer's fitted pale gray pressure coverall and white helmet with a clear face window and a red medical cross on the front

@@ -1,0 +1,4 @@
+The picture shows __toyrace_friction_medium__ __toyrace_friction_set__.
+The picture shows __toyrace_friction_long__ __toyrace_friction_set__.
+The picture shows __toyrace_friction_medium__ __toyrace_friction_place__. __toyrace_wrong__.
+The picture shows __toyrace_friction_medium__ __toyrace_friction_place__. __toyrace_with__.

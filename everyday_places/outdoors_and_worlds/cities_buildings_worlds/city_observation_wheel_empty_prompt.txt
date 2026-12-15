@@ -1,0 +1,1 @@
+The location is a city observation wheel, __city_observation_wheel_layout__. The ground is __city_observation_wheel_surface__. Details include __city_observation_wheel_detail__. The buildings are __city_style__. __city_conditions_empty_sentence__. The cabins and the boarding deck stand empty.

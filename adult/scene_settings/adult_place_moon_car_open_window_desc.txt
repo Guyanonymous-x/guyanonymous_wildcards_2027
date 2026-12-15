@@ -1,0 +1,8 @@
+__adult_car_generic__ cruising down a wide suburban boulevard lined with front lawns and maple trees
+__adult_car_generic__ crawling through stop-and-go traffic on a four-lane downtown avenue with wide sidewalks
+__adult_car_generic__ rolling slowly along a beachfront road with a palm-lined sidewalk and a grass verge
+__adult_car_generic__ driving down the main street of a small town past brick houses and a bus stop
+__adult_car_generic__ cruising past a long city park on a wide avenue with a grass strip along the curb
+__adult_car_generic__ rolling through a college neighborhood on a street lined with porches and lawns
+__adult_car_generic__ creeping along a lakeside drive with a paved walking path beside the curb
+__adult_car_generic__ cruising down a busy four-lane road past rows of townhouses and bus stops

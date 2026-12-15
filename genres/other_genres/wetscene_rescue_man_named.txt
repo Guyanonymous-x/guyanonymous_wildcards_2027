@@ -1,0 +1,4 @@
+__wetscene_lifeguard_swim_man_named__
+__wetscene_lifeboat_man_named__
+__wetscene_helicopter_hoist_man_named__
+__wetscene_rescue_jetski_man_named__

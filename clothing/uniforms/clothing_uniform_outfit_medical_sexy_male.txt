@@ -132,3 +132,5 @@ an optician in a sexy masculine costume-shop style (shop), in a white coat over 
 an optician in a sexy masculine costume-shop style (shop), wearing a white coat over a shirt and tie, trousers and polished shoes, a sexy sleeveless version with bare arms and chest, fitted trousers and boots
 an optician in a sexy masculine costume-shop style (shop), wearing a white coat over a shirt and tie, trousers and polished shoes, a sexy sleeveless version with bare arms and chest, fitted trousers and boots and carrying a pair of test frames
 an optician in a sexy masculine costume-shop style, dressed in a white coat over a shirt and tie with trousers
+__clothing_uniform_era_plague__, a sexy fitted version with a deep open neckline, bare muscular forearms and a tight waist
+__clothing_uniform_era_nurse__, a sexy fitted version with a deep open neckline, bare muscular forearms and a tight waist

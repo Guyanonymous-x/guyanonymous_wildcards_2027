@@ -6,11 +6,11 @@ scrawny build with a narrow, flat chest
 spindly build with sharp shoulders and a sunken chest
 slender build with a narrow chest
 fragile build with thin legs and a gap between the thighs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 stooped build with a curved upper back and rounded shoulders
 slender graceful build
 delicate build with weight carried high
-delicate sturdy small build
+small, delicate-boned but sturdy build
 frail build with deep hollows at the cheeks and temples
 emaciated build with a narrow waist and sharp hip bones
 delicate build with a defined waist
@@ -18,9 +18,9 @@ skeletal build with long, thin limbs
 slender graceful build
 underweight build with a slight forward stoop
 rail-thin build with flat buttocks and narrow hips
-delicate sturdy small build
+small, delicate-boned but sturdy build
 willowy build with weight carried high
-delicate sturdy small build
+small, delicate-boned but sturdy build
 balanced build with sloping shoulders
 bony build with knees and elbows wider than the limbs
 slender build with a narrow chest
@@ -28,11 +28,11 @@ slender graceful build
 slender delicate frail body build
 gaunt build with a hollow stomach
 rectangular build with good posture
-delicate sturdy small build
+small, delicate-boned but sturdy build
 wasted build with a narrow, flat chest
 slight build with a short torso
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 rectangular build with a generally even distribution of weight
 slender graceful build
 scrawny build with sharp shoulders and a sunken chest
@@ -47,36 +47,36 @@ frail build with loose skin over thin muscles
 stick-thin build with a narrow waist and sharp hip bones
 emaciated build with long, thin limbs
 skeletal build with a slight forward stoop
-delicate sturdy small build
+small, delicate-boned but sturdy build
 balanced build with short legs
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 underweight build with flat buttocks and narrow hips
 rail-thin build with ribs and hip bones showing
 long-limbed build with good posture
-delicate sturdy small build
+small, delicate-boned but sturdy build
 bony build with a hollow stomach
 gaunt build with a narrow, flat chest
 wasted build with sharp shoulders and a sunken chest
 scrawny build with thin legs and a gap between the thighs
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 spindly build with deep hollows at the cheeks and temples
 fragile build with loose skin over thin muscles
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender build with narrow hips
-delicate sturdy small build
+small, delicate-boned but sturdy build
 light build with a narrow chest
 slender graceful build
 frail build with a narrow waist and sharp hip bones
-delicate sturdy small build
+small, delicate-boned but sturdy build
 emaciated build with a slight forward stoop
 skeletal build with flat buttocks and narrow hips
 rangy build with short legs
 underweight build with ribs and hip bones showing
 long-limbed build with a defined waist
 delicate build with wide hips
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
 rail-thin build with knees and elbows wider than the limbs
 light build with long legs
@@ -90,7 +90,7 @@ gaunt build with sharp shoulders and a sunken chest
 wasted build with thin legs and a gap between the thighs
 scrawny build with deep hollows at the cheeks and temples
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 delicate build with weight carried low
 spindly build with loose skin over thin muscles
 fragile build with a narrow waist and sharp hip bones
@@ -104,12 +104,12 @@ slender build with a generally even distribution of weight
 slender delicate frail body build
 long-limbed build with sloping shoulders
 wiry build with weight carried high
-delicate sturdy small build
+small, delicate-boned but sturdy build
 skeletal build with ribs and hip bones showing
 slender graceful build
 slender graceful build
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 slender graceful build
 underweight build with knees and elbows wider than the limbs
 slender graceful build
@@ -118,7 +118,7 @@ rail-thin build with a hollow stomach
 bony build with sharp shoulders and a sunken chest
 gaunt build with thin legs and a gap between the thighs
 delicate build with weight carried high
-delicate sturdy small build
+small, delicate-boned but sturdy build
 wasted build with deep hollows at the cheeks and temples
 scrawny build with loose skin over thin muscles
 slender graceful build
@@ -130,17 +130,17 @@ narrow-shouldered build with weight carried low
 spindly build with a narrow waist and sharp hip bones
 fragile build with long, thin limbs
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender delicate frail body build
 skinny bony fragile build
 frail build with a slight forward stoop
 stick-thin build with flat buttocks and narrow hips
 skinny bony fragile build
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 emaciated build with ribs and hip bones showing
 skeletal build with knees and elbows wider than the limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 underweight build with a hollow stomach
 rail-thin build with a narrow, flat chest
 lean build with a narrow chest
@@ -151,12 +151,12 @@ gaunt build with deep hollows at the cheeks and temples
 balanced build with sloping shoulders
 wasted build with loose skin over thin muscles
 slender build with narrow hips
-delicate sturdy small build
+small, delicate-boned but sturdy build
 scrawny build with a narrow waist and sharp hip bones
 spindly build with long, thin limbs
 delicate build with a long torso
 narrow-shouldered build with weight carried low
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
 fragile build with a slight forward stoop
 delicate build with wide hips
@@ -166,8 +166,8 @@ slender graceful build
 emaciated build with knees and elbows wider than the limbs
 skeletal build with a hollow stomach
 light build with long legs
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 rectangular build with sloping shoulders
 slender graceful build
 light build with a narrow chest
@@ -184,22 +184,22 @@ wasted build with a narrow waist and sharp hip bones
 scrawny build with long, thin limbs
 slender graceful build
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 spindly build with a slight forward stoop
 delicate build with short legs
 fragile build with flat buttocks and narrow hips
 frail build with ribs and hip bones showing
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 stick-thin build with knees and elbows wider than the limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 emaciated build with a hollow stomach
 skeletal build with a narrow, flat chest
 slender graceful build
 underweight build with sharp shoulders and a sunken chest
 skinny bony fragile build
 bony build with loose skin over thin muscles
-delicate sturdy small build
+small, delicate-boned but sturdy build
 gaunt build with a narrow waist and sharp hip bones
 wasted build with long, thin limbs
 narrow-shouldered build with slim thighs
@@ -219,17 +219,17 @@ underweight build with thin legs and a gap between the thighs
 rectangular build with a generally even distribution of weight
 slender graceful build
 rail-thin build with deep hollows at the cheeks and temples
-delicate sturdy small build
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 slender delicate frail body build
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 bony build with a narrow waist and sharp hip bones
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 gaunt build with long, thin limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 tall gangly awkward build
 slender graceful build
 wasted build with a slight forward stoop
@@ -242,7 +242,7 @@ fragile build with knees and elbows wider than the limbs
 wiry build with a generally even distribution of weight
 frail build with a hollow stomach
 stick-thin build with a narrow, flat chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
 skinny bony fragile build
 emaciated build with sharp shoulders and a sunken chest
@@ -275,18 +275,18 @@ rail-thin build with a narrow waist and sharp hip bones
 bony build with a slight forward stoop
 long-limbed build with good posture
 light build with a narrow chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 light build with long legs
 gaunt build with flat buttocks and narrow hips
 wasted build with ribs and hip bones showing
 slender build with a flat stomach
 slight build with a narrow chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 delicate build with short legs
 slender delicate frail body build
 slender graceful build
 scrawny build with knees and elbows wider than the limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 spindly build with a hollow stomach
 fragile build with a narrow, flat chest
 skinny bony fragile build
@@ -295,39 +295,39 @@ emaciated build with deep hollows at the cheeks and temples
 bent, shrunken build with a curved spine
 slender graceful build
 long-limbed build with a long torso
-delicate sturdy small build
+small, delicate-boned but sturdy build
 delicate build with wide hips
 shrunken frame with a short, curved back and thin, loose skin
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 bony build with ribs and hip bones showing
 delicate build with short legs
 gaunt build with knees and elbows wider than the limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 wasted build with a hollow stomach
 scrawny build with a narrow, flat chest
 rectangular build with a long torso
 spindly build with sharp shoulders and a sunken chest
 fragile build with thin legs and a gap between the thighs
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 frail build with deep hollows at the cheeks and temples
 willowy build with weight carried high
-delicate sturdy small build
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 emaciated build with a narrow waist and sharp hip bones
 slight build with weight carried high
 delicate build with a short torso
 slender graceful build
 skeletal build with long, thin limbs
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 rangy build with weight carried high
 slender graceful build
 willowy build with weight carried high
 underweight build with a slight forward stoop
-delicate sturdy small build
+small, delicate-boned but sturdy build
 rail-thin build with flat buttocks and narrow hips
 slender build with a straight waist
 bony build with knees and elbows wider than the limbs
@@ -339,9 +339,9 @@ scrawny build with sharp shoulders and a sunken chest
 spindly build with thin legs and a gap between the thighs
 fragile build with deep hollows at the cheeks and temples
 willowy build with a flat stomach
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 frail build with loose skin over thin muscles
 slender graceful build
 stick-thin build with a narrow waist and sharp hip bones
@@ -359,28 +359,28 @@ slender graceful build
 light build with a long torso
 underweight build with flat buttocks and narrow hips
 rail-thin build with ribs and hip bones showing
-delicate sturdy small build
+small, delicate-boned but sturdy build
 bony build with a hollow stomach
 skinny bony fragile build
 slight build with narrow hips
 gaunt build with a narrow, flat chest
 wasted build with sharp shoulders and a sunken chest
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 slender graceful build
 scrawny build with thin legs and a gap between the thighs
 spindly build with deep hollows at the cheeks and temples
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 fragile build with loose skin over thin muscles
 slender graceful build
 slender build with narrow hips
 rectangular build with good posture
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 frail build with a narrow waist and sharp hip bones
 slender delicate frail body build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 skinny bony fragile build
 emaciated build with a slight forward stoop
 skeletal build with flat buttocks and narrow hips
@@ -388,7 +388,7 @@ underweight build with ribs and hip bones showing
 rail-thin build with knees and elbows wider than the limbs
 bony build with a narrow, flat chest
 gaunt build with sharp shoulders and a sunken chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
 slender graceful build
 slender graceful build
@@ -401,8 +401,8 @@ fragile build with a narrow waist and sharp hip bones
 long-limbed build with good posture
 slender graceful build
 frail build with long, thin limbs
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 slender graceful build
 stick-thin build with a slight forward stoop
 rangy build with long legs
@@ -411,23 +411,23 @@ slender graceful build
 skeletal build with ribs and hip bones showing
 underweight build with knees and elbows wider than the limbs
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 rail-thin build with a hollow stomach
 bony build with sharp shoulders and a sunken chest
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 gaunt build with thin legs and a gap between the thighs
 narrow-shouldered build with slim thighs
 rectangular build with a short torso
 wasted build with deep hollows at the cheeks and temples
 willowy build with a flat stomach
-delicate sturdy small build
+small, delicate-boned but sturdy build
 scrawny build with loose skin over thin muscles
 spindly build with a narrow waist and sharp hip bones
 narrow-shouldered build with narrow hips
 rangy build with long legs
 slight build with short legs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 narrow-shouldered build with a defined waist
 fragile build with long, thin limbs
 frail build with a slight forward stoop
@@ -440,7 +440,7 @@ slight build with a short torso
 skeletal build with knees and elbows wider than the limbs
 rangy build with long legs
 underweight build with a hollow stomach
-delicate sturdy small build
+small, delicate-boned but sturdy build
 willowy build with a flat stomach
 narrow-shouldered build with narrow hips
 skinny bony fragile build
@@ -458,16 +458,16 @@ slender build with a generally even distribution of weight
 scrawny build with a narrow waist and sharp hip bones
 rangy build with good posture
 spindly build with long, thin limbs
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 slender graceful build
 fragile build with a slight forward stoop
 frail build with flat buttocks and narrow hips
 rectangular build with sloping shoulders
-delicate sturdy small build
+small, delicate-boned but sturdy build
 stick-thin build with ribs and hip bones showing
 emaciated build with knees and elbows wider than the limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender build with weight carried high
 skeletal build with a hollow stomach
 narrow-shouldered build with slim thighs
@@ -480,7 +480,7 @@ rail-thin build with sharp shoulders and a sunken chest
 rectangular build with sloping shoulders
 tall gangly awkward build
 slender build with weight carried high
-delicate sturdy small build
+small, delicate-boned but sturdy build
 wiry build with good posture
 bony build with deep hollows at the cheeks and temples
 rangy build with short legs
@@ -496,8 +496,8 @@ willowy build with a narrow chest
 narrow-shouldered build with narrow hips
 slender graceful build
 slender graceful build
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 fragile build with flat buttocks and narrow hips
 frail build with ribs and hip bones showing
 stick-thin build with knees and elbows wider than the limbs
@@ -513,14 +513,14 @@ delicate build with weight carried low
 wasted build with long, thin limbs
 scrawny build with a slight forward stoop
 spindly build with flat buttocks and narrow hips
-delicate sturdy small build
+small, delicate-boned but sturdy build
 fragile build with ribs and hip bones showing
 slender build with weight carried high
 slender graceful build
 frail build with knees and elbows wider than the limbs
 stick-thin build with a hollow stomach
 slender build with a narrow chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 emaciated build with a narrow, flat chest
 skeletal build with sharp shoulders and a sunken chest
 underweight build with thin legs and a gap between the thighs
@@ -529,22 +529,22 @@ slender graceful build
 bony build with a narrow waist and sharp hip bones
 gaunt build with long, thin limbs
 slender graceful build
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 slender graceful build
 slender graceful build
 wiry build with a generally even distribution of weight
 wasted build with a slight forward stoop
 skinny bony fragile build
 rectangular build with a short torso
-delicate sturdy small build
+small, delicate-boned but sturdy build
 extremely thin, loosely clothed, stooped build with a sharply curved upper back
 slight build with short legs
 scrawny build with flat buttocks and narrow hips
 stooped build with a curved upper back and rounded shoulders
-delicate sturdy small build
+small, delicate-boned but sturdy build
 tall gangly awkward build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender build with a narrow chest
 spindly build with ribs and hip bones showing
 slender graceful build
@@ -560,10 +560,10 @@ frail build with a hollow stomach
 stick-thin build with a narrow, flat chest
 emaciated build with sharp shoulders and a sunken chest
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 tall gangly awkward build
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 skeletal build with thin legs and a gap between the thighs
 long-limbed build with good posture
 slender graceful build
@@ -585,13 +585,13 @@ stick-thin build with sharp shoulders and a sunken chest
 slender build with weight carried low
 wiry build with weight carried high
 emaciated build with thin legs and a gap between the thighs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 delicate build with wide hips
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender build with a generally even distribution of weight
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 skeletal build with deep hollows at the cheeks and temples
 slender graceful build
 light build with a long torso
@@ -602,7 +602,7 @@ rail-thin build with a narrow waist and sharp hip bones
 bony build with a slight forward stoop
 gaunt build with flat buttocks and narrow hips
 delicate build with a short torso
-delicate sturdy small build
+small, delicate-boned but sturdy build
 wasted build with ribs and hip bones showing
 slender graceful build
 tall gangly awkward build
@@ -612,7 +612,7 @@ scrawny build with knees and elbows wider than the limbs
 slender graceful build
 spindly build with a hollow stomach
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 fragile build with a narrow, flat chest
 delicate build with a long torso
 frail build with sharp shoulders and a sunken chest
@@ -620,14 +620,14 @@ delicate build with weight carried high
 emaciated build with deep hollows at the cheeks and temples
 bony build with ribs and hip bones showing
 gaunt build with knees and elbows wider than the limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
 wasted build with a hollow stomach
-delicate sturdy small build
+small, delicate-boned but sturdy build
 scrawny build with a narrow, flat chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 spindly build with sharp shoulders and a sunken chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 fragile build with thin legs and a gap between the thighs
 slight build with short legs
 frail build with deep hollows at the cheeks and temples
@@ -648,12 +648,12 @@ wasted build with a narrow, flat chest
 slender graceful build
 scrawny build with sharp shoulders and a sunken chest
 spindly build with thin legs and a gap between the thighs
-delicate sturdy small build
-delicate sturdy small build
-delicate sturdy small build
-delicate sturdy small build
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 slender graceful build
 rangy build with short legs
 fragile build with deep hollows at the cheeks and temples
@@ -661,16 +661,16 @@ rangy build with short legs
 frail build with loose skin over thin muscles
 stick-thin build with a narrow waist and sharp hip bones
 stooped build with a curved upper back and rounded shoulders
-delicate sturdy small build
+small, delicate-boned but sturdy build
 emaciated build with long, thin limbs
 skeletal build with a slight forward stoop
 underweight build with flat buttocks and narrow hips
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 rail-thin build with ribs and hip bones showing
 slender graceful build
 bony build with a hollow stomach
-delicate sturdy small build
+small, delicate-boned but sturdy build
 gaunt build with a narrow, flat chest
 slender graceful build
 wasted build with sharp shoulders and a sunken chest
@@ -682,14 +682,14 @@ fragile build with loose skin over thin muscles
 frail build with a narrow waist and sharp hip bones
 extremely thin, loosely clothed, stooped build with a sharply curved upper back
 slight build with short legs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender build with weight carried high
 skinny bony fragile build
 emaciated build with a slight forward stoop
 small-framed, frail, bird-boned build with thin, loose skin
 skeletal build with flat buttocks and narrow hips
 rangy build with a flat stomach
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
 underweight build with ribs and hip bones showing
 slender delicate frail body build
@@ -701,24 +701,24 @@ scrawny build with deep hollows at the cheeks and temples
 spindly build with loose skin over thin muscles
 fragile build with a narrow waist and sharp hip bones
 frail build with long, thin limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 stick-thin build with a slight forward stoop
 emaciated build with flat buttocks and narrow hips
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
 skeletal build with ribs and hip bones showing
 slender build with a narrow chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 underweight build with knees and elbows wider than the limbs
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 rail-thin build with a hollow stomach
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 bony build with sharp shoulders and a sunken chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 rectangular build with good posture
 gaunt build with thin legs and a gap between the thighs
 wasted build with deep hollows at the cheeks and temples
@@ -741,10 +741,10 @@ emaciated build with ribs and hip bones showing
 skeletal build with knees and elbows wider than the limbs
 narrow-shouldered build with good posture
 underweight build with a hollow stomach
-delicate sturdy small build
+small, delicate-boned but sturdy build
 rail-thin build with a narrow, flat chest
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 long-limbed build with good posture
 bony build with thin legs and a gap between the thighs
 delicate build with a long torso
@@ -755,7 +755,7 @@ stooped build with a curved upper back and rounded shoulders
 wasted build with loose skin over thin muscles
 scrawny build with a narrow waist and sharp hip bones
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
 skinny bony fragile build
 spindly build with long, thin limbs
@@ -763,7 +763,7 @@ slender graceful build
 fragile build with a slight forward stoop
 slender graceful build
 frail build with flat buttocks and narrow hips
-delicate sturdy small build
+small, delicate-boned but sturdy build
 stick-thin build with ribs and hip bones showing
 wiry build with slim thighs
 slender graceful build
@@ -777,14 +777,14 @@ emaciated build with knees and elbows wider than the limbs
 skeletal build with a hollow stomach
 light build with slim thighs
 underweight build with a narrow, flat chest
-delicate sturdy small build
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 slender graceful build
 rail-thin build with sharp shoulders and a sunken chest
 skinny bony fragile build
 long-limbed build with sloping shoulders
-delicate sturdy small build
+small, delicate-boned but sturdy build
 willowy build with a narrow chest
 slender graceful build
 slender graceful build
@@ -793,13 +793,13 @@ gaunt build with loose skin over thin muscles
 wasted build with a narrow waist and sharp hip bones
 tall gangly awkward build
 scrawny build with long, thin limbs
-delicate sturdy small build
-delicate sturdy small build
+small, delicate-boned but sturdy build
+small, delicate-boned but sturdy build
 spindly build with a slight forward stoop
 fragile build with flat buttocks and narrow hips
 frail build with ribs and hip bones showing
 stick-thin build with knees and elbows wider than the limbs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 skinny bony fragile build
 emaciated build with a hollow stomach
 skeletal build with a narrow, flat chest
@@ -827,13 +827,13 @@ rectangular build with a generally even distribution of weight
 delicate build with weight carried high
 slender graceful build
 stick-thin build with a hollow stomach
-delicate sturdy small build
+small, delicate-boned but sturdy build
 emaciated build with a narrow, flat chest
 slight build with weight carried high
 skeletal build with sharp shoulders and a sunken chest
 underweight build with thin legs and a gap between the thighs
 rail-thin build with deep hollows at the cheeks and temples
-delicate sturdy small build
+small, delicate-boned but sturdy build
 rangy build with a flat stomach
 bony build with a narrow waist and sharp hip bones
 light build with a long torso
@@ -859,7 +859,7 @@ underweight build with deep hollows at the cheeks and temples
 bony build with long, thin limbs
 delicate build with a long torso
 gaunt build with a slight forward stoop
-delicate sturdy small build
+small, delicate-boned but sturdy build
 wasted build with flat buttocks and narrow hips
 slender build with a flat stomach
 rangy build with a narrow chest
@@ -869,7 +869,7 @@ spindly build with knees and elbows wider than the limbs
 fragile build with a hollow stomach
 narrow-shouldered build with good posture
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 light build with long legs
 rangy build with good posture
 frail build with a narrow, flat chest
@@ -878,13 +878,13 @@ slender delicate frail body build
 stick-thin build with sharp shoulders and a sunken chest
 emaciated build with thin legs and a gap between the thighs
 skeletal build with deep hollows at the cheeks and temples
-delicate sturdy small build
+small, delicate-boned but sturdy build
 underweight build with loose skin over thin muscles
-delicate sturdy small build
+small, delicate-boned but sturdy build
 rail-thin build with a narrow waist and sharp hip bones
 bony build with a slight forward stoop
 gaunt build with flat buttocks and narrow hips
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender delicate frail body build
 light build with a long torso
 wasted build with ribs and hip bones showing
@@ -900,7 +900,7 @@ emaciated build with deep hollows at the cheeks and temples
 rectangular build with sloping shoulders
 slender graceful build
 delicate build with a defined waist
-delicate sturdy small build
+small, delicate-boned but sturdy build
 long-limbed build with a long torso
 light build with a defined waist
 rangy build with a narrow chest
@@ -922,13 +922,13 @@ spindly build with sharp shoulders and a sunken chest
 rectangular build with good posture
 slender graceful build
 rectangular build with sloping shoulders
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
 fragile build with thin legs and a gap between the thighs
 frail build with deep hollows at the cheeks and temples
 emaciated build with a narrow waist and sharp hip bones
 skinny bony fragile build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 skeletal build with long, thin limbs
 rectangular build with a generally even distribution of weight
 tall gaunt emaciated build
@@ -963,7 +963,7 @@ gaunt build with a narrow, flat chest
 rangy build with good posture
 slender graceful build
 wasted build with sharp shoulders and a sunken chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 scrawny build with thin legs and a gap between the thighs
 wiry build with long legs
 spindly build with deep hollows at the cheeks and temples
@@ -981,7 +981,7 @@ gaunt build with sharp shoulders and a sunken chest
 balanced build with weight carried high
 rangy build with good posture
 willowy build with weight carried high
-delicate sturdy small build
+small, delicate-boned but sturdy build
 wasted build with thin legs and a gap between the thighs
 slender build with narrow hips
 slender delicate frail body build
@@ -990,11 +990,11 @@ light build with long legs
 tall gangly awkward build
 scrawny build with deep hollows at the cheeks and temples
 wiry build with slim thighs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 spindly build with loose skin over thin muscles
 bony emaciated thin build
 fragile build with a narrow waist and sharp hip bones
 delicate build with weight carried high
-delicate sturdy small build
+small, delicate-boned but sturdy build

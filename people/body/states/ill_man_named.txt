@@ -1,0 +1,6 @@
+__ill_fever_man_named__
+__ill_cold_man_named__
+__ill_flu_man_named__
+__ill_rash_man_named__
+__ill_swelling_man_named__
+__ill_stitches_man_named__

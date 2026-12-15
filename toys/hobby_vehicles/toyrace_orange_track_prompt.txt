@@ -1,0 +1,4 @@
+The picture shows __toyrace_orange_track_medium__ __toyrace_orange_track_set__.
+The picture shows __toyrace_orange_track_long__ __toyrace_orange_track_set__.
+The picture shows __toyrace_orange_track_medium__ __toyrace_orange_track_place__. __toyrace_wrong__.
+The picture shows __toyrace_orange_track_medium__ __toyrace_orange_track_place__. __toyrace_with__.

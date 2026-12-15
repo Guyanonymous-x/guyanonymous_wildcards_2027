@@ -193,7 +193,7 @@ hourglass build with short legs
 sturdy build with long legs
 stooped build with a curved upper back and rounded shoulders
 narrow-shouldered build with weight carried low
-delicate sturdy small build
+small, delicate-boned but sturdy build
 pear-shaped heavy-bottom build
 hourglass curvy proportioned build
 soft rounded full build
@@ -221,7 +221,7 @@ pear-shaped build with short legs
 plump soft rounded build
 soft plump chubby build
 slender build with a flat stomach
-delicate sturdy small build
+small, delicate-boned but sturdy build
 medium build with a soft midsection
 stocky build with long legs
 hourglass curvy proportioned build
@@ -357,7 +357,7 @@ apple-shaped build with a long torso
 fleshy heavy full-figured build
 soft rounded full build
 medium build with a short torso
-delicate sturdy small build
+small, delicate-boned but sturdy build
 apple-shaped build with a short torso
 curvy build with long legs
 apple-shaped build with long legs
@@ -394,7 +394,7 @@ sturdy stocky build
 full-figured build with weight carried high
 soft fleshy voluptuous build
 athletic build with a soft midsection
-delicate sturdy small build
+small, delicate-boned but sturdy build
 hourglass curvy proportioned build
 athletic build with sloping shoulders
 athletic build with weight carried high
@@ -445,7 +445,7 @@ stooped build with a curved upper back and rounded shoulders
 full-figured build with sturdy thighs
 barrel-chested build with a defined waist
 soft build with a narrow chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 balanced build with sloping shoulders
 soft build with sloping shoulders
 medium build with a generally even distribution of weight
@@ -485,7 +485,7 @@ hourglass curvy proportioned build
 soft plump chubby build
 soft build with a narrow chest
 barrel-chested build with long legs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 barrel-chested build with sloping shoulders
 soft build with a short torso
 long-limbed build with a soft midsection
@@ -551,7 +551,7 @@ soft plump chubby build
 soft plump chubby build
 delicate build with strong shoulders
 plump soft rounded build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 sturdy stocky build
 delicate build with weight carried high
 hourglass build with a long torso
@@ -591,7 +591,7 @@ full-figured build with weight carried high
 hourglass curvy proportioned build
 full-figured build with weight carried low
 rounded build with a deep chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 full-figured build with weight carried low
 soft rounded full build
 broad build with a long torso
@@ -686,7 +686,7 @@ delicate build with a long torso
 long-limbed build with a long torso
 long-limbed build with a soft midsection
 sturdy stocky build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 long-limbed build with good posture
 plump soft rounded build
 long-limbed build with sloping shoulders
@@ -712,18 +712,18 @@ medium build with strong shoulders
 plump soft rounded build
 muscular build with a short torso
 medium build with a long torso
-delicate sturdy small build
+small, delicate-boned but sturdy build
 broad build with a defined waist
 soft rounded full build
 stocky build with a deep chest
 medium build with sturdy thighs
-delicate sturdy small build
+small, delicate-boned but sturdy build
 pear-shaped heavy-bottom build
 soft rounded full build
 medium build with sloping shoulders
 light build with a long torso
 medium build with weight carried high
-delicate sturdy small build
+small, delicate-boned but sturdy build
 plump soft rounded build
 hourglass curvy proportioned build
 muscular build with a deep chest
@@ -852,7 +852,7 @@ broad build with weight carried low
 softened build with a thickened middle and thinner limbs
 fleshy heavy full-figured build
 balanced build with a soft midsection
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender build with strong shoulders
 soft fleshy voluptuous build
 slender build with weight carried high
@@ -862,10 +862,10 @@ slender build with weight carried low
 slight build with a deep chest
 plump soft rounded build
 slight build with a narrow chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slight build with a short torso
 soft fleshy voluptuous build
-delicate sturdy small build
+small, delicate-boned but sturdy build
 slender graceful build
 pear-shaped heavy-bottom build
 curvy build with a narrow chest
@@ -909,7 +909,7 @@ solid build with good posture
 stooped build with a curved upper back and rounded shoulders
 balanced build with a deep chest
 broad-shouldered build with a deep chest
-delicate sturdy small build
+small, delicate-boned but sturdy build
 broad build with a deep chest
 sturdy stocky build
 solid build with strong shoulders
@@ -934,7 +934,7 @@ soft rounded full build
 sturdy build with weight carried high
 sturdy build with weight carried low
 thick-set build with good posture
-delicate sturdy small build
+small, delicate-boned but sturdy build
 pear-shaped build with a defined waist
 balanced build with weight carried high
 stocky build with good posture

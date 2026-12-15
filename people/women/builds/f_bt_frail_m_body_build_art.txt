@@ -44,7 +44,7 @@ a slender delicate frail body build
 a scrawny build with flat buttocks and narrow hips
 a spindly build with ribs and hip bones showing
 a slender delicate frail body build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a fragile build with knees and elbows wider than the limbs
 a slight build with short legs
 a frail build with a hollow stomach
@@ -160,8 +160,8 @@ a willowy build with weight carried high
 a bony build with a hollow stomach
 a gaunt build with a narrow, flat chest
 a wasted build with sharp shoulders and a sunken chest
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a rectangular build with narrow hips
 a scrawny build with thin legs and a gap between the thighs
 a spindly build with deep hollows at the cheeks and temples
@@ -471,7 +471,7 @@ a delicate build with weight carried low
 a long-limbed build with a long torso
 a slender delicate frail body build
 a delicate build with wide hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a lean build with a flat stomach
 a lean build with a narrow chest
 a skinny bony fragile build
@@ -723,7 +723,7 @@ a wasted build with long, thin limbs
 a scrawny build with a slight forward stoop
 a tall gangly awkward build
 a slender delicate frail body build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rangy build with weight carried high
 a delicate build with weight carried low
 a spindly build with flat buttocks and narrow hips
@@ -761,7 +761,7 @@ a frail build with a hollow stomach
 a rectangular build with sloping shoulders
 a stick-thin build with a narrow, flat chest
 a rectangular build with a short torso
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a skinny bony fragile build
 an emaciated build with sharp shoulders and a sunken chest
 a severely underweight frail build
@@ -838,7 +838,7 @@ a skinny bony fragile build
 a skinny bony fragile build
 a delicate build with weight carried high
 a slender delicate frail body build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a stooped build with a curved upper back and rounded shoulders
 a delicate build with weight carried low
 a delicate build with wide hips
@@ -883,13 +883,13 @@ a slender delicate frail body build
 a slender build with weight carried low
 a skinny bony fragile build
 a slight build with a narrow chest
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rectangular build with good posture
 a lean build with a flat stomach
 a slight build with narrow hips
 a willowy build with a defined waist
 a willowy build with a flat stomach
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a willowy build with a narrow chest
 a tall gangly awkward build
 a skinny bony fragile build
@@ -902,8 +902,8 @@ a long-limbed build with sloping shoulders
 a wiry build with long legs
 a wiry build with long legs
 a tall gangly awkward build
-a delicate sturdy small build
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
+a small, delicate-boned but sturdy build
 a wiry build with slim thighs
 a wiry build with weight carried high
 a bony build with ribs and hip bones showing
@@ -939,7 +939,7 @@ a long-limbed build with sloping shoulders
 an underweight build with a slight forward stoop
 a rail-thin build with flat buttocks and narrow hips
 a bony build with knees and elbows wider than the limbs
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a gaunt build with a hollow stomach
 a skinny bony fragile build
 a wasted build with a narrow, flat chest
@@ -983,7 +983,7 @@ a skeletal build with flat buttocks and narrow hips
 an underweight build with ribs and hip bones showing
 a rail-thin build with knees and elbows wider than the limbs
 a rectangular build with sloping shoulders
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a rangy build with weight carried high
 a bony build with a narrow, flat chest
 a gaunt build with sharp shoulders and a sunken chest

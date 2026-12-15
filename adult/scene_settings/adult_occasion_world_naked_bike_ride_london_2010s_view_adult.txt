@@ -1,0 +1,3 @@
+Eye-level view from the curb, a 35mm lens.
+Low view from the paving stones, a 24mm lens.
+High view from above head height, a 28mm lens.

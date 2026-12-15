@@ -1,0 +1,8 @@
+__diorama_mountain_tunnel__
+__diorama_town_street__
+__diorama_station__
+__diorama_trestle_bridge__
+__diorama_farm__
+__diorama_winter_village__
+__diorama_raceway_grandstand__
+__diorama_rock_course__

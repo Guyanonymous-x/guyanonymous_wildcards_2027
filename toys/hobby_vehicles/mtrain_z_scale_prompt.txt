@@ -1,0 +1,4 @@
+The picture shows __mtrain_z_scale_medium__ __mtrain_z_scale_set__.
+The picture shows __mtrain_z_scale_long__ __mtrain_z_scale_set__.
+The picture shows __mtrain_z_scale_medium__ __mtrain_z_scale_place__. __mtrain_wrong__.
+The picture shows __mtrain_z_scale_medium__ __mtrain_z_scale_place__. __mtrain_with__.

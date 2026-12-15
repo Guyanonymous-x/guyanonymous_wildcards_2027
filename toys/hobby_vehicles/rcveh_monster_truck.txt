@@ -1,0 +1,3 @@
+__rcveh_monster_truck_short__
+__rcveh_monster_truck_medium__
+__rcveh_monster_truck_long__

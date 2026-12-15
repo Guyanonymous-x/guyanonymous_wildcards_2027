@@ -1,0 +1,4 @@
+The picture shows __rcveh_drone_medium__ __rcveh_drone_set__.
+The picture shows __rcveh_drone_long__ __rcveh_drone_set__.
+The picture shows __rcveh_drone_medium__ __rcveh_drone_place__. __rcveh_wrong__.
+The picture shows __rcveh_drone_medium__ __rcveh_drone_place__. __rcveh_with__.

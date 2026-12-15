@@ -33,7 +33,7 @@ a gaunt build with knees and elbows wider than the limbs
 a wasted build with a hollow stomach
 a scrawny build with a narrow, flat chest
 a spindly build with sharp shoulders and a sunken chest
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 a fragile build with thin legs and a gap between the thighs
 a frail build with deep hollows at the cheeks and temples
 a rectangular build with a generally even distribution of weight
@@ -195,7 +195,7 @@ a delicate build with short legs
 a delicate build with weight carried high
 a delicate build with weight carried low
 a delicate build with wide hips
-a delicate sturdy small build
+a small, delicate-boned but sturdy build
 an extremely thin, loosely clothed, stooped build with a sharply curved upper back
 a lean build with a flat stomach
 a lean build with a narrow chest
