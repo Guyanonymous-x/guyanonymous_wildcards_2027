@@ -1,9 +1,13 @@
-Guyanonymous' Wildcards 2027 v3.0: the guide
+Guyanonymous' Wildcards 2027 v3.1: the guide
 ============================================
 
 Wildcard lists for prompts: 211,783 lists in 18 zips. Type a list's name between double underscores in your prompt (for example __adorn_prompt__) and, each time a picture is made, one line of the list is picked at random. Many lines call other lists, so one name can build a whole, detailed prompt.
 
 Adult and Medical Graphic are 18+ / NSFW add-ons with explicit content, for adults only. Leave them out if you do not want that content; nothing else needs them. Faiths also holds 18+ / NSFW scenes at festivals and temples (levels 1 to 6), beside its other lists.
+
+What is new in v3.1
+-------------------
+- 163 list names in Vice, Everyday Places and Vehicles had a double underscore inside the name, which Dynamic Prompts and Prompt Studio could not read; they now use a single underscore, and every list that calls them uses the new names. Old names: RENAMED_LISTS_v3.1.txt
 
 What is new in v3.0
 -------------------
@@ -13,9 +17,9 @@ What is new in v3.0
 - Named copies of one-person scenes in People, Helpers, Everyday Places and Genres, which give the person one name at the start.
 - In 154 age lists the age and the face line come from the same five-year half of the age band; vague age labels and the tan and sunburn lines now say what is seen.
 - Adult (18+ / NSFW): 1,563 new lists: scenes in water and with merfolk, a medical playroom, festivals, nudist beaches and pools, cruises, hotel takeovers and resorts, mooning and exhibitionist scenes, plague doctor, nurse and nun roles, all at levels 1 to 6. Faiths: 391 new 18+ / NSFW lists of festival scenes (Kanamara Matsuri, Hōnen Matsuri, Lupercalia, Floralia, the Dionysia) and scenes at temples and shrines known for erotic carving or fertility rites.
-- Sample files (random finished prompts, up to 20 for each module except Adult and Medical Graphic) and showcase files, among them 10 new sets of 20 prompts for what is new in v3 and a new Helpers showcase of 1,025 illustration styles, come in one extra zip beside the 18: Guyanonymous_Wildcards_2027_Samples_and_Showcases_v3.0.zip.
-No list was taken out or renamed since v2.0. All of your zips must be v3.0.
-Coming from v1.0: 303 lists in People and Clothing were renamed in v2.0 (the table of old and new names is RENAMED_LISTS_v2.txt in the v2.0 release). Take the v1.0 people\ and clothing\ folders out of your wildcards folder before you unzip v3.0, or the lists with the old names stay beside the new ones.
+- Sample files (random finished prompts, up to 20 for each module except Adult and Medical Graphic) and showcase files, among them 10 new sets of 20 prompts for what is new in v3 and a new Helpers showcase of 1,025 illustration styles, come in one extra zip beside the 18: Guyanonymous_Wildcards_2027_Samples_and_Showcases_v3.1.zip.
+No list was taken out since v2.0; 163 were renamed in v3.1 (old and new names: RENAMED_LISTS_v3.1.txt). All of your zips must be v3.1.
+Coming from v1.0: 303 lists in People and Clothing were renamed in v2.0 (the table of old and new names is RENAMED_LISTS_v2.txt in the v2.0 release). Take the v1.0 people\ and clothing\ folders out of your wildcards folder before you unzip v3.1, or the lists with the old names stay beside the new ones.
 
 Why a new version 1.0
 ---------------------
@@ -36,98 +40,98 @@ From here on, v1.0 is the first version: later changelogs go back only to v1.0.
 How the zips fit together
 -------------------------
 - The core: People, Clothing and Helpers. Always install all three together. Every add-on calls them.
-- 15 add-ons. Each one needs only the core (People v3.0, Clothing v3.0 and Helpers v3.0), never another add-on, so pick the ones you want.
-- Every zip is version v3.0 and holds its module folder (for example people\), its README_<module>.txt and its catalog_<module>_v3.0.pdf.
+- 15 add-ons. Each one needs only the core (People v3.1, Clothing v3.1 and Helpers v3.1), never another add-on, so pick the ones you want.
+- Every zip is version v3.1 and holds its module folder (for example people\), its README_<module>.txt and its catalog_<module>_v3.1.pdf.
 - Some lists are in two modules as the same list, so that each add-on works with the core alone. That is on purpose.
 
 The 18 modules
 --------------
-People (core): 18,174 lists. Guyanonymous_Wildcards_2027_CORE_People_v3.0.zip
+People (core): 18,174 lists. Guyanonymous_Wildcards_2027_CORE_People_v3.1.zip
   Holds: the bare physical appearance of people, without clothing: women, men, gender_diverse (trans, intersex, nonbinary) and anyone; by age band with Body, face_and_skin, Hair, Aids and Whole folders; shared features, builds, heritage, ages, plain nudity, body states, groups and life events.
   Top folders: ages (1,367), anyone (2,792), body (716), demographics (63), features (649), gender_diverse (815), groups (675), heritage (1,990), life_events (822), men (3,813), shared_pieces (47), size_changes (213), women (4,212)
   Try first: __ill_prompt__
 
-Clothing (core): 12,448 lists. Guyanonymous_Wildcards_2027_CORE_Clothing_v3.0.zip
+Clothing (core): 12,448 lists. Guyanonymous_Wildcards_2027_CORE_Clothing_v3.1.zip
   Holds: all clothing: garments, accessories, costumes, uniforms, period dress, onesies, occasions, costume nudity, and the makers and whole-person prompts that dress people (dressed_people, dressed_looks by sex and age band).
   Top folders: accessories (3,338), by_body (247), costume_nudity (521), costumes (1,144), dressed_groups (168), dressed_looks (484), dressed_people (2,484), garments (1,247), interactions (202), occasions (365), onesies (864), period (497), shared_pieces (3), uniforms (884)
   Try first: __acc_prompt__
 
-Helpers (core): 4,251 lists. Guyanonymous_Wildcards_2027_CORE_Helpers_v3.0.zip
+Helpers (core): 4,251 lists. Guyanonymous_Wildcards_2027_CORE_Helpers_v3.1.zip
   Holds: the shared helpers: camera, light and style; actions, poses and conditions; weather and setting; text and the name system; the component picker v49_components (scene\actions_poses_conditions).
   Top folders: look (1,522), scene (1,685), shared_pickers (3), text (1,041)
   Try first: __fx_prompt__
 
-Everyday Places (add-on): 41,366 lists. Guyanonymous_Wildcards_2027_Everyday_Places_v3.0.zip
+Everyday Places (add-on): 41,366 lists. Guyanonymous_Wildcards_2027_Everyday_Places_v3.1.zip
   Holds: everyday places: homes, work, shops, food, public life, travel and the outdoors, with the venue families.
   Top folders: food_drink_night (3,360), helpers (1,525), homes (9,060), outdoors_and_worlds (3,427), pickers (13), public_life (4,925), rich_and_poor (4,377), shared_pieces (211), travel (6,355), venues (1,812), work (6,301)
   Try first: __bbq_prompt__
 
-Objects (add-on): 28,199 lists. Guyanonymous_Wildcards_2027_Objects_v3.0.zip
+Objects (add-on): 28,199 lists. Guyanonymous_Wildcards_2027_Objects_v3.1.zip
   Holds: everyday objects by material, building fixtures, brands, camera gear, devices, art and craft, tools and gear, African art, collections and curios, luck and charms, bones and traces, print and paper, food, drink and smokes.
   Top folders: african_art (609), art_and_craft (1,803), bones_and_traces (617), brands (3,872), camera_gear (3,486), collections_and_curios (1,782), devices (2,236), everyday (10,668), food_drink_and_smokes (245), helpers (26), luck_and_charms (744), other_objects (270), pickers (1), print_and_paper (683), shared_pieces (24), tools_and_gear (1,133)
   Try first: __ad_prompt__
 
-Faiths and Festivals (add-on): 24,283 lists. Guyanonymous_Wildcards_2027_Faiths_v3.0.zip
+Faiths and Festivals (add-on): 24,283 lists. Guyanonymous_Wildcards_2027_Faiths_v3.1.zip
   Holds: each faith's own lists (places by world region, aspects, overviews, practices, objects, garments, worldviews, afterlife, divine), holidays, festivals and days, holy figures, symbols and art, legends, myths and cults, fantasy folk and classes.
   Top folders: faith (16,441), fantasy_folk_and_classes (425), festivals_and_days (1,735), holidays (1,954), holy_figures (1,433), legends_myths_cults (1,200), pickers (15), shared_pieces (71), symbols_and_art (1,009)
   Try first: __fa_prompt__
 
-Jobs and Life (add-on): 16,989 lists. Guyanonymous_Wildcards_2027_Jobs_v3.0.zip
+Jobs and Life (add-on): 16,989 lists. Guyanonymous_Wildcards_2027_Jobs_v3.1.zip
   Holds: trades by craft, roles by sector, job sectors, sport and adventure, crime, performance, societies and life happenings.
   Top folders: crime (2,456), life_happenings (124), performance (1,014), pickers (2), societies (417), sport_and_adventure (3,508), work (9,468)
   Try first: __rg_prompt__
 
-Medical (add-on): 3,697 lists. Guyanonymous_Wildcards_2027_Medical_v3.0.zip
+Medical (add-on): 3,697 lists. Guyanonymous_Wildcards_2027_Medical_v3.1.zip
   Holds: medical places and exams at PG-13 and below: offices, clinics, wards, waiting rooms, labs, ambulances and the other hospital and clinic places; routine exams (eye, ear, dental, blood pressure, vaccinations, X-rays and more), clinical blood, and draped, non-intimate exams.
   Top folders: exams (1,402), pickers (173), places (1,985), shared_pieces (137)
   Try first: __body_wound_prompt__
 
-Medical Graphic (add-on, 18+ / NSFW): 1,135 lists. Guyanonymous_Wildcards_2027_Medical_Graphic_v3.0.zip
+Medical Graphic (add-on, 18+ / NSFW): 1,135 lists. Guyanonymous_Wildcards_2027_Medical_Graphic_v3.1.zip
   Holds: medical scenes above PG-13: intimate clinical exams (pelvic, Pap, breast, mammogram, prostate, rectal, testicular), surgery in progress, and all of childbirth: labour scenes at levels 1 to 4 and the full-term birth at levels 1 to 6.
   Top folders: childbirth (539), death_and_autopsy (2), intimate_exams (212), pickers (7), shared_pieces (118), surgery_in_progress (257)
   Try first: __birth_prompt__
 
-Lairs (add-on): 6,562 lists. Guyanonymous_Wildcards_2027_Lairs_v3.0.zip
+Lairs (add-on): 6,562 lists. Guyanonymous_Wildcards_2027_Lairs_v3.1.zip
   Holds: hero and villain lairs.
   Top folders: hero (3,275), shared_pieces (4), villain (3,283)
   Try first: __loc_lair_prompt__
 
-Odd Places (add-on): 6,270 lists. Guyanonymous_Wildcards_2027_Odd_Places_v3.0.zip
+Odd Places (add-on): 6,270 lists. Guyanonymous_Wildcards_2027_Odd_Places_v3.1.zip
   Holds: odd places: abandoned and ruined places, curious rooms and crafts, hidden and underground places, wild nature extremes.
   Top folders: abandoned_ruined (982), curious_rooms_and_crafts (3,278), hidden_underground (891), pickers (119), shared_pieces (9), wild_nature_extremes (991)
   Try first: __loc_odd_scene__
 
-Vice (add-on): 4,157 lists. Guyanonymous_Wildcards_2027_Vice_v3.0.zip
+Vice (add-on): 4,157 lists. Guyanonymous_Wildcards_2027_Vice_v3.1.zip
   Holds: vice places: drug places and gang places (and the other vice places filed with them).
   Top folders: drugs (2,401), gangs_and_other (1,670), pickers (77), shared_pieces (9)
   Try first: __loc_vice_scene__
 
-Genres and Fantasy (add-on): 12,582 lists. Guyanonymous_Wildcards_2027_Genres_v3.0.zip
+Genres and Fantasy (add-on): 12,582 lists. Guyanonymous_Wildcards_2027_Genres_v3.1.zip
   Holds: fantasy species, genre packs, peoples, aliens, superheroes, tropes and comics, anthro animals, role play, cryptids and other genres.
   Top folders: aliens (1,482), anthro_animals (702), cryptids (436), fantasy_species (2,104), genre_packs (2,580), other_genres (437), peoples (1,997), pickers (2), role_play (590), shared_pieces (112), superheroes (1,224), tropes_comics (916)
   Try first: __cy_prompt__
 
-Toys, Games and Amusements (add-on): 7,908 lists. Guyanonymous_Wildcards_2027_Toys_v3.0.zip
+Toys, Games and Amusements (add-on): 7,908 lists. Guyanonymous_Wildcards_2027_Toys_v3.1.zip
   Holds: amusements and arcade machines, trading cards, board and card games, puppets, toys, video and retro games, cutouts, dolls and die-cast.
   Top folders: amusements (2,737), board_games (870), card_games (537), cutouts (343), diecast (87), dolls (284), hobby_vehicles (388), puppets (434), shared_pieces (123), toys (604), trading_cards (1,097), video_and_retro_games (404)
   Try first: __dc_prompt__
 
-Vehicles (add-on): 16,347 lists. Guyanonymous_Wildcards_2027_Vehicles_v3.0.zip
+Vehicles (add-on): 16,347 lists. Guyanonymous_Wildcards_2027_Vehicles_v3.1.zip
   Holds: vehicles (detailed, everyday, historic types, imagined, named real) and the vehicle brands.
   Top folders: brands (1,288), detailed (2,076), everyday (365), famous_cars (2,974), famous_cycles (2,857), helpers (10), historic_types (238), imagined (514), named_real (1,127), pickers (1), rare_historic_scorned_land (2,494), rare_historic_scorned_rail_air_sea (2,403)
   Try first: __vx_prompt__
 
-Weapons (add-on): 294 lists. Guyanonymous_Wildcards_2027_Weapons_v3.0.zip
+Weapons (add-on): 294 lists. Guyanonymous_Wildcards_2027_Weapons_v3.1.zip
   Holds: weapons.
   Top folders: weapons (294)
   Try first: __hweap_prompt__
 
-Adult (add-on, 18+ / NSFW): 5,978 lists. Guyanonymous_Wildcards_2027_Adult_v3.0.zip
+Adult (add-on, 18+ / NSFW): 5,978 lists. Guyanonymous_Wildcards_2027_Adult_v3.1.zip
   Holds: sexual (NSFW) content: six levels from suggestive to climax and groups, kama sutra, themed scenes, sex toys and chastity devices, secret masked balls, erections and fluids, sex dolls, camera views and superpowers.
   Top folders: camera_views (115), erections_and_fluids (82), kama_sutra (871), levels (2,852), people_and_pieces (133), scene_settings (889), secret_masked_balls (264), sex_dolls (159), sex_toys_and_chastity (380), shared_pieces (3), special_scenes (124), superpowers (106)
   Try first: __adult_prompt__
 
-Animals and Nature (add-on): 1,143 lists. Guyanonymous_Wildcards_2027_Animals_v3.0.zip
+Animals and Nature (add-on): 1,143 lists. Guyanonymous_Wildcards_2027_Animals_v3.1.zip
   Holds: animals and plants.
   Top folders: animals (1,081), helpers (6), plants (55), shared_pieces (1)
   Try first: __cb_prompt__
@@ -182,7 +186,7 @@ Works with
 
 Finding lists: the catalogs
 ---------------------------
-Each zip has a catalog_<module>_v3.0.pdf at its top: every folder of the module, with its list count and page, then every list name in it, A to Z. Names in bold end in _prompt: each builds a whole prompt, a good place to start. The release folder and the People zip also have catalog_all_modules_v3.0.pdf: all 18 modules with their folders and list counts. The release folder also has each module's catalog as catalog_<module>_v3.0.pdf.
+Each zip has a catalog_<module>_v3.1.pdf at its top: every folder of the module, with its list count and page, then every list name in it, A to Z. Names in bold end in _prompt: each builds a whole prompt, a good place to start. The release folder and the People zip also have catalog_all_modules_v3.1.pdf: all 18 modules with their folders and list counts. The release folder also has each module's catalog as catalog_<module>_v3.1.pdf.
 
 Lists that call other lists
 ---------------------------
@@ -195,5 +199,5 @@ Image models tend to mix up several people in one picture. So these prompts name
 More
 ----
 What changed: CHANGELOG.txt in the release folder.
-Renamed lists, old name and new name: RENAMED_LISTS_v2.txt in the release folder.
+Renamed lists, old name and new name: RENAMED_LISTS_v3.1.txt in the release folder (v2.0's: RENAMED_LISTS_v2.txt in the v2.0 release).
 Guyanonymous' Wildcards 2027 on GitHub, the place for every 2027 version: https://github.com/Guyanonymous-x/guyanonymous_wildcards_2027

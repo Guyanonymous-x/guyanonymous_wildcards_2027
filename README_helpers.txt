@@ -1,8 +1,8 @@
-Guyanonymous' Wildcards 2027: Helpers v3.0
+Guyanonymous' Wildcards 2027: Helpers v3.1
 ==========================================
 
-File: Guyanonymous_Wildcards_2027_CORE_Helpers_v3.0.zip (version v3.0)
-Part of the core: People, Clothing and Helpers are always installed together, all three at v3.0.
+File: Guyanonymous_Wildcards_2027_CORE_Helpers_v3.1.zip (version v3.1)
+Part of the core: People, Clothing and Helpers are always installed together, all three at v3.1.
 
 What it holds: the shared helpers: camera, light and style; actions, poses and conditions; weather and setting; text and the name system; the component picker v49_components (scene\actions_poses_conditions).
 
@@ -41,7 +41,7 @@ These lists use a variable, ${content=...}. Dynamic Prompts and Guyanonymous' Pr
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __fx_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_helpers_v3.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __fx_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_helpers_v3.1.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

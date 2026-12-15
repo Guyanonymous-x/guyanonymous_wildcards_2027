@@ -1,5 +1,9 @@
-Guyanonymous' Wildcards 2027 - Changelog (current: v3.0)
+Guyanonymous' Wildcards 2027 - Changelog (current: v3.1)
 =======================================================
+
+Version 3.1
+-----------
+* 163 list names in Vice, Everyday Places and Vehicles had a double underscore inside the name, which Dynamic Prompts and Prompt Studio could not read; they now use a single underscore, and every list that calls them uses the new names. Old names: RENAMED_LISTS_v3.1.txt
 
 Version 3.0
 -----------

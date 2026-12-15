@@ -1,8 +1,8 @@
-Guyanonymous' Wildcards 2027: Vice v3.0
+Guyanonymous' Wildcards 2027: Vice v3.1
 =======================================
 
-File: Guyanonymous_Wildcards_2027_Vice_v3.0.zip (version v3.0)
-An add-on. Needs: People v3.0, Clothing v3.0 and Helpers v3.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Vice_v3.1.zip (version v3.1)
+An add-on. Needs: People v3.1, Clothing v3.1 and Helpers v3.1 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: vice places: drug places and gang places (and the other vice places filed with them).
 
@@ -26,7 +26,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __loc_vice_scene__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_vice_v3.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __loc_vice_scene__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_vice_v3.1.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------
