@@ -1,0 +1,4 @@
+an African American man in his fifties with a long face, a broad nose and full lips, __ctry_african_american_skin__, __ctry_african_american_eye__ and __ctry_african_american_hair_m__, wearing __culture_gw_nostreet_garments__
+an African American man in his thirties with a square jaw, a broad nose and full lips, __ctry_african_american_skin__, __ctry_african_american_eye__ and __ctry_african_american_hair_y__, wearing __culture_gw_nostreet_garments__
+an African American woman in her forties with a round face, a broad nose and full lips, __ctry_african_american_skin__, __ctry_african_american_eye__ and __ctry_african_american_hair_m__, wearing __culture_gw_nostreet_garments_f__
+an African American man in his sixties with an oval face, a broad nose and full lips, __ctry_african_american_skin__, __ctry_african_american_eye__ and __ctry_african_american_hair_o__, wearing __culture_gw_nostreet_garments__

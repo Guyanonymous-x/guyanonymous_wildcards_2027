@@ -1,0 +1,3 @@
+Toronto winter clothes, __culture_gw_tostreet_layer__, worn over __culture_gw_tostreet_top_f__, __culture_gw_tostreet_bottom_f__, __culture_gw_tostreet_winter_shoes__ and __culture_gw_tostreet_bag__
+Toronto winter street clothes, a knit toque, a close-fitting wool hat pulled down over the ears, and __culture_gw_tostreet_layer__, worn over __culture_gw_tostreet_top_f__, __culture_gw_tostreet_bottom_f__, __culture_gw_tostreet_winter_shoes__ and __culture_gw_tostreet_bag__
+heavy Toronto winter clothes, a thick wool scarf wound twice around the neck, knit mittens and __culture_gw_tostreet_layer__, worn over __culture_gw_tostreet_top_f__, __culture_gw_tostreet_bottom_f__, __culture_gw_tostreet_winter_shoes__ and __culture_gw_tostreet_bag__

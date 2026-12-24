@@ -1,0 +1,2 @@
+a sign over the park gate reading "__cities_na_lv_e3_text_resort__"
+a painted sign over a shop front reading "__name_shop__"

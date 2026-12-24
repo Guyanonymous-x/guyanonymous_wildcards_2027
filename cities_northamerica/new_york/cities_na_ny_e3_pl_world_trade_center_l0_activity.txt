@@ -1,0 +1,4 @@
+__cities_na_ny_e3_people_mix__, eating a sandwich on a bench and looking at the water
+__cities_na_ny_e3_people_mix__, leaning far back and looking up at the top floors
+__cities_na_ny_e3_people_mix__, walking briskly to work and looking straight ahead
+__cities_na_ny_e3_people_pair__, meeting for lunch, both looking at each other

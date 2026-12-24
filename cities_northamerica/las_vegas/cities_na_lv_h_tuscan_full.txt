@@ -1,0 +1,1 @@
+__cities_na_lv_h_tuscan_prompt__ A detail is __cities_na_lv_h_tuscan_roof_detail__. The building is __cities_na_lv_h_tuscan_state__. On the front, __cities_na_lv_h_tuscan_sign__.

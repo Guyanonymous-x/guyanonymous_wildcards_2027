@@ -1,0 +1,3 @@
+__cities_na_la_people_lotplayer_m__, wearing a navy polo and beige trousers, holding a phone in both hands and looking down at the phone
+__cities_na_la_people_lotplayer_f__, wearing a paint-flecked apron over a gray T-shirt, rubbing dye into the collar of a shirt and looking at the collar
+__cities_na_la_people_lotplayer_f_pair__, both wearing T-shirts, long aprons and rubber gloves, wringing out a wet vest, both looking at the vest

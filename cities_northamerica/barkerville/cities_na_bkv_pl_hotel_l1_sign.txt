@@ -1,0 +1,2 @@
+a card reading "Front Desk"
+a brass plate reading "Parlor"

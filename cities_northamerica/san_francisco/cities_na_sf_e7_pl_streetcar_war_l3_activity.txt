@@ -1,0 +1,3 @@
+a few neighbors, all facing the corner, and nearest, __cities_na_sf_e7_people_neighbor__, carrying a paper sack of groceries and looking at the bread on top
+a few neighbors, all facing the corner, and nearest, __cities_na_sf_e7_people_neighbor_pair__, chatting in a doorway, both looking at each other
+a few neighbors, all facing the corner, and nearest, __cities_na_sf_e7_people_neighbor__, holding a folded newspaper and looking at the front page

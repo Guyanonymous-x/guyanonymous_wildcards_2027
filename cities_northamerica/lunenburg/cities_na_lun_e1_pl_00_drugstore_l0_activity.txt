@@ -1,0 +1,4 @@
+__cities_na_lun_e1_people_00_shop__, standing with both hands flat on the wood and looking at the entrance
+__cities_na_lun_e1_people_00_shop_pair__, measuring out powder, both looking at the spoon
+__cities_na_lun_e1_people_00_shop__, filling a vial and looking at the funnel
+__cities_na_lun_e1_people_00_shop__, wrapping a packet and looking at the string

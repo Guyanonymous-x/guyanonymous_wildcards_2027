@@ -1,0 +1,3 @@
+a broken crate
+a dented bucket
+a coil of cable

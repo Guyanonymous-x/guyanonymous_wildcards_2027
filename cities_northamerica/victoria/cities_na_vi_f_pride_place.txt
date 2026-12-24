@@ -1,0 +1,13 @@
+on the sidewalk at the curb, the parade passing close by, among a crowd of thousands lining the sidewalks, the nearest of them __cities_na_vi_people_mix_summer__, looking at the parade going by
+on the wide stone steps of an old stone building along the route, among a crowd of thousands lining the sidewalks, the nearest of them __cities_na_vi_people_mix_summer__, looking at the parade going by
+at a street corner along the route, among a crowd of thousands lining the sidewalks, the nearest of them __cities_na_vi_people_mix_summer__, looking at the parade going by
+on the sidewalk at the curb, the parade passing close by, with a pair of friends, __cities_na_vi_people_pair_summer__, standing side by side at the curb, both looking up the street at the parade coming
+at a street corner along the route, with a pair of friends, __cities_na_vi_people_pair_summer__, standing side by side at the curb, both looking up the street at the parade coming
+in the middle of the street, among a group of marchers walking in step behind a banner, the nearest of them __cities_na_vi_people_look__, all looking straight ahead
+on the sidewalk at the curb, the parade passing close by, with a Lekwungen man in his thirties with a broad face, high cheekbones and a wide nose, __ctry_lekwungen_skin__, __ctry_lekwungen_eye__ and __ctry_lekwungen_hair_m__, standing at the curb, looking at the marchers going by
+at a street corner along the route, with a Lekwungen man in his thirties with a broad face, high cheekbones and a wide nose, __ctry_lekwungen_skin__, __ctry_lekwungen_eye__ and __ctry_lekwungen_hair_m__, standing at the curb, looking at the marchers going by
+on the sidewalk at the curb, the parade passing close by, with a Punjabi Canadian woman in her fifties with an oval face, a straight nose and thick dark eyebrows, __ctry_india_skin__, __ctry_india_eye__ and __ctry_india_hair_m__, sitting on a folding chair at the curb, looking at the floats
+on the sidewalk at the curb, the parade passing close by, with a police officer at the edge of the crowd, __cities_na_vi_people_look_police__, facing the crowd and watching the people in front
+at a street corner along the route, with a police officer at the edge of the crowd, __cities_na_vi_people_look_police__, facing the crowd and watching the people in front
+on the sidewalk at the curb, the parade passing close by, with a person, __cities_na_vi_people_shoulders_summer__, the one on top looking over the heads of the crowd at the parade and the one below looking at the marchers
+on the wide stone steps of an old stone building along the route, with a person, __cities_na_vi_people_shoulders_summer__, the one on top looking over the heads of the crowd at the parade and the one below looking at the marchers

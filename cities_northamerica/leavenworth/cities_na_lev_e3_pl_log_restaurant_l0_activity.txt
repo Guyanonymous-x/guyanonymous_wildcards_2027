@@ -1,0 +1,3 @@
+other guests eating, all facing the food, and nearest, __cities_na_lev_e3_people_visitor__, cutting a sausage and looking at the plate
+other guests eating, all facing the food, and nearest, __cities_na_lev_e3_people_visitor_pair__, sharing a meal, both looking at each other
+other guests eating, all facing the food, and nearest, __cities_na_lev_e3_people_waitress__, pouring coffee and looking at the mug

@@ -1,0 +1,3 @@
+__cities_na_vi_e4_people_mix__, carrying a valise and looking at the ticket window
+__cities_na_vi_e4_people_pair__, waiting side by side, both looking at the gangway
+__cities_na_vi_e4_people_look_hat_m__, dressed in __culture_gw_vi1910_coachman_m__, seated high on a driver's box and looking at the reins

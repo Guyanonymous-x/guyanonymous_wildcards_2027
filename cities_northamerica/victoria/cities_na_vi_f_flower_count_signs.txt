@@ -1,0 +1,4 @@
+A small sign on a stake in a garden reads "Flower Count"
+A street sign on a pole reads "Fairfield Rd"
+A hand-painted sign on a garden gate reads "Please Close the Gate"
+A sign over a corner shop reads "__name_shop__"

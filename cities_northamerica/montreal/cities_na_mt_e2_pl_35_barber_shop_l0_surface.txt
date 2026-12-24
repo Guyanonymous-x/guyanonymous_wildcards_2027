@@ -1,0 +1,2 @@
+small checked tiles in a diamond grid
+small two-tone tiles in a diamond grid

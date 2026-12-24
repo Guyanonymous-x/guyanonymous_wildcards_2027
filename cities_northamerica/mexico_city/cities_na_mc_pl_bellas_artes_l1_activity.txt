@@ -1,0 +1,2 @@
+__cities_na_mc_people_mix__, walking along and looking ahead
+__cities_na_mc_people_pair__, walking side by side in the shade, both looking ahead

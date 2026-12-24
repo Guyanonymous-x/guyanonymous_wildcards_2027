@@ -1,0 +1,3 @@
+__cities_na_vi_e3_people_hbc__, stacking firewood by the wall and looking at the pile
+__cities_na_vi_e3_people_mix__, approaching and looking at the smoke above
+__cities_na_vi_e3_people_pair__, chatting side by side at the gate, both looking at a passing rider

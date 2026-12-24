@@ -1,0 +1,3 @@
+__cities_na_vi_e1_people_look__, dressed in a paper cook's cap, red suspenders, a striped shirt and a bleached ankle-length apron, grubby and spattered with grease, setting down a breakfast of eggs and toast and looking at a customer
+__cities_na_vi_e1_people_pair__, perched side by side, both looking at a printed menu
+__cities_na_vi_e1_people_mix__, sipping from a cup and looking out at the passing traffic

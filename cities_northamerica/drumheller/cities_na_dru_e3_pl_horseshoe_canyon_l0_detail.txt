@@ -1,0 +1,4 @@
+a sagebrush clump
+a cactus
+a scatter of pebbles
+a lone boulder

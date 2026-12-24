@@ -1,0 +1,3 @@
+__cities_na_la_e2_carhop__, carrying a tray of burgers and milkshakes to a parked car and looking at the open car window
+__cities_na_la_e2_people_pair__, sitting side by side in a parked convertible with a tray clipped to the door and looking at each other
+__cities_na_la_e2_carhop__, writing an order on a small pad beside a parked car and looking down at the pad

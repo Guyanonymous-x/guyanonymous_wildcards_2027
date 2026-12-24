@@ -1,0 +1,3 @@
+__cities_na_la_e5_people_look70_m__, wearing a tan jacket and brown trousers, standing alone and looking at the spinning ceiling
+__cities_na_la_e5_people_player_m__, wearing a bulky suit of shaggy brown fur, trudging closer and looking at the frosty lining
+__cities_na_la_e5_people_visitor74_pair__, riding the front bench of a striped open tram, both looking at the swirling surface

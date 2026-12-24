@@ -1,0 +1,3 @@
+an empty crate
+a bent spike
+a broken chair

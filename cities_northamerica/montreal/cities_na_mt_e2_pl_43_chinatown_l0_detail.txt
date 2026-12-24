@@ -1,0 +1,4 @@
+a crate of oranges
+a straw broom
+a wooden stool
+a tea chest

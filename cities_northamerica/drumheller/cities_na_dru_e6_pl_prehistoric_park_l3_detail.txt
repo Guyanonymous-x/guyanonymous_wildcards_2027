@@ -1,0 +1,4 @@
+a rock
+a shrub
+a wooden rail
+a litter bin

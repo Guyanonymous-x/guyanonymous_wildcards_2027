@@ -1,0 +1,4 @@
+__cities_na_qc_e1_people_50_jesuits_winter__, carrying a leather-bound book and looking at the way ahead
+__cities_na_qc_e1_people_50_jesuits_winter_pair__, walking side by side, both looking at the way ahead
+__cities_na_qc_e1_people_50_winter__, kicking ice off the sole and looking at the lumps
+__cities_na_qc_e1_people_50_winter_pair__, pulling a toboggan, both looking at the rope

@@ -1,0 +1,9 @@
+in the roadway, among a crowd of followers, the nearest of them __cities_na_no_people_mix__, dancing and looking at the band
+in the roadway, with a pair of friends, __cities_na_no_people_pair__, dancing side by side, both looking at the club members
+on the sidewalk at the edge of the street, with a pair of friends, __cities_na_no_people_pair__, dancing side by side, both looking at the club members
+at a street corner along the route, with a pair of friends, __cities_na_no_people_pair__, dancing side by side, both looking at the club members
+on the sidewalk at the edge of the street, with a police officer standing to one side, __cities_na_no_people_look_police__, watching the people in front
+at a street corner along the route, with a police officer standing to one side, __cities_na_no_people_look_police__, watching the people in front
+on the sidewalk at the edge of the street, with two people, __cities_na_no_people_shoulders__, the one on top looking over the heads of the crowd at the parade and the one below looking at the people going by
+at a street corner along the route, with two people, __cities_na_no_people_shoulders__, the one on top looking over the heads of the crowd at the parade and the one below looking at the people going by
+on the porch of a house along the route, with an African American man in his sixties with a long face, a broad nose and full lips, __ctry_african_american_skin__, __ctry_african_american_eye__ and __ctry_african_american_hair_o__, standing at the railing, looking down at the parade

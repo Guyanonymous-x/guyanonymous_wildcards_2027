@@ -1,0 +1,4 @@
+__cities_na_qc_e1_people_50_palace__, unrolling a document and looking at the seal
+__cities_na_qc_e1_people_50_palace_pair__, conversing together, both looking at a ledger
+__cities_na_qc_e1_people_50_soldiers__, standing guard with a musket and looking at the way ahead
+__cities_na_qc_e1_people_50_jesuits__, carrying a leather-bound book and looking at the way ahead

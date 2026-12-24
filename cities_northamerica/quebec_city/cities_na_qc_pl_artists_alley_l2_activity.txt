@@ -1,0 +1,4 @@
+__cities_na_qc_people_summer__, standing with folded arms and looking at the street
+__cities_na_qc_people_summer_pair__, reading a menu, both looking at the prices
+__cities_na_qc_people_summer__, sipping an iced coffee and looking at the straw
+__cities_na_qc_people_summer_pair__, turning the corner together, both looking at the way ahead

@@ -1,0 +1,4 @@
+__cities_na_qc_people_indoors_pair__, walking slowly, both looking up at the vault
+__cities_na_qc_people_indoors__, kneeling with clasped hands and looking at the crucifix
+__cities_na_qc_people_indoors_pair__, whispering together, both looking at a guidebook
+__cities_na_qc_people_indoors__, dropping a coin in a box and looking at the slot

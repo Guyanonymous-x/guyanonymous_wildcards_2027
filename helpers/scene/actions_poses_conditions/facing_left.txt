@@ -1,0 +1,8 @@
+body and face turned toward the left edge of the frame in full side view, the left side of the body toward the camera, seen with the camera at eye level
+body and face turned toward the left edge of the frame in full side view, the left side of the body toward the camera, seen with the camera a little above head height, angled slightly down
+body and face turned toward the left edge of the frame in full side view, the left side of the body toward the camera, seen with the camera at chest height, angled slightly up
+body and face turned toward the left edge of the frame in full side view, the left side of the body toward the camera, seen with the camera low at knee height, angled up
+body and face turned toward the left edge of the frame in full side view, the left side of the body toward the camera, seen with the camera on the ground, angled steeply up
+body and face turned toward the left edge of the frame in full side view, the left side of the body toward the camera, seen with the camera high above, angled steeply down
+seen with the camera straight overhead, pointing straight down at the top of the head, the nose and toes pointing toward the left edge of the frame, the line of the shoulders running from the top of the frame to the bottom
+seen with the camera straight underneath a clear glass floor, pointing straight up at the soles of the feet, the toes and chin pointing toward the left edge of the frame, the line of the shoulders running from the top of the frame to the bottom

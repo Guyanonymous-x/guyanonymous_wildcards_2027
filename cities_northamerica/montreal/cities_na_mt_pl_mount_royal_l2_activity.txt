@@ -1,0 +1,2 @@
+__cities_na_mt_people_mix__, walking up the road and looking ahead
+__cities_na_mt_people_pair__, jogging side by side up the road, both looking ahead

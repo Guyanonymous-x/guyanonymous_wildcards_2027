@@ -1,0 +1,3 @@
+__cities_na_lun_e1_people_00_winter__, standing with a hand on the latch and looking at the street
+__cities_na_lun_e1_people_00_winter_pair__, standing on the stoop, both looking at the icicles
+__cities_na_lun_e1_people_00_winter__, brushing off a sleeve and looking at the flakes

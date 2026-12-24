@@ -1,0 +1,5 @@
+a line of soldiers in blue along the edge, all facing the procession, and nearest, __cities_na_mc_e8_people_soldier__, standing guard with a long gun and looking at the mules
+a line of soldiers in blue along the edge, all facing the procession, and nearest, __cities_na_mc_e8_people_soldier_pair__, holding back the throng, both looking at the onlookers
+a line of soldiers in blue along the edge, all facing the procession, and nearest, __cities_na_mc_e8_people_coachman__, mounted on the leading animal and looking at the road ahead
+a line of soldiers in blue along the edge, all facing the procession, and nearest, __cities_na_mc_e8_people_rich_pair__, walking together, both looking at the teams
+a line of soldiers in blue along the edge, all facing the procession, and nearest, __cities_na_mc_e8_people_work__, rising on tiptoe and looking at the gilded panels

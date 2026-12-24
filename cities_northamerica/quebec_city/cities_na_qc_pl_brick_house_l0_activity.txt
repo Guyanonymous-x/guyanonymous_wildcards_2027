@@ -1,0 +1,4 @@
+__cities_na_qc_people_winter__, turning a key and looking at the lock
+__cities_na_qc_people_winter_pair__, carrying groceries, both looking at the bags
+__cities_na_qc_people_winter__, sweeping the stoop and looking at the broom
+__cities_na_qc_people_winter_pair__, saying goodbye, both looking at each other

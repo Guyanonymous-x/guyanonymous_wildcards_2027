@@ -1,0 +1,4 @@
+__cities_na_vi_h_fairfield_craftsman_short__
+__cities_na_vi_h_float_house_short__
+__cities_na_vi_h_james_bay_short__
+__cities_na_vi_h_oak_bay_tudor_short__

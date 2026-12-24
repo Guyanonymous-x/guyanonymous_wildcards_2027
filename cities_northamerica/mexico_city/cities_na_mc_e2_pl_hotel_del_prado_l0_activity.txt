@@ -1,0 +1,3 @@
+guests arriving, all facing the entrance, and nearest, __cities_na_mc_e2_people_town__, hailing a taxi and looking at the traffic
+guests arriving, all facing the entrance, and nearest, __cities_na_mc_e2_people_town_pair__, strolling past, both looking at each other
+guests arriving, all facing the entrance, and nearest, __cities_na_mc_e2_people_visitor__, unfolding a map and looking at the creases

@@ -1,0 +1,5 @@
+A banner carried at the head of a marching group reads "__cities_na_ny_text_march_banner__" in orange letters on black
+A handmade sign on a pole reads "__cities_na_ny_text_march_banner__" in glowing paint
+The green street sign on a corner pole reads "6 Av"
+A sign on a pizza shop window reads "__name_surname__'s Pizza" in red letters
+A cardboard number card pinned to a marcher reads "__name_number_small__" in black marker

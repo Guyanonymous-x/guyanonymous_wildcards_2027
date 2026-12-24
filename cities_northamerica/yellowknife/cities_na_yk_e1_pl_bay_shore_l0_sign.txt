@@ -1,0 +1,2 @@
+a painted board reading "Freight"
+a painted board reading "Fuel"

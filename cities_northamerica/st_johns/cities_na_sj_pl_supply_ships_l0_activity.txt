@@ -1,0 +1,4 @@
+__cities_na_sj_people_offshore__, checking a clipboard and looking at the list
+__cities_na_sj_people_offshore_pair__, shaking hands, both looking at each other
+__cities_na_sj_people_dockers__, guiding a load and looking up at the hook
+__cities_na_sj_people_dockers_pair__, dragging a hose, both looking at the coupling

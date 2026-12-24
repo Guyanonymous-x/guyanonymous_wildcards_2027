@@ -1,0 +1,2 @@
+brick laid in a zigzag pattern
+swept brick in a zigzag pattern

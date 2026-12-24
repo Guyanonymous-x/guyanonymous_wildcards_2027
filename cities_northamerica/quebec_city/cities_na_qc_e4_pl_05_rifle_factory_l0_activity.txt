@@ -1,0 +1,4 @@
+__cities_na_qc_e4_people_05_factory__, filing a bolt and looking at the edge
+__cities_na_qc_e4_people_05_factory_pair__, inspecting a barrel, both looking at the bore
+__cities_na_qc_e4_people_05_factory__, tying on a paper tag and looking at the string
+__cities_na_qc_e4_people_05_factory_pair__, lifting a crate together, both looking at the lid

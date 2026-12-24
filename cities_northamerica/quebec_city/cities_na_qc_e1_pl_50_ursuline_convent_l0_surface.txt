@@ -1,0 +1,2 @@
+thick grass
+grass dotted with clover

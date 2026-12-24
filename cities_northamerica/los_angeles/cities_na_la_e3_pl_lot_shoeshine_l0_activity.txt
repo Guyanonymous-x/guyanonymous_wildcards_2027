@@ -1,0 +1,3 @@
+__cities_na_la_e3_people_shoeshine__, buffing a leather boot with a cloth and looking at the toe
+__cities_na_la_e3_people_shoeshine__, carrying a leather mailbag on one shoulder and looking at a sealed envelope
+__cities_na_la_e3_people_shoeshine_pair__, talking, both looking at each other

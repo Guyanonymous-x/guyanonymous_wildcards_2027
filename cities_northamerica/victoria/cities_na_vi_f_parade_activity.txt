@@ -1,0 +1,5 @@
+A marcher, __cities_na_vi_people_look__, steps in time down the middle of the street, looking straight ahead
+A person at the curb, __cities_na_vi_people_mix__, holds a phone up to film the parade, looking at the screen
+A drummer, __cities_na_vi_people_look__, beats a snare drum hung at the hip, looking straight ahead
+A person in the crowd, __cities_na_vi_people_mix__, waves both arms at the marchers going by, smiling and looking at them
+Two friends, __cities_na_vi_people_pair__, sit side by side on the curb, both looking up the street at the parade coming

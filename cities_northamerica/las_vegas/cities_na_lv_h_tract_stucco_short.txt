@@ -1,0 +1,1 @@
+__cities_na_lv_h_tract_stucco_massing__, a Las Vegas stucco tract house, with __cities_na_lv_h_tract_stucco_walls__, __cities_na_lv_h_tract_stucco_roof__ and __cities_na_lv_h_tract_stucco_openings__.

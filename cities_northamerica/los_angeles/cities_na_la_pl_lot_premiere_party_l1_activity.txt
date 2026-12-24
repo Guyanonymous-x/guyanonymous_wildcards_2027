@@ -1,0 +1,4 @@
+__cities_na_la_people_lotplayer_f__, wearing a sleeveless scarlet dress with a square neck and a wide green beaded belt, one hand on the hip, smiling and looking off to the right
+__cities_na_la_people_lotplayer_f__, wearing a silver sequined gown, turning over one shoulder and looking at the camera
+__cities_na_la_people_lotplayer_m__, wearing a black tuxedo and a bow tie, buttoning the jacket and looking at the button
+__cities_na_la_people_look_pair__, the woman in a long rose-pink evening gown and the man in a dark velvet suit, standing arm in arm, both looking at the camera

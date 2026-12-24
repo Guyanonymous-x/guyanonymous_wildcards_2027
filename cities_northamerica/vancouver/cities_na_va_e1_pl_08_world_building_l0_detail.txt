@@ -1,0 +1,4 @@
+a delivery wagon
+a stack of lumber
+a bicycle
+a wooden barrel

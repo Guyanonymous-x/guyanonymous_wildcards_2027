@@ -1,0 +1,2 @@
+__cities_na_mc_people_mix__, walking up the street and looking at the flowers
+__cities_na_mc_people_pair__, walking side by side, both looking ahead

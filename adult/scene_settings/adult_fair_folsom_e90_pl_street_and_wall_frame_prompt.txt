@@ -1,0 +1,1 @@
+__frame_clarity__ __frame_ratio__ __adult_fair_folsom_e90_pl_street_and_wall_prompt__ __frame_city__

@@ -1,0 +1,3 @@
+a pickax
+an ore bucket
+a wheelbarrow

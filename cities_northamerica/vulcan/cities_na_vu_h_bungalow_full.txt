@@ -1,0 +1,1 @@
+__cities_na_vu_h_bungalow_prompt__ A detail is __cities_na_vu_h_bungalow_roof_detail__. The building is __cities_na_vu_h_bungalow_state__. On the front, __cities_na_vu_h_bungalow_sign__.

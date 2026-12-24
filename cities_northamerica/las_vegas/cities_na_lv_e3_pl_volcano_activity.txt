@@ -1,0 +1,3 @@
+__cities_na_lv_e3_people_mix__, leaning on the sidewalk rail and looking at the volcano
+__cities_na_lv_e3_people_pair__, standing at the rail and looking up at the fire shooting from the volcano
+__cities_na_lv_e3_people_mix__, walking along the sidewalk and looking at the waterfalls

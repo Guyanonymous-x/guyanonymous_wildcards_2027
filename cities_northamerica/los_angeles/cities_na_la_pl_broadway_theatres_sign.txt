@@ -1,0 +1,2 @@
+a vertical theatre sign in light bulbs reading "__cities_na_la_text_theatre__"
+a marquee with black letters on white reading "__name_movie__"

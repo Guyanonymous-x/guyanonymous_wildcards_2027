@@ -1,0 +1,2 @@
+clean new pavement
+smooth new cement

@@ -1,0 +1,1 @@
+__cities_na_mt_h_plateau_plex_massing__, a Plateau triplex in Montreal, with __cities_na_mt_h_plateau_plex_walls__, __cities_na_mt_h_plateau_plex_roof__ and __cities_na_mt_h_plateau_plex_openings__.

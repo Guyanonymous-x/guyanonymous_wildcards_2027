@@ -1,0 +1,2 @@
+a number stenciled on the wall reading "__name_number_small__"
+a number written by hand in thick brushstrokes reading "__name_number_small__"

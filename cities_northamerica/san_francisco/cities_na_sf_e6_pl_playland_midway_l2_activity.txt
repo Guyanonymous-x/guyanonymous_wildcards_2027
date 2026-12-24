@@ -1,0 +1,3 @@
+groups in hats and heavy coats, all facing the machinery, and nearest, __cities_na_sf_e6_people_town__, pointing upward and looking at the dangling cars
+groups in hats and heavy coats, all facing the machinery, and nearest, __cities_na_sf_e6_people_town_pair__, standing back, both looking at the structure
+groups in hats and heavy coats, all facing the machinery, and nearest, __cities_na_sf_e6_people_rideman__, pulling a lever and looking at the dangling cars

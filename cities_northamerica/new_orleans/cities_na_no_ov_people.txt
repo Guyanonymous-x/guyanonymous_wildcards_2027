@@ -1,0 +1,5 @@
+__cities_na_no_people_mix__, walking along the sidewalk of Royal Street in the French Quarter of New Orleans, Louisiana, and looking at the shop windows
+__cities_na_no_people_mix_summer__, walking along a street of brightly painted shotgun houses in New Orleans, Louisiana, and looking ahead
+__cities_na_no_people_mix_winter__, standing by the cast-iron fence of Jackson Square in New Orleans, Louisiana, and looking up at the cathedral
+__cities_na_no_people_mix_night__, standing on Frenchmen Street at night in New Orleans, Louisiana, and looking at a band playing in an open club doorway
+Bourbon Street in the French Quarter of New Orleans, Louisiana, quiet early on a summer morning, the street empty and wet from the night's cleaning, the bars still closed

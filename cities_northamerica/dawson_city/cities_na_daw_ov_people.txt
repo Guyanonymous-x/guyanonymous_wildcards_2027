@@ -1,0 +1,5 @@
+__cities_na_daw_people_mix__, strolling along a plank boardwalk in Dawson City, Yukon, and looking ahead
+__cities_na_daw_people_mix_winter__, walking along a snowy lane in Dawson City, Yukon, and looking down at the path ahead
+__cities_na_daw_people_mix_summer__, standing on the bank of the Yukon River at Dawson City, Yukon, and looking out over the water
+__cities_na_daw_people_mix__, standing outside a tall false-fronted shop in Dawson City, Yukon, and looking up at its painted sign
+an unpaved street in Dawson City, Yukon, quiet early on a summer morning, no one about and the shops still closed

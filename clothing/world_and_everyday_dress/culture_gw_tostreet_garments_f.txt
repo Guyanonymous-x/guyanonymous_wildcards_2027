@@ -1,0 +1,4 @@
+everyday Toronto street clothes, __culture_gw_tostreet_top_f__, __culture_gw_tostreet_bottom_f__, __culture_gw_tostreet_shoes__ and __culture_gw_tostreet_bag__
+casual Toronto clothes for a mild spring or fall day, __culture_gw_tostreet_top_f__, __culture_gw_tostreet_bottom_f__, __culture_gw_tostreet_shoes__ and __culture_gw_tostreet_bag__
+Toronto street clothes, a light rain jacket zipped halfway, __culture_gw_tostreet_top_f__, __culture_gw_tostreet_bottom_f__, __culture_gw_tostreet_shoes__ and __culture_gw_tostreet_bag__
+Toronto street clothes, __culture_gw_tostreet_top_f__ under a dark quilted vest zipped up, __culture_gw_tostreet_bottom_f__, __culture_gw_tostreet_shoes__ and __culture_gw_tostreet_bag__

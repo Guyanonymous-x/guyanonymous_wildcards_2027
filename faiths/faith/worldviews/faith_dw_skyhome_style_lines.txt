@@ -1,0 +1,3 @@
+A folk wall painting entirely in flat bright colors. ${content} The sky is a great band of blue with a round sun, stars and clouds in neat shapes. The colors are bright and flat. The shapes are neat.
+A painting entirely in broad strokes of present-day oils. ${content} A huge sky of blue and gold clouds fills most of the canvas, the land a thin strip below. The strokes are broad. The colors are rich.
+A painting in the patterns of folk embroidery and weaving entirely in red and black on white. ${content} Sun rosettes, stars and zigzag lightning run around the sky. The colors are crisp. The patterns are even.

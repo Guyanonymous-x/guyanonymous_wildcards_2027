@@ -1,0 +1,1 @@
+__cities_na_chu_h_base_block_prompt__ A detail is __cities_na_chu_h_base_block_roof_detail__. The building is __cities_na_chu_h_base_block_state__. On the front, __cities_na_chu_h_base_block_sign__.

@@ -1,0 +1,4 @@
+__cities_na_sj_e2_people_worker__, sawing a board and looking at the blade
+__cities_na_sj_e2_people_us_soldiers_pair__, carrying a footlocker together, both looking at the way ahead
+__cities_na_sj_e2_people_servicewomen__, holding a clipboard and looking at the list
+__cities_na_sj_e2_people_us_soldiers__, crouching by a dog and looking at the raised paw

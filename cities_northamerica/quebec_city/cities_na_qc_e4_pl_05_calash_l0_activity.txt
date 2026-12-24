@@ -1,0 +1,4 @@
+__cities_na_qc_e4_people_05_calash__, holding the reins and looking at the way ahead
+__cities_na_qc_e4_people_05_calash_pair__, talking together, both looking at a pocket watch
+__cities_na_qc_e4_people_05_cool__, paying the fare and looking at the coins
+__cities_na_qc_e4_people_05_cool_pair__, sitting side by side, both looking at the way ahead

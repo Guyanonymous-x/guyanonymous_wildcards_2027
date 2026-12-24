@@ -1,0 +1,10 @@
+Many of the marching band members wear __costume_larose_band__
+The drum major wears __costume_larose_drummajor__
+The riders on horseback wear __costume_larose_rider__
+The women of the parade's royal court, riding on a float, wear __costume_larose_court__
+The dancers on a float wear __costume_larose_floatdancer__
+The people riding a float wear __costume_larose_floatrider__
+The parade volunteers walking the route wear __costume_larose_volunteer__
+Many of the people wear __costume_larose_watch__
+Many of the people wear __costume_larose_watch__, with a red rose pinned to the front
+Many of the marching band members wear __costume_larose_band__, with white gloves

@@ -1,0 +1,3 @@
+A visionary painting entirely in oils on canvas. ${content} A long road leads from a village into a far land of light. Deep blues, golds and earth reds fill the scene. The far land glows at the end of the road.
+A painting entirely in bold flat areas of bright color. ${content} The road, the hills and the land of the dead are each in their own strong color. Dark outlines hold each shape. The colors are flat and strong.
+A soft watercolor painting entirely in thin washes on white paper. ${content} The road of the dead winds through hills and over a river into a pale gold land. The washes bleed softly into one another. The white paper shows through the pale gold.

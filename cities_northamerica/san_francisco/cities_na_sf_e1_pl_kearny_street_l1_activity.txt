@@ -1,0 +1,3 @@
+shoppers passing in and out, all facing the doorways, and nearest, __cities_na_sf_e1_people_town__, testing a hammer and looking at the handle
+shoppers passing in and out, all facing the doorways, and nearest, __cities_na_sf_e1_people_town_pair__, comparing two shovels, both looking at the blades
+shoppers passing in and out, all facing the doorways, and nearest, __cities_na_sf_e1_people_miner__, hoisting a sack and looking at the wheel

@@ -1,0 +1,2 @@
+__costume_vigran_hat__, __costume_vigran_jacket__, __costume_vigran_boa__, __costume_vigran_bottom__ and __costume_vigran_shoes__
+__costume_vigran_hat__, __costume_vigran_jacket__, __costume_vigran_boa__, knitted gloves, __costume_vigran_bottom__ and __costume_vigran_shoes__

@@ -1,0 +1,3 @@
+__cities_na_lun_people_winter__, standing on the near shore and looking at the far windows
+__cities_na_lun_people_winter_pair__, standing close together on the near shore, both looking at the glow on the bay
+__cities_na_lun_people_winter__, pulling on a mitten on the near shore and looking at the thumb

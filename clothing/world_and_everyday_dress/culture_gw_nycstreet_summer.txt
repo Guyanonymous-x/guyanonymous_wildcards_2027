@@ -1,0 +1,3 @@
+light summer New York City street clothes, __culture_gw_nycstreet_summer_top__, __culture_gw_nycstreet_summer_bottom__, __culture_gw_nycstreet_summer_shoes__ and __culture_gw_nycstreet_bag__
+hot-weather New York City clothes, mostly black, __culture_gw_nycstreet_summer_top__, __culture_gw_nycstreet_summer_bottom__, __culture_gw_nycstreet_summer_shoes__ and __culture_gw_nycstreet_bag__
+colorful summer Brooklyn street clothes, __culture_gw_nycstreet_summer_top__, __culture_gw_nycstreet_summer_bottom__, __culture_gw_nycstreet_summer_shoes__ and __culture_gw_nycstreet_bag__

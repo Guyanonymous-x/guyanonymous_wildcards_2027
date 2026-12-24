@@ -1,0 +1,4 @@
+__cities_na_qc_e2_people_59_british__, sitting on a keg and looking at a letter
+__cities_na_qc_e2_people_59_british_pair__, playing dice, both looking at the throw
+__cities_na_qc_e2_people_59_town_summer__, carrying a pail of milk and looking at the way ahead
+__cities_na_qc_e2_people_59_town_summer_pair__, talking together, both looking at the herd

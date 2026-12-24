@@ -1,0 +1,1 @@
+__cities_na_ny_e1_h_dumbbell_tenement_prompt__ Its condition is shown by __cities_na_ny_e1_h_dumbbell_tenement_condition__.

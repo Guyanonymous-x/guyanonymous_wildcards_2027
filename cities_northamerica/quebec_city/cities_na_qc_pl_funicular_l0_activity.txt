@@ -1,0 +1,4 @@
+__cities_na_qc_people_summer__, waiting with a suitcase and looking at the clock
+__cities_na_qc_people_summer_pair__, counting change, both looking at the money
+__cities_na_qc_people_summer__, holding a ticket and looking at the number
+__cities_na_qc_people_summer_pair__, strolling past, both looking at the way ahead

@@ -1,0 +1,3 @@
+__cities_na_lun_people_musician_pair__, sitting with a guitar and a bass, both looking at the strings
+__cities_na_lun_people_musician__, leaning in to sing and looking at the crowd
+__cities_na_lun_people_musician_pair__, laughing after a song, both looking at a snapped string

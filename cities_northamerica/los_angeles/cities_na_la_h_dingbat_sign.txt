@@ -1,0 +1,2 @@
+the building's name in big script letters across the front reading "__cities_na_la_text_building_name__"
+big metal house numbers fixed to the front reading "__name_number_small__"

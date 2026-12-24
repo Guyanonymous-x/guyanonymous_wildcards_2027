@@ -1,0 +1,2 @@
+a warning notice reading "Danger"
+a stake marker reading "Claim"

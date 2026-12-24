@@ -1,0 +1,3 @@
+__cities_na_to_e1_people_75_mix__, waiting at the stop and looking at the driver
+__cities_na_to_e1_people_75_pair__, crossing side by side, both looking at the far curb
+__cities_na_to_e1_people_75_mix__, carrying a shopping bag and looking at a wristwatch

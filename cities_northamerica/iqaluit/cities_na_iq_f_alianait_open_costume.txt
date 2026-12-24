@@ -1,0 +1,2 @@
+The drum dancers on the stage wear __costume_iqdrum__, and most of the people watching wear __culture_gw_iqstreet_garments__
+Most of the people watching wear __culture_gw_iqstreet_garments__, and the drum dancers wear __costume_iqdrum__

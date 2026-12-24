@@ -1,0 +1,2 @@
+a small sign at the head of the walk reading "__cities_na_la_text_building_name__"
+small numbers beside each cottage door reading "__name_number_small__"

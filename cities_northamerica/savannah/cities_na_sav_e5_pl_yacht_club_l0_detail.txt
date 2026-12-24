@@ -1,0 +1,3 @@
+a cork float
+an oar
+a wooden dinghy

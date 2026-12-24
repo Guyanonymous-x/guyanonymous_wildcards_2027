@@ -1,0 +1,4 @@
+__cities_na_to_e3_people_90_look_m__, dressed in a black suit and a round hat, holding the reins as the driver and looking at the way ahead
+__cities_na_to_e3_people_90_look_m__, dressed in a black suit and a round hat, standing at the rear as the conductor and looking at a passenger
+__cities_na_to_e3_people_90_mix__, seated inside and looking at the passing shops
+__cities_na_to_e3_people_90_pair__, waiting side by side, both looking at the conductor

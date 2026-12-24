@@ -1,0 +1,4 @@
+A temple statue of Taiwan entirely in carved camphor wood covered in glossy lacquer. The face is painted deep red, and the armor and robe are painted and gilded in shining gold, green and red. ${content} The face is deep red. The armor and robe shine in gold, green and red. Light shines on the glossy lacquer.
+A Chinese New Year woodblock print entirely in bold black outlines filled with bright flat pink, green, yellow and red on paper. ${content} The figure fills the sheet. The colors are bright and flat. The outlines are bold and black.
+A Ming temple scroll painting entirely in ink and mineral colors on silk. ${content} Fine lines mark the folds of the robes. The colors are deep and rich. The ink lines are fine and even.
+A temple door painting entirely in bright colors and gold on the red wooden doors of a temple. ${content} The figure is larger than life on the red doors. Bright colors fill the shapes. Gold edges outline them.

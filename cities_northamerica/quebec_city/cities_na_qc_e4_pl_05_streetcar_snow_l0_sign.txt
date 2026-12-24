@@ -1,0 +1,2 @@
+a destination board reading "CHAMPLAIN MARKET"
+a metal plate reading "23"

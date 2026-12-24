@@ -1,0 +1,3 @@
+__cities_na_lun_people_cool__, paddling a kayak in the foreground and looking at the shore
+__cities_na_lun_people_cool_pair__, sharing a rowboat in the foreground, both looking at the oars
+__cities_na_lun_people_cool__, resting in a canoe in the foreground and looking up at the hill

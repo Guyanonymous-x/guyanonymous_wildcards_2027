@@ -1,0 +1,2 @@
+house numbers above each door, one reading "__name_number_small__"
+a small plate of house numbers beside the doors reading "__name_number_small__"

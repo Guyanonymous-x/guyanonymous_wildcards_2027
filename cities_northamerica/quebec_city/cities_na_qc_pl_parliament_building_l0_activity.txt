@@ -1,0 +1,4 @@
+__cities_na_qc_people_winter__, walking with a satchel and looking at the way ahead
+__cities_na_qc_people_winter_pair__, shaping a snowman, both looking at the head
+__cities_na_qc_people_winter__, brushing off a bench and looking at the seat
+__cities_na_qc_people_winter_pair__, strolling together, both looking at the way ahead

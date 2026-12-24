@@ -1,0 +1,1 @@
+__cities_na_ny_e2_h_harlem_apartment_prompt__ Its condition is shown by __cities_na_ny_e2_h_harlem_apartment_condition__.

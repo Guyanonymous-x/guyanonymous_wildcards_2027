@@ -1,0 +1,3 @@
+__cities_na_por_e10_people_cyclist__, riding a bicycle slowly and looking at the ruts
+__cities_na_por_e10_people_cyclist_pair__, pushing their bicycles, both looking at the way ahead
+__cities_na_por_e10_people_cyclist__, stopping the bicycle with one foot down and looking at the chainring

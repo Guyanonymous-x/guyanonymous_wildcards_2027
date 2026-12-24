@@ -1,0 +1,3 @@
+The dancers wear __costume_vacny_dancer__, and many of the people watching wear __costume_vacny_watch__
+Many of the people watching wear __costume_vacny_watch__, and the dancers going by wear __costume_vacny_dancer__
+The performers in the parade wear __costume_vacny_dancer__, and most of the people along the curb wear __costume_vacny_watch__

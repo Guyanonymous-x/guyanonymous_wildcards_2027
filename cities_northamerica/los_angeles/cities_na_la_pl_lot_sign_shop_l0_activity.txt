@@ -1,0 +1,3 @@
+__cities_na_la_people_lotplayer_f__, wearing a denim apron over a white T-shirt, holding the lower edge of the print and looking at the vivid pattern
+__cities_na_la_people_lotplayer_m__, wearing a dark buttoned shirt and jeans, feeding in a fresh roll of paper and looking at the roll
+__cities_na_la_people_lotplayer_f_pair__, both wearing canvas aprons over T-shirts, lifting the print by the corners, both looking at the wet ink

@@ -1,0 +1,5 @@
+spectators in shirtsleeves on every bench, all facing the arena, and nearest, __cities_na_mc_e2_people_visitor__, waving a small pennant and looking at the field
+spectators in shirtsleeves on every bench, all facing the arena, and nearest, __cities_na_mc_e2_people_visitor_pair__, clapping, both looking up at the colors
+spectators in shirtsleeves on every bench, all facing the arena, and nearest, __cities_na_mc_e2_people_hostess__, guiding guests along the aisle and looking at a ticket
+spectators in shirtsleeves on every bench, all facing the arena, and nearest, __cities_na_mc_e2_people_hostess_pair__, waiting by the stairway, both looking at the guests
+spectators in shirtsleeves on every bench, all facing the arena, and nearest, __cities_na_mc_e2_people_town__, cheering and looking at the track

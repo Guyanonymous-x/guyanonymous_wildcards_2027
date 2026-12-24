@@ -1,0 +1,8 @@
+Many of the ondo dancers wear __costume_lanisei_yukata__
+Many of the shrine carriers wear __costume_lanisei_happi__
+The taiko drummers wear __costume_lanisei_taiko__
+The women riding in an open car wear __costume_lanisei_kimono__
+Many of the people wear __costume_lanisei_summer__
+Many of the people wear __costume_lanisei_watch__
+The classic car owners wear __costume_lanisei_car__
+Many of the people wear __costume_lanisei_yukata__, with a small drawstring purse of printed cloth

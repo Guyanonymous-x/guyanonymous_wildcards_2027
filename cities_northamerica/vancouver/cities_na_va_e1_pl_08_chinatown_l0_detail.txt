@@ -1,0 +1,4 @@
+a crate of cabbages
+a folding stool
+a coil of rope
+a barrel

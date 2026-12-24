@@ -1,0 +1,3 @@
+four visitors walking abreast, all facing the guide, and nearest, __cities_na_la_people_lotguide_m__, speaking with open hands and looking at the visitors
+four visitors walking abreast, all facing the turret, and nearest, __cities_na_la_people_lotplayer_m__, wearing an open denim shirt over a white T-shirt and rust-red trousers, rolling forward in a wheelchair and looking up at the turret
+four visitors walking abreast, all facing the turret, and nearest, __cities_na_la_people_mix__, raising a phone and looking at the phone

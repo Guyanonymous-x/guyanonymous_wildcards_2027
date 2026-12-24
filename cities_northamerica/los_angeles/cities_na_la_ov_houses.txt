@@ -1,0 +1,6 @@
+__cities_na_la_h_bungalow_court_short__
+__cities_na_la_h_craftsman_short__
+__cities_na_la_h_dingbat_short__
+__cities_na_la_h_midcentury_short__
+__cities_na_la_h_ranch_short__
+__cities_na_la_h_spanish_revival_short__

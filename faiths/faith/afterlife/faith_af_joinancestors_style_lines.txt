@@ -1,0 +1,3 @@
+A present-day painting entirely in oils on canvas. ${content} The village, the grave and the ancestors are laid in with warm earth browns and deep greens. Soft gold light falls over the scene. The brushwork is warm and smooth.
+A carved wooden ancestor panel entirely in dark polished wood. The dead and the living are cut in rows, the ancestors standing tallest. ${content} The figures stand in rows, cut deep into the wood. The wood is dark and polished smooth. Soft light shows the grain and the carved edges.
+A folk wall painting entirely in red, yellow, black and white paint on a plastered wall. ${content} Simple bright figures of the living, the dead and the sun fill the wall. The shapes are flat and clear. The paint lies matte on the plaster.

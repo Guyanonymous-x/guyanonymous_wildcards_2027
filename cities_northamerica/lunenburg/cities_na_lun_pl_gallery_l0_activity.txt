@@ -1,0 +1,3 @@
+__cities_na_lun_people_indoors__, standing with folded arms and looking at a stormy canvas
+__cities_na_lun_people_indoors_pair__, strolling past slowly, both looking at the brushwork
+__cities_na_lun_people_indoors__, lifting out a sheet and looking at the corner

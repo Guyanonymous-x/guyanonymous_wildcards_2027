@@ -1,0 +1,2 @@
+__cities_na_no_people_mix__, standing beside the rails waiting to board and looking at the streetcar coming
+__cities_na_no_people_pair__, walking side by side nearby, both looking at the streetcar

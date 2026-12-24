@@ -1,0 +1,3 @@
+__cities_na_mt_e1_people_50_sulpicians__, carrying a leather-bound book and looking at the way ahead
+__cities_na_mt_e1_people_50_sulpicians_pair__, talking quietly, both looking at a letter
+__cities_na_mt_e1_people_50_summer__, waiting with a covered basket and looking at the entrance

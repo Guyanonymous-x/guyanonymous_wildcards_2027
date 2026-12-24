@@ -1,0 +1,4 @@
+__cities_na_la_people_lotbuilder__, holding the stepladder steady and looking at the top rung
+__cities_na_la_people_lotbuilder__, crouching beside the machine and looking at the tire
+__cities_na_la_people_lotbuilder_pair__, carrying a long plank, both looking at the plank
+__cities_na_la_people_lotcrew__, strolling past the cart and looking up at the balconies

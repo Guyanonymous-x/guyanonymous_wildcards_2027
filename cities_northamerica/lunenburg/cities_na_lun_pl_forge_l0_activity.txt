@@ -1,0 +1,4 @@
+__cities_na_lun_people_smith__, holding a small red-hot piece of iron in the tongs and looking at the tip
+__cities_na_lun_people_smith_pair__, working together, both looking at the sparks
+__cities_na_lun_people_smith__, striking a red-hot spike and looking at the point
+__cities_na_lun_people_smith__, jumping back from a burst of steam and looking at the quenched blade

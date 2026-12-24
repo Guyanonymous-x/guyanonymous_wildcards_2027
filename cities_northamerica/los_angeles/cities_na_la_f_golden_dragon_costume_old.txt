@@ -1,0 +1,8 @@
+The lion dancers wear __costume_ladragon_lion__
+The people riding the floats wear __costume_ladragon_float__
+Many of the marching band members wear __costume_ladragon_band__
+Many of the people wear __costume_ladragon_mild__
+Many of the people wear __costume_ladragon_watch_old__
+Many of the people wear __costume_ladragon_mild__, with a red paper lantern in one hand
+The dragon team wear __costume_ladragon_dragon__, with red silk sashes
+The drummers wear __costume_ladragon_drum__

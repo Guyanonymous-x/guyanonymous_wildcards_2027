@@ -1,0 +1,4 @@
+__cities_na_sj_fire1942_people_watcher__, standing with a bowed head and looking at the wreckage
+__cities_na_sj_fire1942_people_watcher_pair__, standing side by side, both looking at the smoldering timbers
+__cities_na_sj_fire1942_people_fireman__, stirring the embers and looking at the hook
+__cities_na_sj_fire1942_people_fireman_pair__, rolling up a line together, both looking at the nozzle

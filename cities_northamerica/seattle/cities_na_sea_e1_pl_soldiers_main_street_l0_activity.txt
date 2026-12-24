@@ -1,0 +1,4 @@
+a double rank of troops in caped overcoats drawn up along the wall, an officer with a sword in front, all facing outward, and nearest, __cities_na_sea_e1_people_soldier__, holding a rifle upright in both hands and looking at the far curb
+a double rank of troops in caped overcoats drawn up along the wall, an officer with a sword in front, all facing outward, and nearest, __cities_na_sea_e1_people_soldier_pair__, standing elbow to elbow with rifles upright, both looking at the far curb
+a double rank of troops in caped overcoats drawn up along the wall, an officer with a sword in front, all facing outward, and nearest, __cities_na_sea_e1_people_watcher__, standing with folded arms and looking at the soldiers
+a double rank of troops in caped overcoats drawn up along the wall, an officer with a sword in front, all facing outward, and nearest, __cities_na_sea_e1_people_watcher_pair__, talking in low voices, both looking at the soldiers

@@ -1,0 +1,1 @@
+Plaza Garibaldi on Eje Central in Mexico City, the long square at night and empty, the bars and cantinas, old-style Mexican taverns, around it lit, their doors closed. The ground is __cities_na_mc_pl_garibaldi_l0_surface__. Details include __cities_na_mc_pl_garibaldi_l0_empty_detail__. The light is __cities_na_mc_clim_lw_night__.

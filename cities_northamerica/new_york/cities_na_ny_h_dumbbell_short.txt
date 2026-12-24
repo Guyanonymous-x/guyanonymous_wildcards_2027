@@ -1,0 +1,1 @@
+__cities_na_ny_h_dumbbell_massing__, a New York City dumbbell tenement, with __cities_na_ny_h_dumbbell_walls__, __cities_na_ny_h_dumbbell_roof__ and __cities_na_ny_h_dumbbell_openings__.

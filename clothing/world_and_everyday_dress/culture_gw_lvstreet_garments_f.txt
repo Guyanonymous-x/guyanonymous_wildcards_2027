@@ -1,0 +1,4 @@
+casual Las Vegas street clothes, __culture_gw_lvstreet_top_f__, __culture_gw_lvstreet_bottom_f__, __culture_gw_lvstreet_shoes__ and __culture_gw_lvstreet_bag__
+comfortable everyday Las Vegas clothes, __culture_gw_lvstreet_top_f__, __culture_gw_lvstreet_bottom_f__, __culture_gw_lvstreet_shoes__ and __culture_gw_lvstreet_bag__
+loose easy Las Vegas street clothes, __culture_gw_lvstreet_top_f__, __culture_gw_lvstreet_bottom_f__, __culture_gw_lvstreet_shoes__ and __culture_gw_lvstreet_bag__
+casual Las Vegas street clothes, a light zip-up jacket tied around the waist, __culture_gw_lvstreet_top_f__, __culture_gw_lvstreet_bottom_f__, __culture_gw_lvstreet_shoes__ and __culture_gw_lvstreet_bag__

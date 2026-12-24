@@ -1,0 +1,23 @@
+at the curb as the parade passes, a line of riders on horseback going by, among a crowd of hundreds lining the street, the nearest of them __cities_na_lv_people_mix__, looking at the riders
+in the crowd along the parade route, among a crowd of hundreds lining the street, the nearest of them __cities_na_lv_people_mix__, looking at the riders
+in the crowd under the old neon signs of the street, among a crowd of hundreds lining the street, the nearest of them __cities_na_lv_people_mix__, looking at the riders
+at the curb as the parade passes, a line of riders on horseback going by, with a pair of friends in cowboy hats, __cities_na_lv_people_pair__, looking at each other and laughing
+in the crowd along the parade route, with a pair of friends in cowboy hats, __cities_na_lv_people_pair__, looking at each other and laughing
+in the crowd under the old neon signs of the street, with a pair of friends in cowboy hats, __cities_na_lv_people_pair__, looking at each other and laughing
+at the curb as the parade passes, a line of riders on horseback going by, among a family of people of every adult age on folding chairs at the curb, the nearest of them __cities_na_lv_people_mix__, all looking up the street
+in the crowd along the parade route, among a family of people of every adult age on folding chairs at the curb, the nearest of them __cities_na_lv_people_mix__, all looking up the street
+in the crowd under the old neon signs of the street, among a family of people of every adult age on folding chairs at the curb, the nearest of them __cities_na_lv_people_mix__, all looking up the street
+at the curb as the parade passes, a line of riders on horseback going by, with an African American cowboy in his fifties with a long face, deep-set eyes and a broad nose, __ctry_african_american_skin__, __ctry_african_american_eye__ and __ctry_african_american_hair_m__, riding a tall brown horse in the parade, looking ahead along the street
+at the end of the parade route, riders climbing down from their horses, with an African American cowboy in his fifties with a long face, deep-set eyes and a broad nose, __ctry_african_american_skin__, __ctry_african_american_eye__ and __ctry_african_american_hair_m__, riding a tall brown horse in the parade, looking ahead along the street
+at the end of the parade route, riders climbing down from their horses, with a Mexican American rider in her thirties with a round face, high cheekbones and a broad nose, __ctry_mexico_skin__, __ctry_mexico_eye__ and __ctry_mexico_hair_y__, riding a gray horse in an embroidered charro outfit, looking at the crowd
+at the curb as the parade passes, a line of riders on horseback going by, with a police officer at the edge of the crowd, __cities_na_lv_people_look_police__, facing the crowd and watching the people in front
+in the crowd along the parade route, with a police officer at the edge of the crowd, __cities_na_lv_people_look_police__, facing the crowd and watching the people in front
+beside an old covered wagon stopped in the street, its white canvas top stretched over hoops, with a police officer at the edge of the crowd, __cities_na_lv_people_look_police__, facing the crowd and watching the people in front
+in the crowd under the old neon signs of the street, with a police officer at the edge of the crowd, __cities_na_lv_people_look_police__, facing the crowd and watching the people in front
+at the end of the parade route, riders climbing down from their horses, with a police officer at the edge of the crowd, __cities_na_lv_people_look_police__, facing the crowd and watching the people in front
+at the curb as the parade passes, a line of riders on horseback going by, among a band of marchers in the parade, the nearest of them __cities_na_lv_people_look__, looking straight ahead
+in the crowd along the parade route, among a band of marchers in the parade, the nearest of them __cities_na_lv_people_look__, looking straight ahead
+in the crowd under the old neon signs of the street, among a band of marchers in the parade, the nearest of them __cities_na_lv_people_look__, looking straight ahead
+at the curb as the parade passes, a line of riders on horseback going by, with a person, __cities_na_lv_people_shoulders__, the one on top looking out over the heads of the crowd and the one below looking at the parade
+in the crowd along the parade route, with a person, __cities_na_lv_people_shoulders__, the one on top looking out over the heads of the crowd and the one below looking at the parade
+in the crowd under the old neon signs of the street, with a person, __cities_na_lv_people_shoulders__, the one on top looking out over the heads of the crowd and the one below looking at the parade

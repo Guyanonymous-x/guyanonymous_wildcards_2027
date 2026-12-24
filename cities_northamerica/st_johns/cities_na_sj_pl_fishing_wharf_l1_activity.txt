@@ -1,0 +1,3 @@
+__cities_na_sj_people_fishers__, carrying a fuel can and looking at the way ahead
+__cities_na_sj_people_fishers_pair__, drinking coffee on a tailgate, both looking at the steam
+__cities_na_sj_people_rain__, sketching in a notebook and looking at the pencil

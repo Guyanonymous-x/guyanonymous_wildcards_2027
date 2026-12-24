@@ -1,0 +1,5 @@
+__cities_na_mc_h_colonia_popular_short__
+__cities_na_mc_h_condesa_deco_short__
+__cities_na_mc_h_coyoacan_colonial_short__
+__cities_na_mc_h_roma_mansion_short__
+__cities_na_mc_h_vecindad_short__

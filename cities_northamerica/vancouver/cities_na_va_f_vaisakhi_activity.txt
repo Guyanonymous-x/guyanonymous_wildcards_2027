@@ -1,0 +1,5 @@
+A marcher, __cities_na_va_people_look__, walks slowly down the middle of the street, looking straight ahead
+A volunteer, __cities_na_va_people_look__, sweeps the road clear with a long broom, looking down at the pavement
+A person at the curb, __cities_na_va_people_mix__, holds a phone up to film the procession, looking at the screen
+A person beside a folding table, __cities_na_va_people_mix__, holds out a paper plate of hot food to a passer-by, smiling and looking at them
+A person, __cities_na_va_people_mix__, walks along the sidewalk, looking at the marchers

@@ -1,0 +1,3 @@
+neighbors in the doorways, all facing the damage, and nearest, __cities_na_sf_e4_people_flee__, stepping across a gap and looking at the drop
+neighbors in the doorways, all facing the damage, and nearest, __cities_na_sf_e4_people_flee_pair__, holding on to each other, both looking at the buckled roadway
+neighbors in the doorways, all facing the damage, and nearest, __cities_na_sf_e4_people_fleeman__, crouching and looking at the bent track

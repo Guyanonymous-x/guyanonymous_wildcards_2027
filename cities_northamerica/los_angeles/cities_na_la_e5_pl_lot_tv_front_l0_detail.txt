@@ -1,0 +1,3 @@
+a parking meter
+a fire hydrant
+a trash can

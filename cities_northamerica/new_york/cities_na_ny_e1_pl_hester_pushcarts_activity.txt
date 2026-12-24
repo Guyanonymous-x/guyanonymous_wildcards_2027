@@ -1,0 +1,3 @@
+__cities_na_ny_e1_market_pair__, the two looking hard at each other
+__cities_na_ny_e1_peddler__, a peddler pushing a loaded pushcart through the crowd and looking ahead for a gap
+__cities_na_ny_e1_peddler__, a peddler weighing onions on a hanging scale and looking at the needle

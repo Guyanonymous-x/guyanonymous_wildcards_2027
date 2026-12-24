@@ -1,0 +1,3 @@
+A title page of an old book entirely in a fine black and white copper engraving. ${content} The lines are crisp. Cross-hatched shadows make the shading. The white paper shows between the lines in the brightest areas.
+An illuminated Hebrew manuscript of the time entirely in red, blue, green and gold on pale parchment. ${content} Bright figures stand among flowered borders. The colors are flat and bright inside fine outlines. The gold gleams on the pale parchment.
+A present-day Jewish painting entirely in oils on canvas. ${content} Jerusalem, the Mount of Olives and the risen dead are laid in with warm gold, stone white and deep blue. The stone of the city is pale and warm. The brushwork is rich and full.

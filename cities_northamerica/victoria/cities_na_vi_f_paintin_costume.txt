@@ -1,0 +1,3 @@
+The artists wear __costume_vipaintin_artist__, and many of the visitors wear __costume_vipaintin_watch__
+Many of the visitors wear __costume_vipaintin_watch__, and the artists at the stalls wear __costume_vipaintin_artist__
+The artists at work wear __costume_vipaintin_artist__, and most of the people strolling by wear __costume_vipaintin_watch__

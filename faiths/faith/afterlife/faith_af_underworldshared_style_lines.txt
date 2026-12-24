@@ -1,0 +1,3 @@
+A present-day painting entirely in oils on canvas. ${content} The cave, the dark river and the realm of the dead are laid in with deep browns, black, dark red and pale ghostly gold. The river runs dark through the cave. The pale gold glows faintly in the dark.
+An old folk wall painting entirely in dark paint on a red and black ground. ${content} Flat dark figures of the dead and their lords fill the wall. The shapes are simple and flat. The paint lies matte on the wall.
+A carved stone relief entirely in flat gray stone. The dead and the lords of death are cut in rows. ${content} The figures stand in flat rows. The carving is low and simple. Soft light shows the gray stone and the cut edges.

@@ -1,0 +1,3 @@
+a washtub
+a broken crate
+a tin pail

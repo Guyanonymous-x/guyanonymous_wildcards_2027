@@ -1,0 +1,4 @@
+__cities_na_vi_people_look_f__, in __cities_na_vi_swim_f__, swimming laps, gaze on the bottom
+__cities_na_vi_people_look_m__, in __cities_na_vi_swim_m__, splashing out of the chute and looking up at the spray
+__cities_na_vi_people_look_f__, in a scarlet one-piece guard suit with a whistle on a cord around the neck, standing at the corner and watching the swimmers
+__cities_na_vi_people_pair__, sitting side by side up in the spectator seats, both watching the swimmers

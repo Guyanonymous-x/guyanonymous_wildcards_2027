@@ -1,0 +1,3 @@
+a crate of oranges
+a bottle cap
+a broom

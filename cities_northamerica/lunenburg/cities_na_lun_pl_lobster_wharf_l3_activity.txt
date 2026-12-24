@@ -1,0 +1,3 @@
+__cities_na_lun_people_lobster__, bailing with a can and looking at the puddle
+__cities_na_lun_people_lobster_pair__, loading gear, both looking at the balance of the heap
+__cities_na_lun_people_lobster__, starting the engine and looking at the cord

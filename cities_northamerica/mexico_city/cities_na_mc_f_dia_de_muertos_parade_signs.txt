@@ -1,0 +1,3 @@
+A banner across the route reads "Bienvenidos", Spanish for Welcome
+A printed sign on a post reads "Prohibido el paso", Spanish for No Entry
+A sign over a shop reads "__name_shop__"

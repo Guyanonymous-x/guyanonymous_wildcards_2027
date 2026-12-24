@@ -1,0 +1,3 @@
+__cities_na_vu_e2_people_55_mix_farm__, adjusting the weights and looking at the pointer
+__cities_na_vu_e2_people_55_pair_farm__, standing side by side, both looking at the falling wheat
+__cities_na_vu_e2_people_55_mix_farm__, lowering the tailgate and looking at the load

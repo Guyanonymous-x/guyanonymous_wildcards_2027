@@ -1,0 +1,3 @@
+__cities_na_vi_e3_people_miner__, kneeling to tie up a pack and looking at the knot
+__cities_na_vi_e3_people_miner_pair__, seated side by side on a log, both looking at a map
+__cities_na_vi_e3_people_mix__, carrying a bucket of water and looking at the way ahead

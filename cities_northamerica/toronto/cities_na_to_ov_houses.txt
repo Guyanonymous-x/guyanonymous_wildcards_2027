@@ -1,0 +1,4 @@
+__cities_na_to_h_annex_short__
+__cities_na_to_h_bay_gable_short__
+__cities_na_to_h_bungalow_short__
+__cities_na_to_h_cabbagetown_row_short__

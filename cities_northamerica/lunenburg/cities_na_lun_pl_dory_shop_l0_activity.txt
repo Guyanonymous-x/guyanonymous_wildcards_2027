@@ -1,0 +1,4 @@
+__cities_na_lun_people_dory_shop_pair__, fitting a seat together, both looking at the joint
+__cities_na_lun_people_dory_shop__, driving in a spike and looking at the hammer head
+__cities_na_lun_people_dory_shop__, sanding a curve and looking at the grain
+__cities_na_lun_people_dory_shop__, shaking a pinched thumb and looking at the nail

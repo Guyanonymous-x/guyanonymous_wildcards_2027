@@ -1,0 +1,2 @@
+little brass numbers reading "__name_number_small__"
+big stenciled numbers reading "__name_number_small__"

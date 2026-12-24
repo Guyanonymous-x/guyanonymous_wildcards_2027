@@ -1,0 +1,3 @@
+__cities_na_la_e5_people_player_m__, wearing big glasses, a pale shirt with rolled sleeves and dark trousers, squatting with one hand on a control rod and looking at the lowest ring
+__cities_na_la_e5_people_crew__, standing with folded arms and looking at the snout
+__cities_na_la_e5_people_crew_pair__, tightening a bolt on the neck, both looking at the metal rings

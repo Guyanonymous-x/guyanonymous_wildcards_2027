@@ -1,0 +1,2 @@
+a paved square
+a paved square with wide joints

@@ -1,0 +1,2 @@
+a painted sign over a shop reading "__name_shop__"
+a street sign on a lamp post reading "Lenox Ave" above a second sign reading "135 St"

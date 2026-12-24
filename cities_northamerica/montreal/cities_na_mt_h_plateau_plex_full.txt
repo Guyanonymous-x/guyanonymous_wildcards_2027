@@ -1,0 +1,1 @@
+__cities_na_mt_h_plateau_plex_prompt__ A detail is __cities_na_mt_h_plateau_plex_roof_detail__. The building is __cities_na_mt_h_plateau_plex_state__. On the front, __cities_na_mt_h_plateau_plex_sign__.

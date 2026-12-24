@@ -1,0 +1,40 @@
+a woman of about 19 with a round face, a broad nose and full lips, __ctry_mexico_skin__, __ctry_mexico_eye__, and __ctry_mexico_hair_y__ worn in loose waves
+a woman of about 27 with an oval face, high cheekbones and a straight nose, __ctry_mexico_skin__, __ctry_mexico_eye__, and __ctry_mexico_hair_y__ worn in loose waves
+a woman of about 42 with a long face, a narrow nose and thin lips, __ctry_mexico_skin__, __past_face_m__, __ctry_mexico_eye__, and __ctry_mexico_hair_m__ worn in tight curls
+a woman of about 59 with a heart-shaped face, a small rounded nose and thick eyebrows, __ctry_mexico_skin__, __past_face_m__, __ctry_mexico_eye__, and __ctry_mexico_hair_m__ worn wavy
+a woman of about 27 with an oval face, high cheekbones and a straight nose, __ctry_mexico_skin__, __ctry_mexico_eye__, and __ctry_mexico_hair_y__ worn in a shoulder-length bob
+a woman of about 42 with a long face, a narrow nose and thin lips, __ctry_mexico_skin__, __past_face_m__, __ctry_mexico_eye__, and __ctry_mexico_hair_m__ worn thick and straight
+a woman of about 59 with a heart-shaped face, a small rounded nose and thick eyebrows, __ctry_mexico_skin__, __past_face_m__, __ctry_mexico_eye__, and __ctry_mexico_hair_m__ worn in tight curls
+a woman of about 27 with an oval face, high cheekbones and a straight nose, __ctry_mexico_skin__, __ctry_mexico_eye__, and __ctry_mexico_hair_y__ worn coarse and straight
+a woman of about 42 with a long face, a narrow nose and thin lips, __ctry_mexico_skin__, __past_face_m__, __ctry_mexico_eye__, and __ctry_mexico_hair_m__ worn in loose waves
+a woman of about 59 with a heart-shaped face, a small rounded nose and thick eyebrows, __ctry_mexico_skin__, __past_face_m__, __ctry_mexico_eye__, and __ctry_mexico_hair_m__ worn in a shoulder-length bob
+a woman of about 27 with an oval face, high cheekbones and a straight nose, __ctry_mexico_skin__, __ctry_mexico_eye__, and __ctry_mexico_hair_y__ worn in loose curls
+a woman of about 35 with a wide face, a flat-bridged nose and almond-shaped eyes, __ctry_mexico_skin__, __ctry_mexico_eye__, and __ctry_mexico_hair_y__ worn coarse and straight
+a woman of about 51 with a square jaw, a wide nose and a full mouth, __ctry_mexico_skin__, __past_face_m__, __ctry_mexico_eye__, and __ctry_mexico_hair_m__ worn in loose waves
+a woman of about 19 with a round face, a broad nose and full lips, __ctry_mexico_skin__, __ctry_mexico_eye__, and __ctry_mexico_hair_y__ worn wavy
+a woman of about 35 with a wide face, a flat-bridged nose and almond-shaped eyes, __ctry_mexico_skin__, __ctry_mexico_eye__, and __ctry_mexico_hair_y__ worn in loose curls
+a woman of about 51 with a square jaw, a wide nose and a full mouth, __ctry_el_salvador_skin__, __past_face_m__, __ctry_el_salvador_eye__, and __ctry_el_salvador_hair_m__ worn in loose waves
+a woman of about 19 with a round face, a broad nose and full lips, __ctry_guatemala_skin__, __ctry_guatemala_eye__, and __ctry_guatemala_hair_y__ worn in tight curls
+a woman of about 35 with a wide face, a flat-bridged nose and almond-shaped eyes, __ctry_guatemala_skin__, __ctry_guatemala_eye__, and __ctry_guatemala_hair_y__ worn in loose curls
+a woman of about 51 with a square jaw, a wide nose and a full mouth, __ctry_nicaragua_skin__, __past_face_m__, __ctry_nicaragua_eye__, and __ctry_nicaragua_hair_m__ worn coarse and straight
+a woman of about 19 with a lean face, a high-bridged nose and hollow cheeks, __ctry_germany_skin__, __ctry_germany_eye__, and __ctry_germany_hair_y__ worn curly
+a woman of about 35 with a long face, a straight narrow nose and thin lips, __ctry_germany_skin__, __ctry_germany_eye__, and __ctry_germany_hair_y__ worn fine and straight
+a woman of about 42 with a round face, a short upturned nose and full cheeks, __ctry_germany_skin__, __past_face_m__, __ctry_germany_eye__, and __ctry_germany_hair_m__ worn thick and wavy
+a woman of about 59 with an oval face, a long straight nose and a wide mouth, __ctry_united_kingdom_skin__, __past_face_m__, __ctry_united_kingdom_eye__, and __ctry_united_kingdom_hair_m__ worn straight
+a woman of about 27 with a wide forehead, a rounded nose and a dimpled chin, __ctry_ireland_skin__, __ctry_ireland_eye__, and __ctry_ireland_hair_y__ worn fine and straight
+a woman of about 42 with a soft round jaw, a button nose and thick arched eyebrows, __ctry_ireland_skin__, __past_face_m__, __ctry_ireland_eye__, and __ctry_ireland_hair_m__ worn thick and wavy
+a woman of about 59 with a long face, a strong curved nose and full lips, __ctry_armenia_skin__, __past_face_m__, __ctry_armenia_eye__, and __ctry_armenia_hair_m__ worn thick and curly
+a woman of about 27 with high cheekbones, a narrow pointed chin and a small mouth, __ctry_ashkenazi_jewish_skin__, __ctry_ashkenazi_jewish_eye__, and __ctry_ashkenazi_jewish_hair_y__ worn fine and straight
+a woman of about 42 with a wide forehead, a rounded nose and a dimpled chin, __ctry_italy_skin__, __past_face_m__, __ctry_italy_eye__, and __ctry_italy_hair_m__ worn thick and wavy
+a woman of about 59 with an oval face, large dark eyes under thick arched eyebrows and a long high-bridged nose, __ctry_iran_skin__, __past_face_m__, __ctry_iran_eye__, and __ctry_iran_hair_m__ worn thick and curly
+a woman of about 27 with an oval face, a long straight nose and a wide mouth, __ctry_russia_skin__, __ctry_russia_eye__, and __ctry_russia_hair_y__ worn fine and straight
+a woman of about 42 with a long face, double-lidded eyes and a straight narrow nose, __ctry_south_korea_skin__, __past_face_m__, __ctry_south_korea_eye__, and __ctry_south_korea_hair_m__ worn in a straight bob
+a woman of about 51 with a square jaw, monolid eyes and a wide flat nose, __ctry_south_korea_skin__, __past_face_m__, __ctry_south_korea_eye__, and __ctry_south_korea_hair_m__ worn in a straight bob
+a woman of about 19 with a round face, a flat wide nose and full lips, __ctry_philippines_skin__, __ctry_philippines_eye__, and __ctry_philippines_hair_y__ worn in soft waves
+a woman of about 35 with a square jaw, monolid eyes and a wide flat nose, __ctry_china_skin__, __ctry_china_eye__, and __ctry_china_hair_y__ worn in a straight bob
+a woman of about 51 with a round face, monolid eyes and a low flat nose bridge, __ctry_japan_skin__, __past_face_m__, __ctry_japan_eye__, and __ctry_japan_hair_m__ worn straight and thick
+a woman of about 19 with a broad nose, full lips and a rounded chin, __ctry_african_american_skin__, __ctry_african_american_eye__, and __ctry_african_american_hair_y__ worn in long box braids
+a woman of about 35 with an oval face, a short flat-bridged nose and full lips, __ctry_african_american_skin__, __ctry_african_american_eye__, and __ctry_african_american_hair_y__ worn in locs
+a woman of about 51 with a round face, full cheeks, a broad nose and a gap between the front teeth, __ctry_african_american_skin__, __past_face_m__, __ctry_african_american_eye__, and __ctry_african_american_hair_m__ worn in a rounded afro
+a woman of about 19 with a broad face, high cheekbones and almond-shaped eyes, __ctry_tongva_skin__, __ctry_tongva_eye__, and __ctry_tongva_hair_y__ worn long and straight
+a woman of about 35 with an oval face, a short flat-bridged nose and full lips, __ctry_african_american_skin__, __ctry_japan_eye__, and __ctry_japan_hair_y__ worn straight and fine

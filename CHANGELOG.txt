@@ -1,5 +1,22 @@
-Guyanonymous' Wildcards 2027 - Changelog (current: v3.1)
+Guyanonymous' Wildcards 2027 - Changelog (current: v4.0)
 =======================================================
+
+Version 4.0
+-----------
+* Size: 250,942 lists in 20 zips: 39,159 more than v3.1, and two new add-ons, Cities North America and GuysStyles. No list was taken out or renamed since v3.1, so the names you use stay the same.
+* Cities North America (new add-on): 31,536 lists for 30 cities and towns, one folder for each. Canada (16): Toronto, Victoria, Vancouver, Montreal, Quebec City, Vulcan (Alberta), Drumheller, Iqaluit, Churchill, Dawson City, Barkerville, Yellowknife, Lunenburg, St. John's, Lytton and Africville. United States (13): New York, Los Angeles, Las Vegas, New Orleans, San Francisco, Seattle, Portland, Santa Fe, Savannah, Key West, Juneau, Utqiagvik and Leavenworth. Mexico (1): Mexico City. For each: real places, the kinds of houses and streets, the city's own celebrations, its people and scenes, its weather and light, and dated past eras, from the earliest years the city has to today. Los Angeles also has a made-up film studio lot through the eras. Six start lists pick from all of them: __cities_na_pick_place__, __cities_na_pick_place_empty__, __cities_na_pick_house__, __cities_na_pick_fest__, __cities_na_pick_people__ and __cities_na_pick_scene__.
+* GuysStyles (new add-on): 135 lists of Guy's own illustration styles. The 20 EdInspired styles: simple, cheerful 1970s-style flat drawings built from circles, cut paper, marker shapes and silkscreen prints, each in a plain and a _plus form, with and without the artist's name. And the 19 MarkInspired styles: crowded, funny 1970s pen drawings in black ink only, with crooked outlines, tiny repeated patterns, odd creatures, lettered signs and packed street scenes, plus 14 short add-on versions and 4 ready-made mixes (no named version, by Guy's choice). Start with __guysstyles_any__.
+* Clothing: 5,590 new lists. 3,482 are copies of the clothing lists the cities call from other modules, with the pieces they call, so the cities need only the core. 2,105 are the cities' own street dress, costumes and dress of each past era, and 2 are yoga clothes, women's and men's. 1 is a copy of the New York pride banner text from Cities North America, which a Clothing pride costume calls, so Clothing needs no add-on.
+* People: 504 new lists: 162 for the peoples of the cities; 293 heritage lists of skin, eyes and hair at three ages for the peoples who live in and around the cities, today and in the past (among them Inuit, Cree, Dene, Métis, Mi'kmaq, Huron-Wendat, Tlingit, Nahua, Mexica, Diné, Tewa, Hmong, African American, African Nova Scotian, Ashkenazi Jewish, Cajun and Louisiana Creole); 17 skin lists and 5 lined, weather-beaten face lists for people of past eras; and 27 eye and hair colour lists, one for each colour, without a country.
+* Helpers: 10 facing lists: a person facing in 8 directions, plus up and down, seen from straight above and straight underneath.
+* Everyday Places: 183 lists of film sets by era, from the 1900s to the 2020s.
+* Faiths: 954 new lists: the 552 picture styles in the new format (an opening, then the content, then the style at the end).
+* Objects: 3 yoga mat lists, laid flat and rolled.
+* Adult (18+ / NSFW): 244 new lists: 73 of adult film sets (the set with its walls and equipment, camera, lighting and crew); the Folsom Street Fair in San Francisco, 1985 to today (96 lists, the street, the crowd and its scenes); and the Dore Alley street fair, 1992 and today (75 lists).
+* Fixes: in People, Faiths and Adult, nude men's lines now say that the penises are small and relaxed (not the scrota), and the women in those scenes have their own genitals described; lines with two men were rewritten by hand. In Medical Graphic, every umbilical cord in a childbirth line is named by both ends (207 lines in 47 lists).
+* License: every zip now holds LICENSE.md (PolyForm Noncommercial 1.0.0, with the Required Notice and a note on prompts and images).
+* Showcases: 102 new public showcase files, each in three sizes (512, 1024, 1408): one for each of the 30 cities, with one finished prompt for each saved place, and one each for GuysStyles EdInspired, GuysStyles MarkInspired, the Faiths picture styles and the Everyday Places film sets by era. They come with the v3.1 sample and showcase files in Guyanonymous_Wildcards_2027_Samples_and_Showcases_v4.0.zip.
+* Updating from v3.0 or v3.1? Delete your old vice, everyday_places and vehicles folders before you unzip v4. Otherwise 163 old files with retired names stay behind. Nothing calls them, but they clutter your lists.
 
 Version 3.1
 -----------

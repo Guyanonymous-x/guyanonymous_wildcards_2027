@@ -1,0 +1,3 @@
+A banner on a building reads "Viva Mexico", Spanish for Long Live Mexico
+A printed sign on a fence reads "Prohibido el paso", Spanish for No Entry
+A sign over a shop reads "__name_shop__"

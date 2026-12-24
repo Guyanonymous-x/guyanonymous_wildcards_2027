@@ -1,0 +1,2 @@
+diffuse sun from above
+bright filtered sun

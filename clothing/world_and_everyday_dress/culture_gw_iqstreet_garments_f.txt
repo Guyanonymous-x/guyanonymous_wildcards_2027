@@ -1,0 +1,5 @@
+everyday Iqaluit street clothes for a cool day, __culture_gw_iqstreet_hat__, __culture_gw_iqstreet_top_f__, __culture_gw_iqstreet_bottom_f__ and __culture_gw_iqstreet_shoes__
+Iqaluit spring clothes, an olive softshell jacket, open, worn over __culture_gw_iqstreet_top_f__, __culture_gw_iqstreet_bottom_f__ and __culture_gw_iqstreet_shoes__
+Iqaluit fall clothes, a quilted vest in maroon, closed, worn over __culture_gw_iqstreet_top_f__, __culture_gw_iqstreet_bottom_f__ and __culture_gw_iqstreet_shoes__
+Iqaluit clothes for a windy day, a teal windbreaker, zipped up, worn over __culture_gw_iqstreet_top_f__, __culture_gw_iqstreet_bottom_f__ and __culture_gw_iqstreet_shoes__
+Iqaluit spring clothes, an amauti, a women's parka with a large carrying pouch below the hood, lying smooth against the back, in light printed cotton with small purple flowers and a band of rickrack braid at the hem, worn over __culture_gw_iqstreet_top_f__, __culture_gw_iqstreet_bottom_f__ and __culture_gw_iqstreet_shoes__

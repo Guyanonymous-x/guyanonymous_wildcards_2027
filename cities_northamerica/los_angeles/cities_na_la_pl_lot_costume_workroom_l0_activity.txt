@@ -1,0 +1,3 @@
+__cities_na_la_people_lotplayer_m__, wearing a dark red T-shirt and jeans, sitting at a sewing machine, bent over a seam and looking at the needle
+__cities_na_la_people_lotplayer_f__, wearing a linen smock with a measuring tape around the neck, pinning a sleeve onto a coat and looking at the sleeve
+__cities_na_la_people_lotplayer_f_pair__, both wearing plain dark dresses and flat shoes, unfolding a bolt of silk, both looking at the silk

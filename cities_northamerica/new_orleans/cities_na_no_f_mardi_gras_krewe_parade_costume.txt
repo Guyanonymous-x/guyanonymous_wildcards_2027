@@ -1,0 +1,3 @@
+The float riders wear __costume_nokrewe_rider__
+Many of the people watching wear __costume_nokrewe_watch__
+The torch carriers walking between the floats wear __costume_noflambeaux__

@@ -1,0 +1,4 @@
+everyday small-town Alberta street clothes, __culture_gw_vustreet_hat__, __culture_gw_vustreet_top__, __culture_gw_vustreet_bottom__ and __culture_gw_vustreet_shoes__
+small-town Alberta farm clothes, __culture_gw_vustreet_hat__ and a brown waxed canvas work jacket, worn open over __culture_gw_vustreet_top__, __culture_gw_vustreet_bottom__ and __culture_gw_vustreet_shoes__
+small-town Alberta fall clothes, a quilted vest in dark green, zipped up, worn over __culture_gw_vustreet_top__, __culture_gw_vustreet_bottom__ and __culture_gw_vustreet_shoes__
+small-town Alberta clothes for a windy day, a navy windbreaker, zipped up, worn over __culture_gw_vustreet_top__, __culture_gw_vustreet_bottom__ and __culture_gw_vustreet_shoes__

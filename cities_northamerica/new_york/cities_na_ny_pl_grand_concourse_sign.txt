@@ -1,0 +1,2 @@
+a carved stone panel over the entrance reading "__cities_na_ny_text_building_name__"
+a street sign on a pole reading "Grand Concourse"

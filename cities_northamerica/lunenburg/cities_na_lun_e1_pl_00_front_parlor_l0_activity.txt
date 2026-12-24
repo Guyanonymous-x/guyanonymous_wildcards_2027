@@ -1,0 +1,3 @@
+__cities_na_lun_e1_people_00_home__, playing a hymn and looking at the keys
+__cities_na_lun_e1_people_00_home_pair__, seated side by side, both looking at the pages of a book
+__cities_na_lun_e1_people_00_home__, reading a letter and looking at the handwriting

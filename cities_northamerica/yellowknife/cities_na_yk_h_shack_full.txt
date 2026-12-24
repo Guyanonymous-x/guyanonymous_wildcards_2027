@@ -1,0 +1,1 @@
+__cities_na_yk_h_shack_prompt__ A detail is __cities_na_yk_h_shack_roof_detail__. The building is __cities_na_yk_h_shack_state__. On the front, __cities_na_yk_h_shack_sign__.

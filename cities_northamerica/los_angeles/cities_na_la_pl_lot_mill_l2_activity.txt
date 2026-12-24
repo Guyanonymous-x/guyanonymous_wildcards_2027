@@ -1,0 +1,3 @@
+__cities_na_la_people_lotplayer_m__, wearing a black T-shirt over dark blue long sleeves, thick gloves and a tool belt, bending forward and looking at the board in the left hand
+__cities_na_la_people_lotplayer_f__, wearing a denim shirt, safety glasses and a tool belt, measuring a board with a tape measure and looking at the tape
+__cities_na_la_people_lotplayer_m__, wearing brown coveralls, sweeping splinters off the machine with a hand brush and looking at the brush

@@ -1,0 +1,3 @@
+__cities_na_sj_people_fishers__, mending a torn mesh and looking at the needle
+__cities_na_sj_people_fishers_pair__, stacking pots, both looking at the topmost ring
+__cities_na_sj_people_fishers__, gutting a cod and looking at the knife

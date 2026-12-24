@@ -1,0 +1,1 @@
+__cities_na_ny_e1_h_dumbbell_tenement_massing__, a New York City dumbbell tenement of around 1900, with __cities_na_ny_e1_h_dumbbell_tenement_walls__, __cities_na_ny_e1_h_dumbbell_tenement_roof__ and __cities_na_ny_e1_h_dumbbell_tenement_openings__.

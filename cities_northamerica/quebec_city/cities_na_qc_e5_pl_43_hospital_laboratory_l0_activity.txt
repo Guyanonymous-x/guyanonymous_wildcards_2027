@@ -1,0 +1,4 @@
+__cities_na_qc_e5_people_43_laboratory__, filling a dropper and looking at the tip
+__cities_na_qc_e5_people_43_laboratory_pair__, comparing two samples, both looking at the liquid
+__cities_na_qc_e5_people_43_laboratory__, adjusting a microscope and looking at the knob
+__cities_na_qc_e5_people_43_laboratory_pair__, writing a record together, both looking at the page

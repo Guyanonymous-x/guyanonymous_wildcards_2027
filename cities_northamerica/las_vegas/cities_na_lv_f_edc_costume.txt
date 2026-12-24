@@ -1,0 +1,4 @@
+Many of the dancers wear __costume_lvedc_rave__
+The costumed performers wear __costume_lvedc_performer__
+Many of the people wear __costume_lvedc_rave__
+Many of the dancers wear __costume_lvedc_rave__, and the performers among them wear __costume_lvedc_performer__

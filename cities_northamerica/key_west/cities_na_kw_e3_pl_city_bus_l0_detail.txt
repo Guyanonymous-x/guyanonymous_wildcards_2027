@@ -1,0 +1,3 @@
+a shopping basket
+a dropped ticket
+a mailbox

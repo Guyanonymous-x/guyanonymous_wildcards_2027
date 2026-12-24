@@ -1,0 +1,5 @@
+everyday Churchill street clothes for a cool day, __culture_gw_chustreet_hat__, __culture_gw_chustreet_top__, __culture_gw_chustreet_bottom__ and __culture_gw_chustreet_shoes__
+Churchill spring clothes, an olive softshell jacket, open, worn over __culture_gw_chustreet_top__, __culture_gw_chustreet_bottom__ and __culture_gw_chustreet_shoes__
+Churchill fall clothes, a quilted vest in maroon, closed, worn over __culture_gw_chustreet_top__, __culture_gw_chustreet_bottom__ and __culture_gw_chustreet_shoes__
+Churchill clothes for a windy day, a teal rain shell, zipped up, worn over __culture_gw_chustreet_top__, __culture_gw_chustreet_bottom__ and __culture_gw_chustreet_shoes__
+Churchill fall clothes, a short insulated jacket in rust orange, zipped up, worn over __culture_gw_chustreet_top__, __culture_gw_chustreet_bottom__ and __culture_gw_chustreet_shoes__

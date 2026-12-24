@@ -1,0 +1,2 @@
+canvas printed with stars
+smooth canvas with a pattern of stars

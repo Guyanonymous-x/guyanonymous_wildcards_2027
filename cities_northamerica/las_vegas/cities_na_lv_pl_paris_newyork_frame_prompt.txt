@@ -1,0 +1,1 @@
+__frame_clarity__ __frame_ratio__ __cities_na_lv_pl_paris_newyork_prompt__ __frame_city__

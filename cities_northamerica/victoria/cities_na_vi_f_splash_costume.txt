@@ -1,0 +1,3 @@
+The musicians on the barge wear __costume_visplash_musician__, and many of the people on the shore wear __costume_visplash_watch__
+Many of the people on the shore wear __costume_visplash_watch__, and the musicians of the orchestra wear __costume_visplash_musician__
+The orchestra's musicians wear __costume_visplash_musician__, and most of the people watching wear __costume_visplash_watch__

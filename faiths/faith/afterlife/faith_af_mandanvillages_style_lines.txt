@@ -1,0 +1,3 @@
+A painting in the manner of George Catlin's paintings of the Mandan entirely in oils on canvas. ${content} The prairie is wide and flat in soft browns, greens and blues. The people are drawn small and clear. The brushwork is quick and plain.
+A painting in the manner of Karl Bodmer's watercolors of the upper Missouri entirely in watercolor on paper. ${content} The earth lodges, robes and river bluffs are drawn in fine detail. Warm browns and blues fill the scene. The washes are careful and clear.
+A Mandan painted buffalo robe entirely in red, black and yellow paint on a pale tan hide. ${content} Flat figures of people, horses and lodges are painted on the hide. The paint lies flat and strong. The pale tan hide shows between the figures.

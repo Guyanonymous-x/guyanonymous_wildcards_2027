@@ -1,0 +1,3 @@
+A Sora ittal wall painting entirely in rice paste on a dark red ochre wall. ${content} Small white stick figures of people, houses, elephants, horses, the sun and the moon are drawn. The rice paste is matte. The dark red wall shows around each figure.
+A Gond painting entirely in bright colors on a dark ground. ${content} Bright flat figures of people, trees and animals are filled with fine patterns of dots and short lines. The colors are bright. The marks are fine.
+A Jarai grave house entirely in carved wood painted in black, red and white. Carved wooden figures of people stand around a roofed grave house. ${content} The carved figures stand around the roofed grave house. The black, red and white lie on the wood. Soft light shows the carving.

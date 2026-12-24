@@ -1,0 +1,2 @@
+a painted board reading "Cargo"
+a notice reading "Authorized Vehicles Only"

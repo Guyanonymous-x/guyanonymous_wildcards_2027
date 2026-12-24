@@ -1,10 +1,10 @@
-Guyanonymous' Wildcards 2027: Medical Graphic v3.1   18+ / NSFW
+Guyanonymous' Wildcards 2027: Medical Graphic v4.0   18+ / NSFW
 ===============================================================
 
 18+ / NSFW. This module holds explicit adult content. For adults only.
 
-File: Guyanonymous_Wildcards_2027_Medical_Graphic_v3.1.zip (version v3.1)
-An add-on. Needs: People v3.1, Clothing v3.1 and Helpers v3.1 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Medical_Graphic_v4.0.zip (version v4.0)
+An add-on. Needs: People v4.0, Clothing v4.0 and Helpers v4.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: medical scenes above PG-13: intimate clinical exams (pelvic, Pap, breast, mammogram, prostate, rectal, testicular), surgery in progress, and all of childbirth: labour scenes at levels 1 to 4 and the full-term birth at levels 1 to 6.
 
@@ -42,7 +42,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __birth_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_medical_graphic_v3.1.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __birth_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_medical_graphic_v4.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------
@@ -100,4 +100,5 @@ Image models tend to mix up several people in one picture. So these prompts name
 
 More
 ----
+License: LICENSE.md in this zip (PolyForm Noncommercial 1.0.0).
 Guyanonymous' Wildcards 2027 on GitHub, the place for every 2027 version: https://github.com/Guyanonymous-x/guyanonymous_wildcards_2027

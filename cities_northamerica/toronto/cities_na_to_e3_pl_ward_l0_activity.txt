@@ -1,0 +1,3 @@
+__cities_na_to_e3_people_ward_75_mix__, carrying a loaf of bread and looking at the way ahead
+__cities_na_to_e3_people_ward_75_pair__, chatting side by side, both looking at a neighbor
+__cities_na_to_e3_people_ward_75_mix__, sweeping a step and looking at the broom

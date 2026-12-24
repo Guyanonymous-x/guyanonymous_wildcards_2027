@@ -1,0 +1,3 @@
+A Japanese painting on silk entirely in soft clear colors and fine lines. ${content} Gold leaf clouds drift across the scene. The colors are soft and clear. The lines are fine.
+A present-day Japanese realist painting entirely in calm lifelike colors of pale wood, white and gold. ${content} The colors are calm and lifelike. The pale wood and white are soft. The brushwork is careful and smooth.
+A Japanese woodblock print entirely in flat clear colors inside crisp lines. ${content} The pale wood and tatami are in soft shades. The colors are flat and clear. The lines are crisp.

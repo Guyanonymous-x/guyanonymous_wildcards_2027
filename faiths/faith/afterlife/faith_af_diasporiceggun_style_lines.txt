@@ -1,0 +1,3 @@
+A Haitian naive painting entirely in bright flat colors on canvas. ${content} Bright flat figures, palm trees and houses are painted in hot pinks, greens, blues and yellows. The spirits are among the living. The shapes are simple and lively, with clean outlines.
+An Afro-Cuban painting entirely in oils on canvas. ${content} The altar and the dead are drawn with strong outlines in deep blues, whites and reds. Soft glowing light falls across the scene. The colors are deep and rich.
+A Brazilian painting of Candomblé entirely in rich oils on canvas. ${content} The dancers and spirits are drawn in sweeping curves. Rich colors, white lace and bright cloth fill the scene. The movement flows through the figures.

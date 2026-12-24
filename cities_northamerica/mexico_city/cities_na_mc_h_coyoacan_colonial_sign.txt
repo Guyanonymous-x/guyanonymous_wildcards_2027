@@ -1,0 +1,2 @@
+a glazed tile reading "__name_number_small__"
+a small enamel plate reading "__name_number_small__"

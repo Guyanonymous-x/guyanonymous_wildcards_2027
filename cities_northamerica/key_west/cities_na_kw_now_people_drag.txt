@@ -1,0 +1,20 @@
+a man of about 19 with a long face, a straight narrow nose and thin lips, __ctry_united_kingdom_skin__, __ctry_united_kingdom_eye__, and a long straight blond wig, dressed in __culture_gw_kw_drag_m__
+a man of about 23 with a long face, a straight narrow nose and thin lips, __ctry_united_kingdom_skin__, __ctry_united_kingdom_eye__, and a high curled red wig, dressed in __culture_gw_kw_drag_m__
+a man of about 27 with a round face, a short upturned nose and full cheeks, __ctry_united_kingdom_skin__, __ctry_united_kingdom_eye__, and a wavy black wig to the waist, dressed in __culture_gw_kw_drag_m__
+a man of about 31 with a round face, a short upturned nose and full cheeks, __ctry_united_kingdom_skin__, __ctry_united_kingdom_eye__, and a big round copper-colored wig, dressed in __culture_gw_kw_drag_m__
+a man of about 35 with a square jaw, a strong hooked nose and heavy dark eyebrows, __ctry_united_kingdom_skin__, __ctry_united_kingdom_eye__, and a platinum wig cut to the jaw, dressed in __culture_gw_kw_drag_m__
+a man of about 38 with a square jaw, a strong hooked nose and heavy dark eyebrows, __ctry_ireland_skin__, __ctry_ireland_eye__, and a long straight blond wig, dressed in __culture_gw_kw_drag_m__
+a man of about 42 with an oval face, a long straight nose and a wide mouth, __ctry_ireland_skin__, __ctry_ireland_eye__, and a high curled red wig, dressed in __culture_gw_kw_drag_m__
+a man of about 46 with an oval face, a long straight nose and a wide mouth, __ctry_germany_skin__, __ctry_germany_eye__, and a wavy black wig to the waist, dressed in __culture_gw_kw_drag_m__
+a man of about 51 with a broad face, a wide flat-bridged nose and deep-set eyes, __ctry_germany_skin__, __ctry_germany_eye__, and a big round copper-colored wig, dressed in __culture_gw_kw_drag_m__
+a man of about 55 with a broad face, a wide flat-bridged nose and deep-set eyes, __ctry_italy_skin__, __ctry_italy_eye__, and a platinum wig cut to the jaw, dressed in __culture_gw_kw_drag_m__
+a man of about 59 with high cheekbones, a narrow pointed chin and a small mouth, __ctry_cuba_white_skin__, __ctry_cuba_white_eye__, and a long straight blond wig, dressed in __culture_gw_kw_drag_m__
+a man of about 63 with high cheekbones, a narrow pointed chin and a small mouth, __ctry_cuba_white_skin__, __ctry_cuba_white_eye__, and a high curled red wig, dressed in __culture_gw_kw_drag_m__
+a man of about 67 with a heart-shaped face, a slightly bumped nose and full lips, __ctry_cuba_white_skin__, __ctry_cuba_white_eye__, and a wavy black wig to the waist, dressed in __culture_gw_kw_drag_m__
+a man of about 72 with a broad forehead, a short wide nose and full cheeks, __ctry_cuba_brown_skin__, __ctry_cuba_brown_eye__, and a big round copper-colored wig, dressed in __culture_gw_kw_drag_m__
+a man of about 78 with a narrow face, a high-bridged nose and deep-set eyes, __ctry_cuba_brown_skin__, __ctry_cuba_brown_eye__, and a platinum wig cut to the jaw, dressed in __culture_gw_kw_drag_m__
+a man of about 84 with a lean face, prominent cheekbones and a broad nose, __ctry_cuba_black_skin__, __ctry_cuba_black_eye__, and a long straight blond wig, dressed in __culture_gw_kw_drag_m__
+a man of about 23 with a long face, a narrow straight nose and a wide mouth, __ctry_african_american_skin__, __ctry_african_american_eye__, and a high curled red wig, dressed in __culture_gw_kw_drag_m__
+a man of about 27 with a long face, a narrow straight nose and a wide mouth, __ctry_african_american_skin__, __ctry_african_american_eye__, and a wavy black wig to the waist, dressed in __culture_gw_kw_drag_m__
+a man of about 31 with a round face, full cheeks, a broad nose and a gap between the front teeth, __ctry_bahamas_black_skin__, __ctry_bahamas_black_eye__, and a big round copper-colored wig, dressed in __culture_gw_kw_drag_m__
+a man of about 35 with a round face, a flat wide nose and full lips, __ctry_philippines_skin__, __ctry_philippines_eye__, and a platinum wig cut to the jaw, dressed in __culture_gw_kw_drag_m__

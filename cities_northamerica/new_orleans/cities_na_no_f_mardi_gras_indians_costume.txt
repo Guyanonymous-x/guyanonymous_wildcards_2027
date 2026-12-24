@@ -1,0 +1,3 @@
+The nearest of the Indians wears __costume_nomgi_suit__, and many of the people watching wear __costume_nomgi_watch__
+Many of the people watching wear __costume_nomgi_watch__, and the Indian passing closest wears __costume_nomgi_suit__
+The Indian at the front wears __costume_nomgi_suit__

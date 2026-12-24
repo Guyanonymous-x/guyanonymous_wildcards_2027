@@ -1,0 +1,5 @@
+__cities_na_no_h_camelback_short__
+__cities_na_no_h_creole_cottage_short__
+__cities_na_no_h_double_shotgun_short__
+__cities_na_no_h_greek_revival_short__
+__cities_na_no_h_shotgun_short__

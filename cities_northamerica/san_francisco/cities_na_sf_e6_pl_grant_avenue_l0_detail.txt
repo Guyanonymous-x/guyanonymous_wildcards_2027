@@ -1,0 +1,3 @@
+a crate of oranges
+a bamboo basket
+a porcelain jar

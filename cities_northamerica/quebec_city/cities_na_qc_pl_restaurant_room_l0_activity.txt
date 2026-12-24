@@ -1,0 +1,4 @@
+__cities_na_qc_people_indoors_pair__, sitting down to dinner, both looking at the soup
+__cities_na_qc_people_indoors__, pouring wine and looking at the bottle
+__cities_na_qc_people_indoors_pair__, raising a toast, both looking at each other
+__cities_na_qc_people_indoors__, cutting a roast and looking at the knife

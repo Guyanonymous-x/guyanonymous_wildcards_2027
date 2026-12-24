@@ -1,0 +1,3 @@
+A present-day painting entirely in oils on canvas. ${content} The village, the shrine and the spirits are laid in with soft earth colors and deep greens. Pale gold light falls over the scene. The brushwork is soft and smooth.
+A folk painting on cloth entirely in red, yellow, green and black paint. ${content} Flat bright figures of the living and the spirits fill the cloth. The shapes are simple and clear. Even light shows the woven cloth under the paint.
+A carved wooden relief entirely in flat dark wood. The spirits and the living are cut into the wood, the spirits standing taller behind. ${content} The spirits stand taller behind the living. The carving is flat and simple. Soft light shows the dark wood and the cut edges.

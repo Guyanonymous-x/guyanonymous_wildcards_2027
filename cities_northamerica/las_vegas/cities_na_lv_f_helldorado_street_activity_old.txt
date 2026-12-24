@@ -1,0 +1,3 @@
+A rider, __cities_na_lv_people_look__, tips a cowboy hat to the crowd, looking at the people at the curb
+A person at the curb, __cities_na_lv_people_look__, waves a small American flag, looking at the passing riders
+Two friends, __cities_na_lv_people_look_pair__, stand on a straw bale to see over the crowd, looking up the street

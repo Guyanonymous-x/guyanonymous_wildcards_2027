@@ -1,0 +1,3 @@
+A Chinese ink landscape on silk entirely in soft gray and black ink. ${content} Misty mountains rise, the altar small far below, the vast pale sky filling the top. The ink is soft and flowing. The pale silk shows around the shapes.
+A Korean court screen entirely in bright mineral blue, green, red and white. ${content} The sun and moon shine over five peaks and pine trees. The mineral colors are bright. The shapes are clear and flat.
+A Chinese imperial court painting entirely in fine lines and rich colors. ${content} Rows of officials in their robes stand around a great white altar under a wide sky. The lines are fine. The colors are rich.

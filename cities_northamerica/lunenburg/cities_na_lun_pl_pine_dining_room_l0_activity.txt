@@ -1,0 +1,4 @@
+__cities_na_lun_people_indoors__, buttering a slice and looking at the knife
+__cities_na_lun_people_indoors_pair__, sharing a meal, both looking at the last dumpling
+__cities_na_lun_people_pub_staff__, carrying a loaded tray and looking at the gravy boat
+__cities_na_lun_people_indoors__, dabbing at a stain and looking at the mark

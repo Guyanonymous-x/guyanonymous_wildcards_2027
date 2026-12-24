@@ -1,0 +1,4 @@
+a passing taxi
+a parked scooter
+an iron lantern
+a manhole cover

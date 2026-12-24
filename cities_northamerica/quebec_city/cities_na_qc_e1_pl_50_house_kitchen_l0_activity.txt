@@ -1,0 +1,4 @@
+__cities_na_qc_e1_people_50_kitchen__, ladling broth and looking at the bowl
+__cities_na_qc_e1_people_50_kitchen_pair__, shelling beans together, both looking at the pods
+__cities_na_qc_e1_people_50_kitchen__, rolling out pastry and looking at the edges
+__cities_na_qc_e1_people_50_kitchen__, scaling a salmon and looking at the knife

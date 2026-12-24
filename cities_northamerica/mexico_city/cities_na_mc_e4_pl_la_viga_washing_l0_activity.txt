@@ -1,0 +1,3 @@
+__cities_na_mc_e4_people_washer__, kneeling over a wet cloth and looking at the hem
+__cities_na_mc_e4_people_washer_pair__, wringing out a sheet together, both looking at the folds
+__cities_na_mc_e4_people_washer__, rinsing a white shirt and looking at the current

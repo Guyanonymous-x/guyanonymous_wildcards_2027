@@ -1,0 +1,3 @@
+__cities_na_sfe_e6_people_street__, stooping and looking at the hearth
+__cities_na_sfe_e6_people_street_pair__, standing close together, both looking at the ceiling
+__cities_na_sfe_e6_people_street__, waiting with folded arms and looking at the bare walls

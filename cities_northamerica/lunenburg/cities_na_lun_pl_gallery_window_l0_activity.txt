@@ -1,0 +1,3 @@
+__cities_na_lun_people_cool__, leaning near the glass and looking at a painting
+__cities_na_lun_people_cool_pair__, standing arm in arm, both looking at the pictures
+__cities_na_lun_people_cool__, digging in a pocket and looking at a set of keys

@@ -1,0 +1,3 @@
+The club members wear __costume_nosecond_club__, and many of the followers wear __costume_nosecond_follower__
+Many of the followers wear __costume_nosecond_follower__, and the club members dancing ahead wear __costume_nosecond_club__
+The musicians playing ahead wear __costume_nobrass_band__, and many of the followers wear __costume_nosecond_follower__

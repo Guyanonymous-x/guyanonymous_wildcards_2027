@@ -1,0 +1,1 @@
+a square board at the very top reading "10" on the first line and "DAYS" on the second

@@ -1,0 +1,6 @@
+__cities_na_mt_people_mix__, walking along Saint-Paul Street in Old Montreal and looking up at the old stone buildings
+__cities_na_mt_people_mix_winter__, walking along a snowy sidewalk between high snowbanks and looking ahead
+__cities_na_mt_people_mix_summer__, sitting on the grass on the slope of Mount Royal and looking out over the park
+__cities_na_mt_people_mix__, standing at a fruit stall in the big open-air public market and looking at the baskets of apples
+__cities_na_mt_people_mix__, sitting at a cafe table on the sidewalk of Saint-Denis Street and looking across the street
+the Old Port quiet early on a summer morning, the water still and the long piers empty

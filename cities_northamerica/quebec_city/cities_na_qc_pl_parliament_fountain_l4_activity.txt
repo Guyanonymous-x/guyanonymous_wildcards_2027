@@ -1,0 +1,4 @@
+__cities_na_qc_people_winter__, hauling a sled and looking at the way ahead
+__cities_na_qc_people_winter_pair__, rolling a snowball, both looking at the lump
+__cities_na_qc_people_winter__, tugging a knot and looking at the ribbon
+__cities_na_qc_people_winter_pair__, strolling with linked arms, both looking at the way ahead

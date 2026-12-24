@@ -1,0 +1,4 @@
+Many of the people wear __costume_tonb_watch__
+The performers wear __costume_tonb_performer__
+Many of the people wear __costume_tonb_watch__, and the performers among them wear __costume_tonb_performer__
+Many of the people walking between the artworks wear __costume_tonb_watch__

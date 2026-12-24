@@ -1,0 +1,3 @@
+__cities_na_la_people_lotplayer_m__, wearing a black face shield, a dark jacket with green sleeves and gray gloves, welding the square frame with a torch, a white-blue flare at the tip and orange sparks jumping, and looking at the glowing metal
+__cities_na_la_people_lotplayer_f__, wearing a denim shirt, a leather apron, thick gloves and a clear visor, grinding the end of a pipe with a hand-held grinder, sparks flying to the side, and looking at the pipe
+__cities_na_la_people_lotplayer_m__, wearing dark coveralls and a raised face shield, wiping a steel bracket with a rag and looking at the bracket

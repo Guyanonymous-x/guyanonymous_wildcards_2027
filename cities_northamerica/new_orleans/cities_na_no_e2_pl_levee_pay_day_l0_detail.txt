@@ -1,0 +1,3 @@
+a broken crate
+a coil of rope
+an iron hoop

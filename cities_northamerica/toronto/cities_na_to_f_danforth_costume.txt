@@ -1,0 +1,4 @@
+Many of the people wear __costume_todanforth_watch__
+The dancers wear __costume_todanforth_dancer__
+Many of the people wear __costume_todanforth_watch__, and the dancers on the stage wear __costume_todanforth_dancer__
+Many of the people walking the avenue wear __costume_todanforth_watch__

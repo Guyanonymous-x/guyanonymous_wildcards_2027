@@ -1,0 +1,12 @@
+on the sidewalk at the curb, the parade passing close by, among a crowd of thousands lining the sidewalks, the nearest of them __cities_na_vi_people_mix__, looking at the parade going by
+at a street corner along the route, among a crowd of thousands lining the sidewalks, the nearest of them __cities_na_vi_people_mix__, looking at the parade going by
+on the wide steps in front of an old stone building beside the route, among a crowd of thousands lining the sidewalks, the nearest of them __cities_na_vi_people_mix__, looking at the parade going by
+on the sidewalk at the curb, the parade passing close by, with a pair of friends, __cities_na_vi_people_pair__, standing side by side at the curb, both looking up the street at the parade coming
+at a street corner along the route, with a pair of friends, __cities_na_vi_people_pair__, standing side by side at the curb, both looking up the street at the parade coming
+in the middle of the street, among a group of marchers, the nearest of them __cities_na_vi_people_look__, stepping in time and looking straight ahead
+on the sidewalk at the curb, the parade passing close by, with a Lekwungen woman in her forties with a broad face, high cheekbones and a wide nose, __ctry_lekwungen_skin__, __ctry_lekwungen_eye__ and __ctry_lekwungen_hair_m__, sitting on a folding chair at the curb, looking at the marchers
+on the sidewalk at the curb, the parade passing close by, with a police officer at the edge of the crowd, __cities_na_vi_people_look_police__, facing the crowd and watching the people in front
+at a street corner along the route, with a police officer at the edge of the crowd, __cities_na_vi_people_look_police__, facing the crowd and watching the people in front
+on the sidewalk at the curb, the parade passing close by, with a person, __cities_na_vi_people_shoulders__, the one on top looking over the heads of the crowd at the parade and the one below looking at the marchers
+at a street corner along the route, with a person, __cities_na_vi_people_shoulders__, the one on top looking over the heads of the crowd at the parade and the one below looking at the marchers
+on the wide steps in front of an old stone building beside the route, with a Chinese Canadian man in his sixties with a round face, a low nose bridge and thin eyebrows, __ctry_china_skin__, __ctry_china_eye__ and __ctry_china_hair_o__, standing and looking down at the parade going by

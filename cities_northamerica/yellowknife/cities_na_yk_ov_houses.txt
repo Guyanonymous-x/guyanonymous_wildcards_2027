@@ -1,0 +1,3 @@
+__cities_na_yk_h_houseboat_short__
+__cities_na_yk_h_oldtown_house_short__
+__cities_na_yk_h_shack_short__

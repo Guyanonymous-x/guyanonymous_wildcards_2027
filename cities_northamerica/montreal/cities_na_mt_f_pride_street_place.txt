@@ -1,0 +1,5 @@
+in the middle of the street, crowded with people walking, with a police officer at the edge of the crowd, __cities_na_mt_people_look_police__, facing the crowd and watching the people in front
+in the middle of the street, crowded with people walking, among a crowd of people walking slowly along the street, the nearest of them __cities_na_mt_people_mix_summer__, looking around
+at a cafe terrace built out onto the street, with a Lebanese Canadian man in his thirties with an oval face, a high-bridged nose and a trimmed beard, __ctry_lebanon_skin__, __ctry_lebanon_eye__ and __ctry_lebanon_hair_m__, sitting at a small table, looking at the people going by
+in front of an outdoor music stage set up in the street, with a pair of friends, __cities_na_mt_people_pair_summer__, standing side by side with their arms around each other's shoulders, both looking at the stage
+in front of an outdoor music stage set up in the street, with a French Canadian woman in her twenties with a heart-shaped face, a small straight nose and thin lips, __ctry_france_skin__, __ctry_france_eye__ and __ctry_france_hair_y__, standing and looking up at the stage

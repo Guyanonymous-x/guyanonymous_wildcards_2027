@@ -1,12 +1,12 @@
-Guyanonymous' Wildcards 2027: Everyday Places v3.1
+Guyanonymous' Wildcards 2027: Everyday Places v4.0
 ==================================================
 
-File: Guyanonymous_Wildcards_2027_Everyday_Places_v3.1.zip (version v3.1)
-An add-on. Needs: People v3.1, Clothing v3.1 and Helpers v3.1 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Everyday_Places_v4.0.zip (version v4.0)
+An add-on. Needs: People v4.0, Clothing v4.0 and Helpers v4.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: everyday places: homes, work, shops, food, public life, travel and the outdoors, with the venue families.
 
-41,366 lists in 27 folders. 1,881 of them end in _prompt: each of those builds a whole prompt.
+41,549 lists in 27 folders. 1,881 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
   food_drink_night (3,360)
@@ -14,9 +14,9 @@ Top folders (lists in each):
   homes (9,060)
   outdoors_and_worlds (3,427)
   pickers (13)
-  public_life (4,925)
+  public_life (5,105)
   rich_and_poor (4,377)
-  shared_pieces (211)
+  shared_pieces (214)
   travel (6,355)
   venues (1,812)
   work (6,301)
@@ -33,7 +33,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __bbq_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_everyday_places_v3.1.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __bbq_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_everyday_places_v4.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------
@@ -91,4 +91,5 @@ Image models tend to mix up several people in one picture. So these prompts name
 
 More
 ----
+License: LICENSE.md in this zip (PolyForm Noncommercial 1.0.0).
 Guyanonymous' Wildcards 2027 on GitHub, the place for every 2027 version: https://github.com/Guyanonymous-x/guyanonymous_wildcards_2027

@@ -1,0 +1,3 @@
+__cities_na_mt_e1_people_80_farm_winter__, walking with a stick and looking at the way ahead
+__cities_na_mt_e1_people_80_farm_winter_pair__, stacking firewood together, both looking at the pile
+__cities_na_mt_e1_people_80_farm_winter__, carrying a milk pail and looking at the footprints

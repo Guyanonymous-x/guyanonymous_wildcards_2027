@@ -1,0 +1,2 @@
+a window placard reading "Box Office"
+a placard reading "Show Today"

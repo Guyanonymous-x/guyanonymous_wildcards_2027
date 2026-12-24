@@ -1,0 +1,3 @@
+__cities_na_ny_e1_people_station_pair__, hurrying in with their bags, both looking ahead
+__cities_na_ny_e1_people_station_mix__, stepping down from a carriage and looking up at the time
+__cities_na_ny_e1_people_station_mix__, crossing with a leather valise and looking at the traffic

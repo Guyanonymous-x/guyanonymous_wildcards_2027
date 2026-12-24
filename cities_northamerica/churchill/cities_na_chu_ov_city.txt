@@ -1,0 +1,4 @@
+the town of Churchill, Manitoba, seen from the rocky coast of Hudson Bay, low houses and a tall grain elevator strung out along the flat land beyond, __cities_na_chu_ov_skyline_near_shore__, __cities_na_chu_ov_skyline_time_shore__
+the town of Churchill, Manitoba, from high above, a small grid of gravel streets on a narrow spit between the Churchill River and Hudson Bay, a tall grain elevator at the port on its edge, __cities_na_chu_ov_skyline_near_above__, __cities_na_chu_ov_skyline_time_above__
+the town of Churchill, Manitoba, seen from across the flat open tundra, its houses and a tall grain elevator far off on the horizon, __cities_na_chu_ov_skyline_near_tundra__, __cities_na_chu_ov_skyline_time_tundra__
+the town of Churchill, Manitoba, seen from out on the Churchill River, a tall grain elevator and the port rising on the shore, __cities_na_chu_ov_skyline_near_river__, __cities_na_chu_ov_skyline_time_river__

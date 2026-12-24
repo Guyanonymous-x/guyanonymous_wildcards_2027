@@ -1,0 +1,4 @@
+__cities_na_mt_e1_people_50_kitchen__, stirring a stew and looking at the steam
+__cities_na_mt_e1_people_50_kitchen_pair__, kneading dough together, both looking at the flour
+__cities_na_mt_e1_people_50_kitchen__, scouring a pan and looking at the rim
+__cities_na_mt_e1_people_50_kitchen__, plucking a hen and looking at the feathers

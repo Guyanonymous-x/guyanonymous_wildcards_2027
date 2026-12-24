@@ -1,0 +1,4 @@
+__cities_na_qc_people_newfrance__, standing with a tall walking stick and looking at the way ahead
+__cities_na_qc_people_newfrance_pair__, greeting with a bow, both looking at each other
+__cities_na_qc_people_newfrance__, resting on the seat and looking at a painted fan
+__cities_na_qc_people_newfrance_pair__, strolling with linked arms, both looking at the way ahead

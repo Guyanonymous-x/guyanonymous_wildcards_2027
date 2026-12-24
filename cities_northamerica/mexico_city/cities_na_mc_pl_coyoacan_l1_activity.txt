@@ -1,0 +1,2 @@
+__cities_na_mc_people_mix__, walking past and looking ahead
+__cities_na_mc_people_pair__, standing side by side at the entrance, both looking ahead

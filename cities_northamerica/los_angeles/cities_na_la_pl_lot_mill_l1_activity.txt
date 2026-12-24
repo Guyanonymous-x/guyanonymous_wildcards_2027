@@ -1,0 +1,3 @@
+__cities_na_la_people_lotplayer_m__, wearing a gray hooded sweatshirt and jeans, standing at the bench, rubbing a chair leg with sandpaper and looking at the sandpaper
+__cities_na_la_people_lotplayer_f__, wearing a dark cap and a canvas shirt, standing at the bench, tightening a clamp on a board and looking at the clamp
+__cities_na_la_people_lotplayer_f_pair__, both wearing leather aprons over plain shirts, standing opposite each other and fitting together a picture frame, both looking at the frame

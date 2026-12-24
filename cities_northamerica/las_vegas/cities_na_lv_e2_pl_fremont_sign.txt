@@ -1,0 +1,2 @@
+a tall neon sign over a club door reading "__cities_na_lv_e1_text_club__"
+a painted sign over a shop door reading "__name_shop__"

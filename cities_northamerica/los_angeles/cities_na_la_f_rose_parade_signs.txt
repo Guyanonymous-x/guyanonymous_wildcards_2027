@@ -1,0 +1,5 @@
+A banner across the front of a float reads "__cities_na_la_text_f_rose_float__" in letters made of red roses
+A banner carried in front of a marching band reads "__cities_na_la_text_f_rose_band__" in white letters on blue
+The green street sign on a corner pole reads "Colorado Bl"
+A hand-lettered cardboard sign held up at the curb reads "HAPPY NEW YEAR" in red marker
+A sign on the bleachers reads "SECTION __name_number_small__" in black letters on white

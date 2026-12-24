@@ -1,0 +1,4 @@
+a Vietnamese American woman in her sixties with an oval face, a small nose and high cheekbones, __ctry_vietnam_skin__, __ctry_vietnam_eye__ and __ctry_vietnam_hair_o__, wearing __culture_gw_nostreet_garments_f__
+a Vietnamese American man in his seventies with a narrow face, a small nose and high cheekbones, __ctry_vietnam_skin__, __ctry_vietnam_eye__ and __ctry_vietnam_hair_o__, wearing __culture_gw_nostreet_garments__
+a Vietnamese American woman in her thirties with a round face, a small nose and full cheeks, __ctry_vietnam_skin__, __ctry_vietnam_eye__ and __ctry_vietnam_hair_m__, wearing __culture_gw_nostreet_garments_f__
+a Vietnamese American man in his twenties with a square jaw, a small nose and high cheekbones, __ctry_vietnam_skin__, __ctry_vietnam_eye__ and __ctry_vietnam_hair_y__, wearing __culture_gw_nostreet_garments__

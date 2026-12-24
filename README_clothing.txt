@@ -1,28 +1,32 @@
-Guyanonymous' Wildcards 2027: Clothing v3.1
+Guyanonymous' Wildcards 2027: Clothing v4.0
 ===========================================
 
-File: Guyanonymous_Wildcards_2027_CORE_Clothing_v3.1.zip (version v3.1)
-Part of the core: People, Clothing and Helpers are always installed together, all three at v3.1.
+File: Guyanonymous_Wildcards_2027_CORE_Clothing_v4.0.zip (version v4.0)
+Part of the core: People, Clothing and Helpers are always installed together, all three at v4.0.
 
 What it holds: all clothing: garments, accessories, costumes, uniforms, period dress, onesies, occasions, costume nudity, and the makers and whole-person prompts that dress people (dressed_people, dressed_looks by sex and age band).
 
-12,448 lists in 72 folders. 629 of them end in _prompt: each of those builds a whole prompt.
+18,038 lists in 76 folders. 629 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
-  accessories (3,338)
+  accessories (3,410)
   by_body (247)
   costume_nudity (521)
-  costumes (1,144)
+  costumes (1,590)
   dressed_groups (168)
   dressed_looks (484)
   dressed_people (2,484)
-  garments (1,247)
+  faith_dress (1,737)
+  garments (1,291)
   interactions (202)
-  occasions (365)
+  medical_wear (186)
+  occasions (719)
   onesies (864)
   period (497)
   shared_pieces (3)
   uniforms (884)
+  work_and_activity (603)
+  world_and_everyday_dress (2,148)
 
 Good first ones:
   __acc_prompt__
@@ -36,7 +40,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __acc_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_clothing_v3.1.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __acc_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_clothing_v4.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------
@@ -94,4 +98,5 @@ Image models tend to mix up several people in one picture. So these prompts name
 
 More
 ----
+License: LICENSE.md in this zip (PolyForm Noncommercial 1.0.0).
 Guyanonymous' Wildcards 2027 on GitHub, the place for every 2027 version: https://github.com/Guyanonymous-x/guyanonymous_wildcards_2027

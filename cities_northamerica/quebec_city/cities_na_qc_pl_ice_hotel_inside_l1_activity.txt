@@ -1,0 +1,4 @@
+__cities_na_qc_people_winter__, sitting on a pelt and looking at the frosty breath
+__cities_na_qc_people_winter_pair__, walking slowly, both looking at the carvings
+__cities_na_qc_people_winter__, tracing a groove and looking at the pattern
+__cities_na_qc_people_winter_pair__, huddling together, both looking at the exit

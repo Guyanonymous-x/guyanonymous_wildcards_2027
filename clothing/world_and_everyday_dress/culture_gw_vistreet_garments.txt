@@ -1,0 +1,4 @@
+everyday Victoria street clothes, __culture_gw_vistreet_top__, __culture_gw_vistreet_bottom__, __culture_gw_vistreet_shoes__ and __culture_gw_vistreet_bag__
+casual Victoria clothes for a mild spring or fall day, __culture_gw_vistreet_top__, __culture_gw_vistreet_bottom__, __culture_gw_vistreet_shoes__ and __culture_gw_vistreet_bag__
+Victoria street clothes, a light hooded rain jacket worn open, __culture_gw_vistreet_top__, __culture_gw_vistreet_bottom__, __culture_gw_vistreet_shoes__ and __culture_gw_vistreet_bag__
+practical outdoor Victoria clothes, a thin zip-up fleece jacket, worn over __culture_gw_vistreet_top__, __culture_gw_vistreet_bottom__, __culture_gw_vistreet_shoes__ and __culture_gw_vistreet_bag__

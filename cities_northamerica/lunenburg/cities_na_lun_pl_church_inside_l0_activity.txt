@@ -1,0 +1,4 @@
+__cities_na_lun_people_indoors__, walking slowly between the rows and looking up at the rafters
+__cities_na_lun_people_indoors_pair__, sitting close together, both looking at an open hymnal
+__cities_na_lun_people_indoors__, bowing in prayer and looking at both folded hands
+__cities_na_lun_people_indoors__, picking up a dropped umbrella and looking at the handle

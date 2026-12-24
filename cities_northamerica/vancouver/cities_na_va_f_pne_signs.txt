@@ -1,0 +1,4 @@
+A big sign over the fairground gates reads "PNE"
+A sign on a post reads "Hastings Park"
+A sign over a food stand reads "__name_shop__"
+A painted sign on a post reads "Midway"

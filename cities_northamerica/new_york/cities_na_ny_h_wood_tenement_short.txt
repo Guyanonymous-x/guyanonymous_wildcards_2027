@@ -1,0 +1,1 @@
+__cities_na_ny_h_wood_tenement_massing__, a New York City wood-frame tenement, with __cities_na_ny_h_wood_tenement_walls__, __cities_na_ny_h_wood_tenement_roof__ and __cities_na_ny_h_wood_tenement_openings__.

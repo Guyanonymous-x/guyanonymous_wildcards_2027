@@ -1,0 +1,3 @@
+a few sightseers along the rail, all facing the view, and nearest, __cities_na_mc_e2_people_visitor__, raising a small camera and looking at the traffic
+a few sightseers along the rail, all facing the view, and nearest, __cities_na_mc_e2_people_visitor_pair__, pointing, both looking at the treetops
+a few sightseers along the rail, all facing the view, and nearest, __cities_na_mc_e2_people_town__, leaning on the parapet and looking at the street below

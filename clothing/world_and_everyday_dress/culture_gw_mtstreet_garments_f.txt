@@ -1,0 +1,4 @@
+everyday Montreal street clothes, __culture_gw_mtstreet_top_f__, __culture_gw_mtstreet_bottom_f__, __culture_gw_mtstreet_shoes__ and __culture_gw_mtstreet_bag__
+Montreal fall clothes, a long knit scarf wrapped twice around the neck and a camel wool coat to the knee, worn open over __culture_gw_mtstreet_top_f__, __culture_gw_mtstreet_bottom_f__, __culture_gw_mtstreet_shoes__ and __culture_gw_mtstreet_bag__
+Montreal spring clothes, a short black leather jacket, worn open over __culture_gw_mtstreet_top_f__, __culture_gw_mtstreet_bottom_f__, __culture_gw_mtstreet_shoes__ and __culture_gw_mtstreet_bag__
+casual Montreal clothes for a cool day, a navy quilted jacket, zipped halfway, worn over __culture_gw_mtstreet_top_f__, __culture_gw_mtstreet_bottom_f__, __culture_gw_mtstreet_shoes__ and __culture_gw_mtstreet_bag__

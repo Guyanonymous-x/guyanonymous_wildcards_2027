@@ -1,0 +1,7 @@
+__costume_nycmermaid_mermaid__
+__costume_nycmermaid_shark__
+__costume_nycmermaid_seacaptain__
+__costume_nycmermaid_sea__
+__costume_nycmermaid_risque__
+__costume_nycmermaid_royal__
+__costume_nycmermaid_drill__

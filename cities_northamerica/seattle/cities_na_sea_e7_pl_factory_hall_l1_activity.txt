@@ -1,0 +1,3 @@
+__cities_na_sea_e7_people_factory__, sitting down, squeezing a joint with pliers and looking at the seam
+__cities_na_sea_e7_people_factory_pair__, fitting two pieces together, both looking at the join
+__cities_na_sea_e7_people_factory__, hammering a corner flat and looking at the mallet

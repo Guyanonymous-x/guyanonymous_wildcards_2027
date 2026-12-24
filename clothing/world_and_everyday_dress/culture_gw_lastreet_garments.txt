@@ -1,0 +1,4 @@
+casual Los Angeles street clothes, __culture_gw_lastreet_top__, __culture_gw_lastreet_bottom__, __culture_gw_lastreet_shoes__ and __culture_gw_lastreet_bag__
+relaxed Los Angeles street clothes, mostly black, __culture_gw_lastreet_top__, __culture_gw_lastreet_bottom__, __culture_gw_lastreet_shoes__ and __culture_gw_lastreet_bag__
+easy laid-back Los Angeles clothes, __culture_gw_lastreet_top__, __culture_gw_lastreet_bottom__, __culture_gw_lastreet_shoes__ and __culture_gw_lastreet_bag__
+casual Los Angeles street clothes, __culture_gw_lastreet_layer__ over __culture_gw_lastreet_top__, __culture_gw_lastreet_bottom__, __culture_gw_lastreet_shoes__ and __culture_gw_lastreet_bag__

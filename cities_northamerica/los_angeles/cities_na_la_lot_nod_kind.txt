@@ -1,0 +1,8 @@
+__cities_na_la_pl_lot_sky_tank_prompt__
+__cities_na_la_pl_lot_street_feast_prompt__
+__cities_na_la_pl_lot_western_street_prompt__
+__cities_na_la_pl_lot_screen_wall_prompt__
+__cities_na_la_pl_lot_green_stage_prompt__
+The costumes of the wizard film on show at present-day Golden Palm Studios in Los Angeles, seen straight on. The layout is three headless tailor's dummies on a low step, a gray V-neck sweater with a striped hem over a white shirt and dark trousers at the left, an open dusty black robe and a necktie in the middle, a closed cloak with a wine-colored hood lining at the right, a tall bright red cloth banner with a fringed edge and a gold lion on a shield, hanging from an iron rod behind, a plain greenish wall. The ground is __cities_na_la_pl_lot_costume_show_l1_surface__. Details include __cities_na_la_pl_lot_costume_show_l1_detail__. The light is __cities_na_la_lw_lotgown__.
+The sea king's costume at present-day Golden Palm Studios in Los Angeles, seen from low in front. The layout is a white full-size mannequin with long pale hair in a close suit of overlapping orange-gold and copper scales over a muscled chest and arms, a wide belt with a heavy buckle, dark green fish-skin trousers, shining finned gloves, a tall three-pointed spear in one fist, a crumpled shimmering blue-violet wall behind, false gray rocks, a black ceiling. The ground is __cities_na_la_pl_lot_costume_show_l2_surface__. Details include __cities_na_la_pl_lot_costume_show_l2_detail__. The light is __cities_na_la_lw_lotreef__.
+__cities_na_la_pl_lot_coffee_shop_set_prompt__

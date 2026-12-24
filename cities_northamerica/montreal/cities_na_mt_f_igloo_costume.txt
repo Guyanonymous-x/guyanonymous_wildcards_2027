@@ -1,0 +1,3 @@
+Most of the dancers wear __costume_mtigloo_dancer__
+Many of the people in the crowd wear __costume_mtigloo_dancer__
+Many of the people dancing wear __costume_mtigloo_dancer__

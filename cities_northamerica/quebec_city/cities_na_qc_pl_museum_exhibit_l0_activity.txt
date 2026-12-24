@@ -1,0 +1,4 @@
+__cities_na_qc_people_indoors__, bending close and looking at the brushwork
+__cities_na_qc_people_indoors_pair__, standing close together, both looking at the mask
+__cities_na_qc_people_indoors__, sketching on a pad and looking at the pencil
+__cities_na_qc_people_indoors_pair__, sharing an audio guide, both looking at the relic

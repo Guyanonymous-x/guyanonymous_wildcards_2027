@@ -1,0 +1,3 @@
+A painting entirely in oils with strong dark outlines on canvas. ${content} The cold water is blue-black, and the skin and bones are pale. The swan stands white on the black river. The dark outlines are strong and clear.
+A painted lakeside cliff entirely in red paint on gray granite. ${content} Small stick figures, elks, boats and birds are daubed in red. The figures are small and simple. The rough gray granite shows around them.
+A present-day Nordic painting entirely in oils on canvas. ${content} The dark lakes, pine forests and northern sky are laid in with deep blues, blacks and silvers. The lakes lie dark and still. The pines stand dark against the sky.

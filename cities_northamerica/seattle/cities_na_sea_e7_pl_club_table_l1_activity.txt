@@ -1,0 +1,3 @@
+__cities_na_sea_e7_people_guest__, raising a toast and looking at the drink
+__cities_na_sea_e7_people_guest_pair__, whispering, both looking at each other
+__cities_na_sea_e7_people_soldier__, striking a match and looking at the flame

@@ -1,0 +1,4 @@
+__cities_na_qc_people_barkeeper__, wiping a glass and looking at the rim
+__cities_na_qc_people_barkeeper_pair__, mixing cocktails, both looking at the shaker
+__cities_na_qc_people_indoors_pair__, raising a toast, both looking at each other
+__cities_na_qc_people_indoors__, sitting with one elbow up and looking at the menu

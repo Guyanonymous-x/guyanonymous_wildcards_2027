@@ -1,0 +1,2 @@
+a painted shop sign over a doorway reading "__name_shop__"
+a street sign on a lamp post reading "Hollywood Blvd"

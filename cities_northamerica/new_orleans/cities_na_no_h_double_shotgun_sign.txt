@@ -1,0 +1,2 @@
+two sets of house numbers, one for each half, the first reading "__name_number_small__"
+painted house numbers on a porch post reading "__name_number_small__"

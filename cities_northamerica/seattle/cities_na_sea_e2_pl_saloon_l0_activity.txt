@@ -1,0 +1,4 @@
+a loose row of customers, all facing outward, and nearest, __cities_na_sea_e2_people_saloon__, lifting a glass of beer and looking at the foam
+a loose row of customers, all facing outward, and nearest, __cities_na_sea_e2_people_saloon_pair__, clinking mugs, both looking at each other
+a loose row of customers, all facing outward, and nearest, __cities_na_sea_e2_people_barman__, polishing a tumbler and looking at the rim
+a loose row of customers, all facing outward, and nearest, __cities_na_sea_e2_people_saloon__, sorting coins and looking at the open palm

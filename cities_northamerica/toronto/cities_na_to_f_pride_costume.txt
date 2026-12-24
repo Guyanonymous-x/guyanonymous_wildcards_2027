@@ -1,0 +1,4 @@
+Many of the marchers wear __costume_topride_parade__
+Many of the people watching wear __costume_topride_watch__
+The marchers wear __costume_topride_parade__, and the people watching wear __costume_topride_watch__
+Many of the people wear __costume_topride_watch__

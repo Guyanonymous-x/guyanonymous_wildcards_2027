@@ -1,0 +1,4 @@
+__cities_na_qc_people_indoors__, sitting with bowed shoulders and looking at both folded hands
+__cities_na_qc_people_indoors_pair__, walking up the aisle, both looking at the ropes
+__cities_na_qc_people_indoors__, tilting back the head and looking up at the keel
+__cities_na_qc_people_indoors_pair__, sitting close together, both looking at a prayer card

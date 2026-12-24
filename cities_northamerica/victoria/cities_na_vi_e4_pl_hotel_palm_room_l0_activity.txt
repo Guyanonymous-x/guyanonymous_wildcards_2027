@@ -1,0 +1,4 @@
+__cities_na_vi_e4_people_mix__, stirring a cup and looking at the spoon
+__cities_na_vi_e4_people_pair__, seated side by side, both looking at a plate of sandwiches
+__cities_na_vi_e4_people_pair_evening__, seated side by side after dinner, both looking at the greenery
+__cities_na_vi_e4_people_look_m__, dressed in __culture_gw_vi1910_waiter_m__, carrying a tray and looking at the way ahead

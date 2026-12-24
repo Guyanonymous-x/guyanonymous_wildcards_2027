@@ -1,0 +1,2 @@
+pale tile
+glossy tile

@@ -1,0 +1,4 @@
+A photograph of __cities_na_mc_people_mix__, standing on Madero Street in the old center of Mexico City, in front of old buildings of carved stone, looking at the camera, the whole figure in view from the top of the head to the shoes with clear space above the head and below the feet. The light is __cities_na_mc_clim_lw_people__.
+A street photograph of __cities_na_mc_people_mix_summer__, walking along the tree-lined walkway of Avenida Amsterdam in Mexico City, looking ahead. The light is __cities_na_mc_clim_lw_summer__.
+A photograph of __cities_na_mc_people_mix_winter__, standing on the Zocalo in Mexico City, the giant green, white and red flag flying behind, looking up at it. The light is __cities_na_mc_clim_lw_winter__.
+A night photograph of __cities_na_mc_people_mix_night__, standing in Plaza Garibaldi in Mexico City, mariachis in black suits trimmed with silver buttons behind, looking at the camera. The light is __cities_na_mc_clim_lw_night__.

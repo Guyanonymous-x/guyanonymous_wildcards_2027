@@ -1,0 +1,3 @@
+__cities_na_lv_e2_people_mix__, lying back in a lounge chair and looking up at the sky
+__cities_na_lv_e2_people_pair__, sitting at a small table under an umbrella and looking at each other
+__cities_na_lv_e2_people_mix__, standing at the edge of the pool and looking down at the water

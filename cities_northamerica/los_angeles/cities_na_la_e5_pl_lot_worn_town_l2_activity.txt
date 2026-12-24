@@ -1,0 +1,3 @@
+__cities_na_la_e5_people_look70_m__, wearing a pale shirt and dark trousers, walking alone and looking at the propped timbers
+__cities_na_la_e5_people_visitor70__, stopping short and looking at the exposed lumber
+__cities_na_la_e5_people_visitor70_pair__, stepping around the shrub, both looking at the leaves

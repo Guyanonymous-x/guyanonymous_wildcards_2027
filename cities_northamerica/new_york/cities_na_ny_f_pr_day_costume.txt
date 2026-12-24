@@ -1,0 +1,7 @@
+__costume_nycprday_flag__
+__costume_nycprday_print__
+__costume_nycprday_float__
+__costume_nycprday_band__
+__hol_vejigante_outfit__
+__costume_nycprday_flag__, with sunglasses
+__costume_nycprday_print__, with a flag in one hand

@@ -1,0 +1,5 @@
+everyday Yellowknife street clothes for a cool day, __culture_gw_ykstreet_hat__, __culture_gw_ykstreet_top__, __culture_gw_ykstreet_bottom__ and __culture_gw_ykstreet_shoes__
+Yellowknife spring clothes, a sand-colored softshell jacket, open, worn over __culture_gw_ykstreet_top__, __culture_gw_ykstreet_bottom__ and __culture_gw_ykstreet_shoes__
+Yellowknife fall clothes, a quilted vest in forest green, closed, worn over __culture_gw_ykstreet_top__, __culture_gw_ykstreet_bottom__ and __culture_gw_ykstreet_shoes__
+Yellowknife clothes for a windy day, a mustard rain shell, zipped up, worn over __culture_gw_ykstreet_top__, __culture_gw_ykstreet_bottom__ and __culture_gw_ykstreet_shoes__
+Yellowknife fall clothes, a short puffer coat in rust orange, zipped up, worn over __culture_gw_ykstreet_top__, __culture_gw_ykstreet_bottom__ and __culture_gw_ykstreet_shoes__

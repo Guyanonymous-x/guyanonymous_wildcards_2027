@@ -1,0 +1,3 @@
+a crate of glasses
+a roll of ribbon
+a stepladder

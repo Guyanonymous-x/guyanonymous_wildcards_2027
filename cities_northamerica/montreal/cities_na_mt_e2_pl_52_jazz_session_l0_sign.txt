@@ -1,0 +1,2 @@
+an oval board, reading "MEALS" on the first line and "AT ALL HOURS" on the second
+a little plate, reading "SORTIE" on the first line and "EXIT" on the second

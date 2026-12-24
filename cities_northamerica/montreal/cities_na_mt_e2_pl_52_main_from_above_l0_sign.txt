@@ -1,0 +1,1 @@
+a painted board, reading "PEINTURES" on the first line, "OIL" on the second and "PAINTS" on the third

@@ -1,0 +1,1 @@
+__cities_na_ny_h_dumbbell_prompt__ A detail is __cities_na_ny_h_dumbbell_roof_detail__. The building is __cities_na_ny_h_dumbbell_state__. On the front, __cities_na_ny_h_dumbbell_sign__.

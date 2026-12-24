@@ -1,0 +1,15 @@
+in the thick of the throng, with a mass of people, the nearest of them __cities_na_mc_people_mix__, shouting with arms raised and looking up and ahead
+near the front by the barriers, with a mass of people, the nearest of them __cities_na_mc_people_mix__, shouting with arms raised and looking up and ahead
+at the back, near a corner, with a mass of people, the nearest of them __cities_na_mc_people_mix__, shouting with arms raised and looking up and ahead
+in the thick of the throng, with a pair of friends, __cities_na_mc_people_pair__, standing side by side, both looking up, mouths open
+near the front by the barriers, with a pair of friends, __cities_na_mc_people_pair__, standing side by side, both looking up, mouths open
+at the back, near a corner, with a pair of friends, __cities_na_mc_people_pair__, standing side by side, both looking up, mouths open
+in the thick of the throng, with two people, __cities_na_mc_people_shoulders__, the one on top looking over the heads of the crowd toward the lit facade and the one below looking up at the one on top
+near the front by the barriers, with two people, __cities_na_mc_people_shoulders__, the one on top looking over the heads of the crowd toward the lit facade and the one below looking up at the one on top
+at the back, near a corner, with two people, __cities_na_mc_people_shoulders__, the one on top looking over the heads of the crowd toward the lit facade and the one below looking up at the one on top
+in the thick of the throng, with a police officer standing to one side, __cities_na_mc_people_look_police__, watching the people in front
+near the front by the barriers, with a police officer standing to one side, __cities_na_mc_people_look_police__, watching the people in front
+at the back, near a corner, with a police officer standing to one side, __cities_na_mc_people_look_police__, watching the people in front
+in the thick of the throng, with a person, __cities_na_mc_people_mix__, waving a small paper pennant, looking up
+near the front by the barriers, with a person, __cities_na_mc_people_mix__, waving a small paper pennant, looking up
+at the back, near a corner, with a person, __cities_na_mc_people_mix__, waving a small paper pennant, looking up

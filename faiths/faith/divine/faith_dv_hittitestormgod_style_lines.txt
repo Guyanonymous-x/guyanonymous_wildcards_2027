@@ -1,0 +1,4 @@
+An ancient rock relief entirely in a face of pale gray limestone. The god is cut in low relief, smooth and worn, in a long row of gods. ${content} The god stands in a long row of gods. The relief is smooth and worn. Soft light shows the pale gray limestone.
+A Neo-Hittite basalt stele entirely in a slab of dark gray basalt. The god is cut in bold rounded relief. ${content} The god stands in bold rounded relief. The basalt is dark and heavy. Soft light shows the carved forms.
+A Hittite bronze figure entirely in dark bronze with traces of gold leaf on the hat. The god stands on a small base. ${content} Traces of gold leaf cling to the hat. The god stands on a small base. Light gleams on the dark bronze.
+A museum reconstruction of a Hittite relief entirely in stone colored in red, black, white and blue. ${content} The carved stone is colored in red, black, white and blue. The colors are flat and clear. Soft light shows the carved relief.

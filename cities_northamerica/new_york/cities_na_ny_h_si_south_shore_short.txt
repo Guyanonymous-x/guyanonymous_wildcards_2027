@@ -1,0 +1,1 @@
+__cities_na_ny_h_si_south_shore_massing__, a New York City South Shore detached house, with __cities_na_ny_h_si_south_shore_walls__, __cities_na_ny_h_si_south_shore_roof__ and __cities_na_ny_h_si_south_shore_openings__.

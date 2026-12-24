@@ -1,0 +1,1 @@
+__cities_na_bkv_h_log_cabin_prompt__ A detail is __cities_na_bkv_h_log_cabin_roof_detail__. The building is __cities_na_bkv_h_log_cabin_state__. On the front, __cities_na_bkv_h_log_cabin_sign__.

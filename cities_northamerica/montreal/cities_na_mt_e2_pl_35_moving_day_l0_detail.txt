@@ -1,0 +1,4 @@
+a birdcage
+a washtub
+a crate of dishes
+a tall floor clock

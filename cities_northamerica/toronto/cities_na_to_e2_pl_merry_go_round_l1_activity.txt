@@ -1,0 +1,3 @@
+__cities_na_to_e2_people_40_mix__, standing in line and looking at the doorway
+__cities_na_to_e2_people_40_pair__, waiting side by side, both looking up at the roof
+__cities_na_to_e2_people_40_mix__, stepping out and looking at the crowd

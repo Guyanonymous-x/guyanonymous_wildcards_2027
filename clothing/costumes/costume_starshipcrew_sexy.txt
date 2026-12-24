@@ -1,0 +1,2 @@
+a flirty starship crew costume in __costume_starshipcrew_color__, a fitted crew-tunic minidress with a black collar and black knee-high boots, an oval chest patch embroidered with "C.S.V. NORTHSTAR", with __costume_starshipcrew_accessory__
+a figure-hugging starship crew costume, a fitted crew-tunic minidress with a black collar and black knee-high boots, an oval chest patch embroidered with "C.S.V. NORTHSTAR", holding __costume_starshipcrew_prop__

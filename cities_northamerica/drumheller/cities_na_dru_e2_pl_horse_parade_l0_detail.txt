@@ -1,0 +1,4 @@
+a water trough
+a plain bench
+an empty barrel
+a stack of crates

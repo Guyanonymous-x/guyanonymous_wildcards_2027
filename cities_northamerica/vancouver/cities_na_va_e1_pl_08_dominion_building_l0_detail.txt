@@ -1,0 +1,4 @@
+a delivery wagon
+a fire hydrant
+a wooden bench
+a flower cart

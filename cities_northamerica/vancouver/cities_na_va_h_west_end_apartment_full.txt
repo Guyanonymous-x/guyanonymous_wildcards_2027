@@ -1,0 +1,1 @@
+__cities_na_va_h_west_end_apartment_prompt__ A detail is __cities_na_va_h_west_end_apartment_roof_detail__. The building is __cities_na_va_h_west_end_apartment_state__. On the front, __cities_na_va_h_west_end_apartment_sign__.

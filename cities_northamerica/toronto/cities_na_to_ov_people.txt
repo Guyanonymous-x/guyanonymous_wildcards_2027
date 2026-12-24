@@ -1,0 +1,6 @@
+__cities_na_to_people_mix__, walking along a busy downtown sidewalk past glass office towers and looking ahead
+__cities_na_to_people_mix_winter__, waiting at a streetcar stop on a snowy street and looking down the tracks for the streetcar
+__cities_na_to_people_mix_summer__, sitting at a small table on a sidewalk cafe patio and looking out at the street
+__cities_na_to_people_mix__, coming up the stairs out of a subway station and looking along the street
+__cities_na_to_people_mix_winter__, walking along a bright underground shopping passage below the office towers and looking at the shop windows
+the downtown streets nearly empty early on a Sunday morning, a streetcar rolling along the tracks and the tops of the office towers catching the first light

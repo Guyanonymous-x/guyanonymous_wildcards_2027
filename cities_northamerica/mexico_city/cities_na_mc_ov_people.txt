@@ -1,0 +1,5 @@
+__cities_na_mc_people_mix__, walking along Madero Street in the old center of Mexico City and looking at the shop windows
+__cities_na_mc_people_mix_summer__, walking along the tree-lined walkway of Avenida Amsterdam in Mexico City and looking ahead
+__cities_na_mc_people_mix_winter__, standing on the Zocalo in Mexico City on a cool morning and looking up at the giant flag
+__cities_na_mc_people_mix_night__, standing in Plaza Garibaldi at night in Mexico City and looking at a band of mariachis in black suits trimmed with silver buttons
+the Zocalo in Mexico City at dawn in the dry season, the huge paved square empty, the tall flagpole bare against a pale sky

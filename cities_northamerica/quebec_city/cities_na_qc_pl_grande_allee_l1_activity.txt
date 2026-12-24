@@ -1,0 +1,4 @@
+__cities_na_qc_people_winter__, crossing with a shopping bag and looking at the way ahead
+__cities_na_qc_people_winter_pair__, clearing a doorway, both looking at a shovel
+__cities_na_qc_people_winter__, scraping a windshield and looking at the glass
+__cities_na_qc_people_winter_pair__, waiting at the curb, both looking at a bus

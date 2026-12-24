@@ -1,0 +1,5 @@
+a man of about 19 with a long face, a straight narrow nose and thin lips, __ctry_united_kingdom_skin__, __ctry_united_kingdom_eye__, and __ctry_united_kingdom_hair_y__ cut short, dressed in __costume_vigran_cab_driver__
+a man of about 31 with a round face, monolid eyes and a low flat nose bridge, __ctry_china_skin__, __ctry_china_eye__, and __ctry_china_hair_y__ cut short, dressed in __costume_vigran_cab_driver__
+a man of about 42 with high cheekbones, a narrow pointed chin and a small mouth, __ctry_ireland_skin__, __ctry_ireland_eye__, and __ctry_ireland_hair_m__ cut short, dressed in __costume_vigran_cab_driver__
+a man of about 51 with an oval face, large almond-shaped eyes and a straight high-bridged nose, __ctry_india_skin__, __ctry_india_eye__, and __ctry_india_hair_m__ cut short, dressed in __costume_vigran_cab_driver__
+a man of about 63 with a wide forehead, a rounded nose and a dimpled chin, __ctry_germany_skin__, __ctry_germany_eye__, and __ctry_germany_hair_m__ cut short, dressed in __costume_vigran_cab_driver__

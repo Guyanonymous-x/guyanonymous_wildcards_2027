@@ -1,0 +1,4 @@
+A banner across the street reads "Bonne fête nationale", happy national holiday, in white letters on blue
+A street sign on a pole reads "Rue Rachel Est"
+A blue sign over a corner store reads "Dépanneur", corner store, in white letters
+A painted sign over a shop window reads "__name_shop__"

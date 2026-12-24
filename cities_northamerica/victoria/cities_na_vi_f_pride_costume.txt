@@ -1,0 +1,3 @@
+The marchers wear __costume_vipride_marcher__, and many of the people watching wear __costume_vipride_watch__
+Many of the people along the curb wear __costume_vipride_watch__, and the marchers going by wear __costume_vipride_marcher__
+The marchers wear __costume_vipride_marcher__, and most of the people along the curb wear __costume_vipride_watch__

@@ -1,0 +1,1 @@
+__cities_na_ny_h_brownstone_massing__, a New York City brownstone, with __cities_na_ny_h_brownstone_walls__, __cities_na_ny_h_brownstone_roof__ and __cities_na_ny_h_brownstone_openings__.

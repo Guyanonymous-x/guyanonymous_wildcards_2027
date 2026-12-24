@@ -1,0 +1,3 @@
+__cities_na_sea_e6_people_shack__, washing both hands and looking at the soap
+__cities_na_sea_e6_people_shack_pair__, talking, both looking at each other
+__cities_na_sea_e6_people_shack__, sitting on an upturned crate, sewing on a button and looking at the needle

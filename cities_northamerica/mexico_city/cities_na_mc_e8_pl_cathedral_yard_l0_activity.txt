@@ -1,0 +1,5 @@
+little groups in black, all facing the entrance, and nearest, __cities_na_mc_e8_people_church__, holding a rosary and looking at the beads
+little groups in black, all facing the entrance, and nearest, __cities_na_mc_e8_people_church_pair__, leaving Mass together, both looking at each other
+little groups in black, all facing the entrance, and nearest, __cities_na_mc_e8_people_friar__, reading a prayer book and looking at the page
+little groups in black, all facing the entrance, and nearest, __cities_na_mc_e8_people_friar_pair__, talking quietly, both looking at the facade
+little groups in black, all facing the entrance, and nearest, __cities_na_mc_e8_people_native__, selling cut flowers and looking at the petals

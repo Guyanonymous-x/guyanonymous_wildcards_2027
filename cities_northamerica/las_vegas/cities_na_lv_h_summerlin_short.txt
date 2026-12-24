@@ -1,0 +1,1 @@
+__cities_na_lv_h_summerlin_massing__, a Las Vegas Summerlin courtyard house, with __cities_na_lv_h_summerlin_walls__, __cities_na_lv_h_summerlin_roof__ and __cities_na_lv_h_summerlin_openings__.

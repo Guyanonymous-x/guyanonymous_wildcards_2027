@@ -1,0 +1,3 @@
+__cities_na_la_people_lotcrew__, tiny at the foot of the wall, walking and looking at the pool
+__cities_na_la_people_lotbuilder__, tiny at the foot of the wall, pushing a wide broom and looking at the bristles
+__cities_na_la_people_lotbuilder_pair__, tiny on the stairs, each carrying a bucket, both looking at the clouds

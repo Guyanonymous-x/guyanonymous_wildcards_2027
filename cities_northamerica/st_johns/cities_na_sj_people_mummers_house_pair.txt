@@ -1,0 +1,16 @@
+a tall, broad-shouldered figure dressed in __culture_gw_sj_mummer_house_f__, and a very tall, lanky figure dressed in __culture_gw_sj_mummer_house_m__
+a short, stout figure dressed in __culture_gw_sj_mummer_house_m__, and a short, square-built figure dressed in __culture_gw_sj_mummer_house_f__
+a tall, thin figure dressed in __culture_gw_sj_mummer_house_f__, and a round-backed, medium-sized figure dressed in __culture_gw_sj_mummer_house_m__
+a short, slight figure dressed in __culture_gw_sj_mummer_house_m__, and a tall, broad-shouldered figure dressed in __culture_gw_sj_mummer_house_m__
+a sturdy, medium-sized figure dressed in __culture_gw_sj_mummer_house_f__, and a short, stout figure dressed in __culture_gw_sj_mummer_house_f__
+a very tall, lanky figure dressed in __culture_gw_sj_mummer_house_m__, and a tall, thin figure dressed in __culture_gw_sj_mummer_house_m__
+a short, square-built figure dressed in __culture_gw_sj_mummer_house_f__, and a short, slight figure dressed in __culture_gw_sj_mummer_house_f__
+a round-backed, medium-sized figure dressed in __culture_gw_sj_mummer_house_m__, and a sturdy, medium-sized figure dressed in __culture_gw_sj_mummer_house_m__
+a tall, broad-shouldered figure dressed in __culture_gw_sj_mummer_house_m__, and a very tall, lanky figure dressed in __culture_gw_sj_mummer_house_f__
+a short, stout figure dressed in __culture_gw_sj_mummer_house_f__, and a short, square-built figure dressed in __culture_gw_sj_mummer_house_m__
+a tall, thin figure dressed in __culture_gw_sj_mummer_house_m__, and a round-backed, medium-sized figure dressed in __culture_gw_sj_mummer_house_f__
+a short, slight figure dressed in __culture_gw_sj_mummer_house_f__, and a tall, broad-shouldered figure dressed in __culture_gw_sj_mummer_house_f__
+a sturdy, medium-sized figure dressed in __culture_gw_sj_mummer_house_m__, and a short, stout figure dressed in __culture_gw_sj_mummer_house_m__
+a very tall, lanky figure dressed in __culture_gw_sj_mummer_house_f__, and a tall, thin figure dressed in __culture_gw_sj_mummer_house_f__
+a short, square-built figure dressed in __culture_gw_sj_mummer_house_m__, and a short, slight figure dressed in __culture_gw_sj_mummer_house_m__
+a round-backed, medium-sized figure dressed in __culture_gw_sj_mummer_house_f__, and a sturdy, medium-sized figure dressed in __culture_gw_sj_mummer_house_f__

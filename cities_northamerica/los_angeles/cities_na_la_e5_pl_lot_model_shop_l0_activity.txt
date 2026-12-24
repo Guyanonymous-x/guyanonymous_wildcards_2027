@@ -1,0 +1,3 @@
+__cities_na_la_e5_people_player_m__, wearing a pale blue denim shirt, bending down and looking at a tiny cockpit
+__cities_na_la_e5_people_workshop__, fitting a plastic part to a wing and looking at the seam
+__cities_na_la_e5_people_workshop_pair__, leaning in from each end, both looking at the longest hull

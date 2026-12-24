@@ -1,0 +1,3 @@
+drivers on halted wagons, all facing the ruins, and nearest, __cities_na_sea_e2_people_worker__, prying a block loose with a crowbar and looking at the crack
+drivers on halted wagons, all facing the ruins, and nearest, __cities_na_sea_e2_people_worker_pair__, lifting a beam, both looking at the far end
+drivers on halted wagons, all facing the ruins, and nearest, __cities_na_sea_e2_people_tent__, unrolling a large map and looking at the drawing

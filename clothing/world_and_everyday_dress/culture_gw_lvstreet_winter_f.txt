@@ -1,0 +1,3 @@
+Las Vegas winter street clothes, __culture_gw_lvstreet_layer__ over __culture_gw_lvstreet_top_f__, __culture_gw_lvstreet_bottom_f__, __culture_gw_lvstreet_shoes__ and __culture_gw_lvstreet_bag__
+cool-weather Las Vegas clothes, a knit beanie and __culture_gw_lvstreet_layer__ over __culture_gw_lvstreet_top_f__, __culture_gw_lvstreet_bottom_f__, __culture_gw_lvstreet_shoes__ and __culture_gw_lvstreet_bag__
+Las Vegas winter clothes, a scarf wrapped around the neck and __culture_gw_lvstreet_layer__ over __culture_gw_lvstreet_top_f__, __culture_gw_lvstreet_bottom_f__, __culture_gw_lvstreet_shoes__ and __culture_gw_lvstreet_bag__

@@ -1,0 +1,1 @@
+__cities_na_yk_h_houseboat_prompt__ A detail is __cities_na_yk_h_houseboat_roof_detail__. The building is __cities_na_yk_h_houseboat_state__. On the front, __cities_na_yk_h_houseboat_sign__.

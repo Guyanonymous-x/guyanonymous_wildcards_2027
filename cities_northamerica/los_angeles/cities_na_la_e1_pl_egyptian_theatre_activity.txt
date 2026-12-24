@@ -1,0 +1,3 @@
+__cities_na_la_e1_people_mix__, walking up the forecourt and looking up at the huge painted columns of the entrance porch
+__cities_na_la_e1_people_pair__, standing by a framed poster on the forecourt wall reading "__name_movie__" and looking at it
+__cities_na_la_e1_people_mix__, stopping at a shop window along the forecourt and looking at the goods in it

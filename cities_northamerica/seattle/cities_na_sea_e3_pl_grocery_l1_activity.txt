@@ -1,0 +1,3 @@
+a few buyers waiting, all facing the shopkeeper, and nearest, __cities_na_sea_e3_people_grocer__, weighing dried beans and looking at the pointer
+a few buyers waiting, all facing the shopkeeper, and nearest, __cities_na_sea_e3_people_grocer_pair__, filling an order, both looking at the open ledger
+a few buyers waiting, all facing the shopkeeper, and nearest, __cities_na_sea_e3_people_shopper__, handing over coins and looking at the palm

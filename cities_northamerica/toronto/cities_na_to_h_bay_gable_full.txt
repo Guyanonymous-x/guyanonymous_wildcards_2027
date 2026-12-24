@@ -1,0 +1,1 @@
+__cities_na_to_h_bay_gable_prompt__ A detail is __cities_na_to_h_bay_gable_roof_detail__. The building is __cities_na_to_h_bay_gable_state__. On the front, __cities_na_to_h_bay_gable_sign__.

@@ -1,0 +1,3 @@
+A piece of present-day pagan art entirely in soft glowing colors and flowing lines with a border of Celtic knotwork. ${content} The Goddess and the God are drawn large and calm. The colors glow softly. The knotwork border is crisp.
+A hand-drawn tarot card entirely in clear black outlines and bright flat colors on a pale card. ${content} The scene is framed in a plain border with "THE SUN" in small black capitals along the bottom. The colors are bright and flat. The outlines are clear.
+An oil painting entirely in rich greens, golds and reds. ${content} A dreamlike meadow is painted with fine detail on each flower and fold of cloth. The colors are rich. The detail is fine.

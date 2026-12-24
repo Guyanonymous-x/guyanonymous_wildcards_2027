@@ -1,0 +1,2 @@
+house numbers in painted tiles set in the wall by the door reading "__name_number_small__"
+house numbers in black iron beside the door reading "__name_number_small__"

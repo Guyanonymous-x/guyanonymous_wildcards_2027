@@ -1,0 +1,3 @@
+__cities_na_la_e4_people_player30_m__, wearing a wide-brimmed felt hat, a vest and tall boots, sitting at the far left and looking at the luggage
+__cities_na_la_e4_people_player30_f__, wearing a long calico dress and a straw bonnet, holding a small cloth purse and looking at the clasp
+__cities_na_la_e4_people_player30_m_pair__, both wearing wide-brimmed hats, vests and boots, lifting an iron strongbox by the handles, both looking at the lid

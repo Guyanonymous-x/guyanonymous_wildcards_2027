@@ -1,0 +1,3 @@
+a broken crate
+a strand of kelp
+a rusty anchor

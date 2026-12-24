@@ -1,0 +1,4 @@
+a passing taxi
+a power line
+a station wagon
+a stack of crates

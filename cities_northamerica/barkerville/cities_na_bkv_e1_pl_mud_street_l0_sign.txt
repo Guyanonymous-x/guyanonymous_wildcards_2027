@@ -1,0 +1,2 @@
+a painted board reading "Saloon"
+a painted board reading "Outfitters"

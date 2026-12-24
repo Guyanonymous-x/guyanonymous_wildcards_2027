@@ -1,0 +1,4 @@
+a row of diners, all facing the food, and nearest, __cities_na_mc_e1_people_waitress__, serving a dessert and looking at the tray
+a row of diners, all facing the food, and nearest, __cities_na_mc_e1_people_waitress_pair__, drying plates together, both looking at the dishcloths
+a row of diners, all facing the food, and nearest, __cities_na_mc_e1_people_town__, reaching for a napkin and looking at the holder
+a row of diners, all facing the food, and nearest, __cities_na_mc_e1_people_town_pair__, chatting, both looking at each other

@@ -1,0 +1,3 @@
+__cities_na_sj_people_fishers__, hosing down a deck and looking at the nozzle
+__cities_na_sj_people_fishers_pair__, lifting a full crate, both looking at the handles
+__cities_na_sj_people_summer__, sitting with dangling legs and looking at the reflections

@@ -1,0 +1,3 @@
+A big lit sign over the entrance reads "Igloofest"
+A sign over a food stand reads "__name_shop__"
+A lit sign on a post reads "Bar"

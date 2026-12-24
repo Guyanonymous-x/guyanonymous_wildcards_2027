@@ -1,0 +1,4 @@
+A Roman marble relief entirely in smooth white marble. The figures stand in deep folds of drapery, set against a plain background in a single panel. ${content} The deep folds of drapery fall over the figures. The marble is smooth. Soft light shows the white stone.
+A Roman cameo entirely in milky white stone raised against a dark brown ground. The emperors stand among the gods in fine detail. ${content} The fine detail of the figures stands out against the dark brown. The stone is smooth and milky. Soft light shows the raised figures.
+A Roman wall painting entirely in deep red, ochre and blue. ${content} The gods are drawn in soft shaded figures among clouds. The colors are deep. The plaster is smooth beneath the paint.
+A Roman floor mosaic entirely in small cubes of colored stone and glass. ${content} The Sun god sits at the center in a ring of gold rays. The cubes are set close together. Light glints on the glass and the thin gaps between the cubes.

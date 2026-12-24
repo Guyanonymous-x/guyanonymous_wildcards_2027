@@ -1,0 +1,3 @@
+The marchers wear __costume_lapride_marcher__, and many of the people watching wear __costume_lapride_watch__
+Many of the people along the barriers wear __costume_lapride_watch__, and the marchers going by wear __costume_lapride_marcher__
+The drag queens on a passing float each wear __costume_char_drag__, and many of the people watching wear __costume_lapride_watch__

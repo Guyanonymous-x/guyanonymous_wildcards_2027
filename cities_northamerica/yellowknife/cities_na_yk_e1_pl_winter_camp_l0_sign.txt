@@ -1,0 +1,2 @@
+a painted board reading "Store"
+a painted board reading "Mail"

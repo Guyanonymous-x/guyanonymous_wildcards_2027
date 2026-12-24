@@ -1,0 +1,3 @@
+The marchers wear __costume_wehopride_marcher__, and many of the people watching wear __costume_wehopride_watch__
+The go-go dancers on the floats wear __costume_wehopride_gogo__, and many of the people watching wear __costume_wehopride_watch__
+Many of the people along the barriers wear __costume_wehopride_watch__, and the marchers going by wear __costume_wehopride_marcher__

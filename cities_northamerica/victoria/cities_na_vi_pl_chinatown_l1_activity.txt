@@ -1,0 +1,2 @@
+__cities_na_vi_people_mix__, walking along the sidewalk and looking up at the gate
+__cities_na_vi_people_pair__, standing side by side under the gate, both looking up at the gate

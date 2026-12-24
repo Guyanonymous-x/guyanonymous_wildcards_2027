@@ -1,0 +1,4 @@
+__cities_na_qc_people_cool__, resting on a jacket and looking at a book
+__cities_na_qc_people_cool_pair__, throwing a ball, both looking at the catch
+__cities_na_qc_people_cool__, strolling past and looking at the way ahead
+__cities_na_qc_people_cool_pair__, unpacking a picnic, both looking at the sandwiches

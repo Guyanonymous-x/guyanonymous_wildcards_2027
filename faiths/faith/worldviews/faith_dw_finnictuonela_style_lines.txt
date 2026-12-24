@@ -1,0 +1,3 @@
+A tempera painting entirely in deep blues, blacks and muted reds with strong dark outlines. ${content} The land of the dead is calm and heavy. The colors are deep and muted. The outlines are strong and dark.
+An oil painting entirely in oils on canvas. ${content} A dark northern landscape of black water, pale birches and low gray sky surrounds small, still figures. The colors are dark and cool. The brushwork is calm and smooth.
+A Finnish ryijy rug entirely in thick woolen pile in black, dark red, deep blue and white. The scene is made of the thick pile in bold shapes. ${content} The shapes are bold and simple. The thick pile is soft and deep. Even light shows the woolen texture.

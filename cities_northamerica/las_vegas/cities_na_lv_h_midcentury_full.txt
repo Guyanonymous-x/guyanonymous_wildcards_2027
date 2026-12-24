@@ -1,0 +1,1 @@
+__cities_na_lv_h_midcentury_prompt__ A detail is __cities_na_lv_h_midcentury_roof_detail__. The building is __cities_na_lv_h_midcentury_state__. On the front, __cities_na_lv_h_midcentury_sign__.

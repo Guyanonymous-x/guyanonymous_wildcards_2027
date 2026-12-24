@@ -1,0 +1,1 @@
+__cities_na_lv_e3_h_stucco_tract_massing__, a Las Vegas tract house of the 1990s, with __cities_na_lv_e3_h_stucco_tract_walls__, __cities_na_lv_e3_h_stucco_tract_roof__ and __cities_na_lv_e3_h_stucco_tract_openings__.

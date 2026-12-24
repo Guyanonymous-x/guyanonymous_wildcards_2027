@@ -1,0 +1,3 @@
+__cities_na_la_people_lotplayer_f__, wearing a tight dark long-sleeved bodysuit, holding up one open hand beside the head and looking at the hand
+__cities_na_la_people_lotplayer_m__, wearing a tight dark long-sleeved bodysuit, kneeling on one knee with one hand spread on the floor and looking down at the hand
+__cities_na_la_people_lotplayer_f_pair__, both wearing tight dark long-sleeved bodysuits, pressing their hands flat together, both looking at the hands

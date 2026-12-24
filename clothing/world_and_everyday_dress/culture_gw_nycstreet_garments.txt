@@ -1,0 +1,4 @@
+everyday New York City street clothes, mostly black, __culture_gw_nycstreet_top__, __culture_gw_nycstreet_bottom__, __culture_gw_nycstreet_shoes__ and __culture_gw_nycstreet_bag__
+everyday New York City street clothes, plain and practical for walking and riding the subway, __culture_gw_nycstreet_top__, __culture_gw_nycstreet_bottom__, __culture_gw_nycstreet_shoes__ and __culture_gw_nycstreet_bag__
+colorful mix-and-match Brooklyn street clothes, __culture_gw_nycstreet_top__, __culture_gw_nycstreet_bottom__, __culture_gw_nycstreet_shoes__ and __culture_gw_nycstreet_bag__
+neat tailored Upper East Side clothes, __culture_gw_nycstreet_top__, __culture_gw_nycstreet_bottom__, __culture_gw_nycstreet_shoes__ and __culture_gw_nycstreet_bag__

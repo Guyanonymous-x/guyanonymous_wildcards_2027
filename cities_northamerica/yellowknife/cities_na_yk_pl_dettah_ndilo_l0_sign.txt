@@ -1,0 +1,2 @@
+a board reading "Welcome"
+a painted board reading "Community Hall"

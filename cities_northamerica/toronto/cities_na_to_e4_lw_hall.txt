@@ -1,0 +1,3 @@
+a dim glow from overhead, both ends in shadow
+a soft even glow, the corners dim
+a low glow at the far end, long shadows elsewhere

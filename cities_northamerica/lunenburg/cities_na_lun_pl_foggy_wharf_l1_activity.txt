@@ -1,0 +1,3 @@
+__cities_na_lun_people_wharf_work__, scraping paint from a keel and looking at the blade
+__cities_na_lun_people_wharf_work_pair__, carrying a pair of oars, both looking at the way ahead
+__cities_na_lun_people_wharf_work__, counting crates and looking at a clipboard

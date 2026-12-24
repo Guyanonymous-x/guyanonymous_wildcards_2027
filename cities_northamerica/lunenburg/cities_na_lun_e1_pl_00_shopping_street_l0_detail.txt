@@ -1,0 +1,4 @@
+a crate at the curb
+a barrel
+a hitching post
+a tied bundle

@@ -1,0 +1,5 @@
+everyday Dawson City street clothes for a cool day, __culture_gw_dawstreet_hat__, __culture_gw_dawstreet_top_f__, __culture_gw_dawstreet_bottom_f__ and __culture_gw_dawstreet_shoes__
+Dawson City spring clothes, a softshell jacket in slate, open, worn over __culture_gw_dawstreet_top_f__, __culture_gw_dawstreet_bottom_f__ and __culture_gw_dawstreet_shoes__
+Dawson City fall clothes, a quilted vest in maroon, closed, worn over __culture_gw_dawstreet_top_f__, __culture_gw_dawstreet_bottom_f__ and __culture_gw_dawstreet_shoes__
+Dawson City clothes for a rainy day, a teal raincoat, zipped up, worn over __culture_gw_dawstreet_top_f__, __culture_gw_dawstreet_bottom_f__ and __culture_gw_dawstreet_shoes__
+Dawson City fall clothes, a short insulated jacket in rust orange, zipped up, worn over __culture_gw_dawstreet_top_f__, __culture_gw_dawstreet_bottom_f__ and __culture_gw_dawstreet_shoes__

@@ -1,0 +1,1 @@
+__cities_na_lv_e3_h_golf_course_home_prompt__ Its condition is shown by __cities_na_lv_e3_h_golf_course_home_condition__.

@@ -1,0 +1,4 @@
+everyday Iqaluit street clothes for a cool day, __culture_gw_iqstreet_hat__, __culture_gw_iqstreet_top__, __culture_gw_iqstreet_bottom__ and __culture_gw_iqstreet_shoes__
+Iqaluit spring clothes, an olive softshell jacket, open, worn over __culture_gw_iqstreet_top__, __culture_gw_iqstreet_bottom__ and __culture_gw_iqstreet_shoes__
+Iqaluit fall clothes, a quilted vest in maroon, closed, worn over __culture_gw_iqstreet_top__, __culture_gw_iqstreet_bottom__ and __culture_gw_iqstreet_shoes__
+Iqaluit clothes for a windy day, a teal windbreaker, zipped up, worn over __culture_gw_iqstreet_top__, __culture_gw_iqstreet_bottom__ and __culture_gw_iqstreet_shoes__

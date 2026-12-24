@@ -1,0 +1,3 @@
+__cities_na_to_e2_people_40_mix__, seated in the nearest cockpit and looking down at the crowd
+__cities_na_to_e2_people_40_pair__, seated side by side in the nearest cockpit, both looking at the lake
+__cities_na_to_e2_people_40_mix__, standing below and looking up at the riders
