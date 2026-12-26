@@ -1,0 +1,4 @@
+a lectern
+a banner reading "LEGAL DEFENCE FUND"
+a table of books
+a donation jar

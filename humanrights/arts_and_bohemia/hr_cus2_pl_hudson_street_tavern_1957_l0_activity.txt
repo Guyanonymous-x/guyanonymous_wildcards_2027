@@ -1,0 +1,3 @@
+__hr_people_1950_beat_older__, singing a folk song at a table and looking at friends
+__hr_people_1950_beat_older_pair__, at the bar, both looking at each other
+__hr_people_1950_mix__, a longshoreman, raising a glass and looking at the singer

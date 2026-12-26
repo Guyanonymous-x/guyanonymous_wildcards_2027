@@ -1,0 +1,3 @@
+__fweap_screen_look_mals_pistol_of_2002_short__
+__fweap_screen_look_mals_pistol_of_2002_medium__
+__fweap_screen_look_mals_pistol_of_2002_long__

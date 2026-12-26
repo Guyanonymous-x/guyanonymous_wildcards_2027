@@ -1,0 +1,3 @@
+__fadtoy_halma_short__
+__fadtoy_halma_medium__
+__fadtoy_halma_long__

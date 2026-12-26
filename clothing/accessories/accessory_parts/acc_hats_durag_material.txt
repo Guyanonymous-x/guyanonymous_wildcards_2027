@@ -1,0 +1,4 @@
+satin, in __comp_colour__
+silk, in __comp_colour__
+velvet, in __comp_colour__
+polyester mesh, in __comp_colour__

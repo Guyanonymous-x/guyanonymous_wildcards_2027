@@ -1,0 +1,5 @@
+__culture_gw_tr1920_beach_1920_f__
+__culture_gw_tr1920_collegiate_1920_f__
+__culture_gw_tr1920_garconne_f__
+__culture_gw_tr1920_harlem_jazz_f__
+__culture_gw_tr1920_rolled_stocking_f__

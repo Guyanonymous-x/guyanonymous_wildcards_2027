@@ -1,0 +1,3 @@
+__ferries_lines_people_passenger_1920s__, stepping off the gangway with a carpetbag in the left hand, looking at the hotel
+__ferries_lines_people_coast_worker_1920s__, lifting a milk can onto the wharf, looking down at the milk can
+__ferries_lines_people_cpr_crew_1920s__, throwing a mooring line over a piling, looking at the rope

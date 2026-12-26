@@ -1,0 +1,3 @@
+__bantoy_fingerprint_kit_short__
+__bantoy_fingerprint_kit_medium__
+__bantoy_fingerprint_kit_long__

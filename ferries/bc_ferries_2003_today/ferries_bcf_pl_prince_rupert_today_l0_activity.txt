@@ -1,0 +1,3 @@
+__ferries_bcf_people_passenger_today__, standing beside a camper in the waiting lane, looking at the ferry
+__ferries_bcf_people_crew_today__, waving a truck toward the loading ramp with the right arm, looking at the driver
+__ferries_bcf_people_passenger_today_pair__, walking along the berth toward the ferry, both looking at the forested hills

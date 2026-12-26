@@ -1,0 +1,4 @@
+wool felt, in __comp_colour__
+fur felt, in __comp_colour__
+wool felt, in black
+wool felt, in light grey

@@ -1,0 +1,3 @@
+__ferries_air_people_crew_1949__, standing on the float beside the floatplane, looking at the cabin door of the plane
+__ferries_air_people_passenger_1949__, walking along the float toward the plane with a small suitcase in the right hand, looking at the plane
+__ferries_air_people_crew_1949_pair__, standing together on the float beside the floatplane, both looking at the plane

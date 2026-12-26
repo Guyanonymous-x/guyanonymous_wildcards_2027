@@ -1073,3 +1073,4 @@ a pair of well-proportioned thermal tights, made of __acc_tights_mat_all_standar
 a pair of well-proportioned thermal tights, made of __acc_tights_mat_all_standard__. They are heavy insulating tights for cold weather. They also include __acc_tights_practical__.
 a pair of well-proportioned velvet tights, made of __acc_tights_mat_all_standard__. They are tights with a velvety surface.
 a pair of well-proportioned velvet tights, made of __acc_tights_mat_all_standard__. They are tights with a velvety surface. They also include __acc_tights_practical__.
+a pair of __acc_adjbare_standard__ 1860s striped stockings, made of __acc_tights_striped_stockings_1860s_material__. They are knee-high stockings in narrow stripes of two colours, gartered above the knee.

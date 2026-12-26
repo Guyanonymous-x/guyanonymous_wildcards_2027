@@ -1,0 +1,3 @@
+__fadtoy_zoetrope_short__
+__fadtoy_zoetrope_medium__
+__fadtoy_zoetrope_long__

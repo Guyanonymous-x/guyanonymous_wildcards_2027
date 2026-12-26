@@ -1,0 +1,2 @@
+The black and white tiles below their feet run to the bottom edge of the frame, and the painted ceiling above their heads runs to the top edge of the frame.
+The cobbles below their feet run to the bottom edge of the frame, and the timber gallery above their heads runs to the top edge of the frame.

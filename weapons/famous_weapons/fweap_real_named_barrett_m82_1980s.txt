@@ -1,0 +1,3 @@
+__fweap_real_named_barrett_m82_1980s_short__
+__fweap_real_named_barrett_m82_1980s_medium__
+__fweap_real_named_barrett_m82_1980s_long__

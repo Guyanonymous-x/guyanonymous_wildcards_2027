@@ -1,0 +1,1 @@
+an 1880 fifteen puzzle, a small square wooden tray of fifteen numbered sliding tiles and one empty space, the tray small enough to sit in the palm of a hand. __fadtoy_fifteen_puzzle_var__.

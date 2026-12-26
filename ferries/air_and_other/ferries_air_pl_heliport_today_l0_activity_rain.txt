@@ -1,0 +1,2 @@
+__ferries_air_people_passenger_today_rain__, walking across a footbridge toward the platform, looking at the helicopter
+__ferries_air_people_passenger_today_rain_pair__, standing at the rail of a footbridge, both looking at the helicopter on the pad

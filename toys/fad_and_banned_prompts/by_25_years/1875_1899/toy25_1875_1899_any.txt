@@ -1,0 +1,9 @@
+__fadtoy_brownie_figures__
+__bantoy_cap_pistol__
+__bantoy_celluloid_rattle__
+__fadtoy_fifteen_puzzle__
+__fadtoy_halma__
+__fadtoy_hand_stereoscope__
+__fadtoy_marble_pen_puzzle__
+__fadtoy_tiddledywinks__
+__fadtoy_parcheesi_named__

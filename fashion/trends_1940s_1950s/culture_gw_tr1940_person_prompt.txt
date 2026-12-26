@@ -1,0 +1,9 @@
+The picture contains one person, Shirin. Shirin is __f_create_random_woman_short_named_nohairstyle__ Shirin's hair is __culture_tr1940_hair_f__. Shirin wears __culture_gw_tr1940_f__.
+The picture contains one person, Shirin. Shirin is __f_create_random_woman_short_named_nohairstyle__ Shirin's hair is __culture_tr1940_hair_f__. Shirin wears __culture_gw_tr1940_f__, in the fashion of the 1940s.
+The picture contains one person, Shirin. Shirin is __f_create_random_woman_short_named_nohairstyle__ Shirin's hair is __culture_tr1940_hair_f__. Shirin wears __culture_gw_tr1940_f__, and __clothing_period_d1940_jewel__. Shirin carries __clothing_period_d1940_bag__. Shirin's clothes are in the fashion of the 1940s.
+The picture contains one person, Farhad. Farhad is __m_create_random_man_short_named__ Farhad wears __culture_gw_tr1940_m__.
+The picture contains one person, Farhad. Farhad is __m_create_random_man_short_named__ Farhad wears __culture_gw_tr1940_m__, in the fashion of the 1940s.
+The picture contains one person, Farhad. Farhad is __m_create_random_man_short_named__ Farhad wears __culture_gw_tr1940_m__, and __clothing_period_d1940_jewel__. Farhad carries __clothing_period_d1940_bag__. Farhad's clothes are in the fashion of the 1940s.
+The picture contains one person, Sophea. Sophea is __any_create_random_mix_10_45_45_person_short_named_nohairstyle__ Sophea's hair is __culture_tr1940_hair_f__. Sophea wears __culture_gw_tr1940_f__.
+The picture contains one person, Sophea. Sophea is __any_create_random_mix_10_45_45_person_short_named__ Sophea wears __culture_gw_tr1940_m__, in the fashion of the 1940s.
+The picture contains one person, Sophea. Sophea is __any_create_random_mix_10_45_45_person_short_named__ Sophea wears __culture_gw_tr1940_m__, and __clothing_period_d1940_jewel__. Sophea carries __clothing_period_d1940_bag__. Sophea's clothes are in the fashion of the 1940s.

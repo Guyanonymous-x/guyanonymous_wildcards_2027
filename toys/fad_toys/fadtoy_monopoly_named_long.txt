@@ -1,0 +1,1 @@
+the Monopoly game by Parker Brothers of 1935, a property-trading board game set in a busy city, its board __bg_city_board__. On the board stand __bg_token__ and __bg_token__, with __bg_building__ built on the streets, and beside it lie __bg_dice__ and __bg_money_stack__.

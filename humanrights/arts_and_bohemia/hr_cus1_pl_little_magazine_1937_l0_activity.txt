@@ -1,0 +1,3 @@
+__hr_people_1930_village__, reading a manuscript and looking at the page
+__hr_people_1930_village_pair__, arguing over a proof, a printed trial page of narrow text columns, both looking at each other
+__hr_people_1930_village__, typing and looking at the keys

@@ -1,0 +1,3 @@
+__bantoy_fidget_spinner_short__
+__bantoy_fidget_spinner_medium__
+__bantoy_fidget_spinner_long__

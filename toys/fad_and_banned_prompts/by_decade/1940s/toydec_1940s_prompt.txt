@@ -1,0 +1,4 @@
+__fadtoy_candy_path_game_prompt__
+__fadtoy_candy_path_game_named_prompt__
+__fadtoy_coil_spring_toy_prompt__
+__fadtoy_coil_spring_toy_named_prompt__

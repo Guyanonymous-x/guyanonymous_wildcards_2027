@@ -1,0 +1,3 @@
+__hr_people_1910_in_german_m__, playing the cello and looking at the score
+__hr_people_1910_in_german_m_pair__, playing violins, both looking at the conductor
+__hr_people_1910_in_german_m__, conducting and looking at the players

@@ -1,0 +1,3 @@
+__ferries_cars_people_crew_1950s__, waving a car onto the ramp with the right arm, looking at the driver
+__ferries_cars_people_passenger_1950s__, leaning on the railing of the wharf, looking at the ferry
+__ferries_cars_people_passenger_1950s_pair__, walking along the wharf toward the ferry, both looking ahead

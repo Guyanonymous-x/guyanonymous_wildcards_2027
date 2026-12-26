@@ -848,3 +848,4 @@ an orderly sculptural brooch, made of __acc_brooch_mat_all_standard__. It is a l
 an orderly sculptural brooch, made of __acc_brooch_mat_all_standard__. It is a large, art-like pin in mixed metals. It also includes __acc_brooch_practical__.
 an orderly stick pin, made of __acc_brooch_mat_all_standard__. It is a long pin with a decorative head.
 an orderly stick pin, made of __acc_brooch_mat_all_standard__. It is a long pin with a decorative head. It also includes __acc_brooch_practical__.
+__acc_adj_standard__ Whitby jet mourning brooch, made of __acc_brooch_whitby_jet_mourning_brooch_material__. It is a Victorian mourning brooch, an oval of deep black polished stone carved with flowers or a cameo, pinned at the collar.

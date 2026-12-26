@@ -1,0 +1,4 @@
+__fadtoy_fifteen_puzzle__
+__fadtoy_halma__
+__fadtoy_marble_pen_puzzle__
+__fadtoy_parcheesi_named__

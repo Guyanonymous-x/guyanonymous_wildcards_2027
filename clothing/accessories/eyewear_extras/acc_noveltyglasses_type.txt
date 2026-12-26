@@ -20,3 +20,4 @@ mirror-lens joke glasses, which is large round glasses whose lenses are bright m
 rotating-lens glasses, which is a frame with small fans in each lens that turn when blown
 stacked-lens glasses, which is a frame holding five thin lenses stacked in front of each eye like a tower
 pizza-slice glasses, which is each lens held by a frame shaped like a slice of pizza, with toppings moulded around the rim
+shutter shades, which is a plastic frame with rows of horizontal slats across the eyes in place of lenses

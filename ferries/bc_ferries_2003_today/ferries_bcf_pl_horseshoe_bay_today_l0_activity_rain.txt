@@ -1,0 +1,3 @@
+__ferries_bcf_people_passenger_today_rain__, standing beside a parked car in the lanes, looking at the mountains
+__ferries_bcf_people_crew_today_rain__, waving a line of cars toward the loading ramp with the right arm, looking at the first car
+__ferries_bcf_people_passenger_today_rain_pair__, walking along the railing by the berth, both looking at the bay

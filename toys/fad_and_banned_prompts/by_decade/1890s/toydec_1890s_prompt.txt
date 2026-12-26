@@ -1,0 +1,5 @@
+__fadtoy_brownie_figures_prompt__
+__fadtoy_brownie_figures_named_prompt__
+__bantoy_cap_pistol_prompt__
+__bantoy_celluloid_rattle_prompt__
+__fadtoy_tiddledywinks_prompt__

@@ -798,3 +798,5 @@ an orderly paisley tie, made of __acc_necktie_mat_all_standard__. It is a tie co
 an orderly paisley tie, made of __acc_necktie_mat_all_standard__. It is a tie covered in teardrop swirls. It also includes __acc_necktie_practical__.
 an orderly polka-dot tie, made of __acc_necktie_mat_all_standard__. It is a tie with a field of dots.
 an orderly polka-dot tie, made of __acc_necktie_mat_all_standard__. It is a tie with a field of dots. It also includes __acc_necktie_practical__.
+__acc_adj_standard__ four-in-hand tie, made of __acc_necktie_four_in_hand_tie_material__. It is a long tie knotted in a simple slip knot, its two ends hanging down the shirt front.
+__acc_adj_standard__ hand-painted tie, made of __acc_necktie_hand_painted_tie_material__. It is a wide 1940s tie painted by hand with a bold picture, such as palm trees, a sunset or a leaping fish.

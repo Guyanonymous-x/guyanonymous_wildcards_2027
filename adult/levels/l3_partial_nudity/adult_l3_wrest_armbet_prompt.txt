@@ -1,0 +1,5 @@
+__adult_l3_wrest_armbet_1950s_prompt__
+__adult_l3_wrest_armbet_1970s_prompt__
+__adult_l3_wrest_armbet_1980s_prompt__
+__adult_l3_wrest_armbet_2000s_prompt__
+__adult_l3_wrest_armbet_2020s_prompt__

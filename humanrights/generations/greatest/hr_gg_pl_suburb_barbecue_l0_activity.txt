@@ -1,0 +1,3 @@
+__hr_people_1950_suburban__, turning hamburgers on the grill and looking at the meat
+__hr_people_1950_suburban_pair__, relaxing in the lawn chairs, both looking at the grill
+__hr_people_1950_suburban__, carrying a plate of buns across the lawn and looking at the table

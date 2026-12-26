@@ -1,0 +1,3 @@
+__ferries_lines_people_passenger__, walking up the gangway with a suitcase in the right hand, looking up at the steamer
+__ferries_lines_people_cpr_crew__, standing at the foot of the gangway taking tickets from the passengers, looking at the tickets
+__ferries_lines_people_passenger_pair__, standing between the columns of the terminal, both looking at the steamer

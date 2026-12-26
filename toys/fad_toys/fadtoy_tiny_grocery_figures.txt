@@ -1,0 +1,3 @@
+__fadtoy_tiny_grocery_figures_short__
+__fadtoy_tiny_grocery_figures_medium__
+__fadtoy_tiny_grocery_figures_long__

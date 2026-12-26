@@ -1,0 +1,1 @@
+__loc_odd_spiral_island_2000_clean__ The location is __loc_odd_spiral_island_2000_condition__. The loose items include __loc_odd_spiral_island_2000_items__.

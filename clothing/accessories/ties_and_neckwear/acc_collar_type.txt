@@ -37,3 +37,5 @@ neoprene collar, which is a soft stretch band of neoprene fabric with a hook-and
 plush novelty collar, which is a thick tube of plush fabric with a hook-and-loop closure, soft and puffy
 harness collar, which is a collar connected to a chest harness by a vertical strap, worn as part of a leather body harness
 breakaway collar, which is a stretchy fabric band with a safety clip that releases if the collar is pulled
+detachable wing collar, which is a tall, stiffly starched band collar whose two front points fold down into small wings, fastened to a collarless shirt with collar studs
+stiff club collar, which is a starched turn-down collar with rounded front corners, fastened to a collarless shirt with collar studs

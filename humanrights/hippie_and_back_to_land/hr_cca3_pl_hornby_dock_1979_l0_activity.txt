@@ -1,0 +1,3 @@
+__hr_people_1970_homestead__, throwing a line to the dock and looking at the piling
+__hr_people_1970_homestead_pair__, unloading crates of fish, both looking at the crates
+__hr_people_1970_homestead__, waiting on the dock and looking at the boat

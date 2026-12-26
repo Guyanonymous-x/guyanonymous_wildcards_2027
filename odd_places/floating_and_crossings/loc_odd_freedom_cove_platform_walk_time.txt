@@ -1,0 +1,2 @@
+Work on the platforms runs from first light, when the greenhouses are opened, to dusk, when the generator or the solar batteries take over the lights
+__loc_time_of_day__

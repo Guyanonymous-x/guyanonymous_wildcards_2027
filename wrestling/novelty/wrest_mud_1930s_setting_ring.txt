@@ -1,0 +1,3 @@
+the drill hall of a city armory of the 1930s, its floor set up for a night of mud wrestling bouts, __wrest_mud_region__. It is a square pit boxed in by low wooden planks with ropes on posts around it, filled with thick brown mud.
+a crowded city sports arena of the 1930s, a mud ring in the middle of the floor, __wrest_mud_region__. It is a wrestling ring with three ropes on iron posts, its floor covered a foot deep in wet gray-brown clay mud over a tarpaulin.
+the infield of a minor-league ballpark of the 1930s on a summer evening, a mud ring set up on the grass, __wrest_mud_region__. It is a square pit boxed in by low wooden planks with ropes on posts around it, filled with thick brown mud.

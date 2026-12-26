@@ -1,0 +1,3 @@
+__hr_people_1950_beat__, reading a poem in the window and looking at it
+__hr_people_1950_beat_pair__, on the sidewalk, both looking at each other
+__hr_people_1950_beat__, playing a bongo drum and looking at the crowd

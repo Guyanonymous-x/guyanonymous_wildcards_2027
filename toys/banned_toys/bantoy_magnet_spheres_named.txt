@@ -1,0 +1,3 @@
+__bantoy_magnet_spheres_named_short__
+__bantoy_magnet_spheres_named_medium__
+__bantoy_magnet_spheres_named_long__

@@ -1,0 +1,3 @@
+__fadtoy_fifteen_puzzle_short__
+__fadtoy_fifteen_puzzle_medium__
+__fadtoy_fifteen_puzzle_long__

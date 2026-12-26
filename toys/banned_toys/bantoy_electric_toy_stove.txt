@@ -1,0 +1,3 @@
+__bantoy_electric_toy_stove_short__
+__bantoy_electric_toy_stove_medium__
+__bantoy_electric_toy_stove_long__

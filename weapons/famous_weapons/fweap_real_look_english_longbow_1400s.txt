@@ -1,0 +1,3 @@
+__fweap_real_look_english_longbow_1400s_short__
+__fweap_real_look_english_longbow_1400s_medium__
+__fweap_real_look_english_longbow_1400s_long__

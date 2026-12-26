@@ -1,0 +1,3 @@
+the grandstand arena of a county fair of the 1950s, a mud wrestling exhibition set up in front of the bleachers, __wrest_mud_region__. It is a square pen of hay bales with a rope strung around it on wooden posts, filled with thick brown mud over a canvas sheet.
+the grassy quad of a college campus of the 1950s during a spring field day, a mud pit dug in the middle, __wrest_mud_region__. It is a shallow pit dug in the grass and flooded with a garden hose into a deep brown mud, its edges marked with white chalk.
+a canvas carnival tent of the 1950s on the edge of a midway, a mud pit inside, __wrest_mud_region__. It is a square pen of hay bales with a rope strung around it on wooden posts, filled with thick brown mud over a canvas sheet.

@@ -1,0 +1,3 @@
+__ferries_air_people_crew_ferry_today__, waving a car down the ramp onto the barge with the right arm, looking at the driver
+__ferries_air_people_passenger_today__, standing beside a parked pickup truck at the top of the ramp, looking at the barge
+__ferries_air_people_passenger_today_pair__, walking down the ramp onto the barge, both looking at the island across the channel

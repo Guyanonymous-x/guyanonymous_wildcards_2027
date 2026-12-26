@@ -1,0 +1,8 @@
+__hr_people_1910_wr_pair__
+__hr_people_1970_wr_pair__
+__hr_people_1980_wr_pair__
+__hr_people_1990_wr_pair__
+__hr_people_2010_wr_pair__
+__hr_people_1850_wr_older_pair__
+__hr_people_1920_wr_older_pair__
+__hr_people_1930_wr_older_pair__

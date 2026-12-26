@@ -1,0 +1,5 @@
+__fadtoy_fifteen_puzzle_prompt__
+__fadtoy_halma_prompt__
+__fadtoy_marble_pen_puzzle_prompt__
+__fadtoy_marble_pen_puzzle_named_prompt__
+__fadtoy_parcheesi_named_prompt__

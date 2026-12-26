@@ -1,0 +1,3 @@
+__bantoy_snack_eating_doll_short__
+__bantoy_snack_eating_doll_medium__
+__bantoy_snack_eating_doll_long__

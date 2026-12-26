@@ -1,0 +1,3 @@
+__fadtoy_puzzle_cube_short__
+__fadtoy_puzzle_cube_medium__
+__fadtoy_puzzle_cube_long__

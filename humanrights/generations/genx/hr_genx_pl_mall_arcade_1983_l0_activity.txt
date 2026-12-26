@@ -1,0 +1,3 @@
+__hr_people_1980_mall__, gripping a joystick and looking at the screen
+__hr_people_1980_mall_pair__, crowded around one cabinet, both looking at the screen
+__hr_people_1980_mall__, feeding quarters into a slot and looking at the coin door

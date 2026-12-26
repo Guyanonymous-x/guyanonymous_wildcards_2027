@@ -1,12 +1,12 @@
-Guyanonymous' Wildcards 2027: Faiths and Festivals v4.0
+Guyanonymous' Wildcards 2027: Faiths and Festivals v5.0
 =======================================================
 
-File: Guyanonymous_Wildcards_2027_Faiths_v4.0.zip (version v4.0)
-An add-on. Needs: People v4.0, Clothing v4.0 and Helpers v4.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Faiths_v5.0.zip (version v5.0)
+An add-on. Needs: People v5.0, Clothing v5.0 and Helpers v5.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: each faith's own lists (places by world region, aspects, overviews, practices, objects, garments, worldviews, afterlife, divine), holidays, festivals and days, holy figures, symbols and art, legends, myths and cults, fantasy folk and classes.
 
-25,237 lists in 24 folders. 1,592 of them end in _prompt: each of those builds a whole prompt.
+25,251 lists in 24 folders. 1,592 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
   faith (17,395)
@@ -16,7 +16,7 @@ Top folders (lists in each):
   holy_figures (1,433)
   legends_myths_cults (1,200)
   pickers (15)
-  shared_pieces (71)
+  shared_pieces (85)
   symbols_and_art (1,009)
 
 Good first ones:
@@ -30,7 +30,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __fa_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_faiths_v4.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __fa_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_faiths_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

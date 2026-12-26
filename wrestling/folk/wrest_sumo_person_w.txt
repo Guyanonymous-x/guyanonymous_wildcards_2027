@@ -1,0 +1,3 @@
+__wrest_make_sumo_heavy_w__
+__wrest_make_sumo_light_w__
+__wrest_make_veteran_w__

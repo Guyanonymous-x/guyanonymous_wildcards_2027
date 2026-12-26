@@ -1,0 +1,3 @@
+__fadtoy_marble_pen_puzzle_named_short__
+__fadtoy_marble_pen_puzzle_named_medium__
+__fadtoy_marble_pen_puzzle_named_long__

@@ -1,0 +1,3 @@
+__ferries_bcf_people_passenger_today_rain__, leaning on the railing with both forearms, looking out at the islands
+__ferries_bcf_people_passenger_today_rain__, sitting on a bench with a paper coffee cup in the right hand, looking at the water
+__ferries_bcf_people_passenger_today_rain_pair__, standing at the railing, both looking back at the wake

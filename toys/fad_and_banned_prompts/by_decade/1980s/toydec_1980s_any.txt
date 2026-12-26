@@ -1,0 +1,5 @@
+__bantoy_pump_water_blaster__
+__fadtoy_puzzle_cube__
+__bantoy_realistic_toy_gun__
+__fadtoy_cabbage_patch_kids_named__
+__fadtoy_trivial_pursuit_named__

@@ -1,0 +1,3 @@
+__fadtoy_bean_plush_short__
+__fadtoy_bean_plush_medium__
+__fadtoy_bean_plush_long__

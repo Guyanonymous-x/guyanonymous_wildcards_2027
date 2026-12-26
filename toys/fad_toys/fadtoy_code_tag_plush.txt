@@ -1,0 +1,3 @@
+__fadtoy_code_tag_plush_short__
+__fadtoy_code_tag_plush_medium__
+__fadtoy_code_tag_plush_long__

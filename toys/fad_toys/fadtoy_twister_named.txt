@@ -1,0 +1,3 @@
+__fadtoy_twister_named_short__
+__fadtoy_twister_named_medium__
+__fadtoy_twister_named_long__

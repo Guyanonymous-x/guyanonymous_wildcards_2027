@@ -1,0 +1,2 @@
+The park floats in the harbor through day and night, open to anyone walking the quay above it
+__loc_time_of_day__

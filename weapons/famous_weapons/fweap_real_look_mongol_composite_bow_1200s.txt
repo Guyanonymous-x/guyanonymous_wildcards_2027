@@ -1,0 +1,3 @@
+__fweap_real_look_mongol_composite_bow_1200s_short__
+__fweap_real_look_mongol_composite_bow_1200s_medium__
+__fweap_real_look_mongol_composite_bow_1200s_long__

@@ -1,0 +1,3 @@
+__bantoy_fast_food_toy_ball_short__
+__bantoy_fast_food_toy_ball_medium__
+__bantoy_fast_food_toy_ball_long__

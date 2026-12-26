@@ -1,0 +1,4 @@
+__bantoy_pea_shooter_prompt__
+__fadtoy_spool_and_stick_set_prompt__
+__fadtoy_spool_and_stick_set_named_prompt__
+__fadtoy_raggedy_ann_named_prompt__

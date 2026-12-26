@@ -27,7 +27,7 @@ a receding hairline with short hair brushed forward
 a short side-parted cut with tapered sides, air-dried and natural
 a receding hairline with short hair brushed forward
 a conservative short cut brushed to one side
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a receding hairline with short hair brushed forward
 a wet-look combed-back cut with short sides
 a receding hairline with short hair brushed forward
@@ -43,7 +43,7 @@ a mid fade with loose curls on top, neatly combed
 a thinning top with a short buzzed horseshoe of hair
 a short tapered curly cut, with a sharp lineup along the forehead
 a conservative short cut brushed to one side
-a medium curly mop top, with a clean razor-cut neckline
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, with a clean razor-cut neckline
 a comb-over covering a thinning top
 a messy textured crop with choppy layers
 a uniform clipper cut with a faint taper
@@ -104,7 +104,7 @@ an ivy league cut with a short side part, styled with matte clay
 a short side-parted cut with tapered sides
 a short back-and-sides cut with a tidy top, neatly combed
 a short caesar cut with a straight fringe, neatly combed
-a medium curly mop top, slicked with a little pomade
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, slicked with a little pomade
 a short business cut with a clean neckline
 a classic gentleman's cut with a deep side part, with a clean razor-cut neckline
 a classic crew cut with short tapered sides and a slightly longer top, neatly combed
@@ -213,7 +213,7 @@ a side-parted cut with soft curls on top, neatly combed
 a side-parted cut with soft curls on top, with a clean razor-cut neckline
 a side-parted cut with soft curls on top
 slicked-back curls laid flat, air-dried and natural
-a medium curly mop top, air-dried and natural
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, air-dried and natural
 a classic gentleman's cut with a deep side part, styled with matte clay
 a short caesar cut with a straight fringe
 a receding hairline with short hair brushed forward
@@ -439,7 +439,7 @@ a neat scissor-cut with short layers
 a neat side part with scissor-cut length on top, neatly combed
 a skin fade with a defined curl crop
 a short tapered curly cut
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a receding hairline with short hair brushed forward
 a comb-over covering a thinning top
 a side-parted cut with soft curls on top
@@ -499,7 +499,7 @@ a neat side part with scissor-cut length on top
 a side-parted cut with soft curls on top
 a classic gentleman's cut with a deep side part, styled with matte clay
 a receding hairline with short hair brushed forward
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 an ivy league cut with a short side part, styled with matte clay
 an ivy league cut with a short side part, air-dried and natural
 a thinning top with a short buzzed horseshoe of hair
@@ -585,7 +585,7 @@ slicked-back curls laid flat
 a short cut with visible thinning on top
 a side-parted cut with soft curls on top, styled with matte clay
 a thinning top with a short buzzed horseshoe of hair
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a military-style high-and-tight buzz
 a comb-over covering a thinning top
 a close buzz cut with an even length all over
@@ -767,7 +767,7 @@ slicked-back curls laid flat
 a close buzz cut with an even length all over
 a medium side-swept cut with natural movement
 a mid fade with loose curls on top
-a medium curly mop top, styled with matte clay
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, styled with matte clay
 an ivy league cut with a short side part, styled with matte clay
 a medium side-swept cut with natural movement, neatly combed
 short hair thinning at the crown and temples
@@ -895,7 +895,7 @@ an ivy league cut with a short side part, air-dried and natural
 a side-swept comb-over with short sides
 a short side-parted cut with tapered sides
 a classic gentleman's cut with a deep side part, air-dried and natural
-a medium curly mop top, air-dried and natural
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, air-dried and natural
 a classic crew cut with short tapered sides and a slightly longer top
 a comb-over covering a thinning top
 a military-style high-and-tight buzz
@@ -998,3 +998,10 @@ short hair thinning at the crown and temples
 a wet-look combed-back cut with short sides
 a neat scissor-cut with short layers, styled with matte clay
 a low taper fade with a textured top and a side part
+a slicked center part, the hair parted sharply down the center and slicked flat with heavy pomade to a mirror shine
+center-parted hair slicked with pomade, smooth and gleaming
+slicked-back hair, close to the head, hard and glossy with pomade, with a razor-sharp center part
+a perm, tight curls sprayed high above the forehead
+a teased mane, long layered hair teased into a massive volume, stiff with hairspray, cascading over the shoulders
+teased hair, backcombed sky-high and sprayed stiff
+long, voluminous teased hair framing the face

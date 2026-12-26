@@ -1,0 +1,1 @@
+The location is a reaction ferry on the Skeena River near Kitselas, British Columbia, a ferry pushed across by the river current along an overhead cable, with a walk-on aerial cable car hung on its own cable beside it. Its materials are __loc_odd_kitselas_reaction_ferry_materials__. __loc_odd_kitselas_reaction_ferry_light__. __loc_odd_kitselas_reaction_ferry_signature__.

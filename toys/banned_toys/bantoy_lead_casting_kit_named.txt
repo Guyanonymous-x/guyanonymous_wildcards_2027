@@ -1,0 +1,3 @@
+__bantoy_lead_casting_kit_named_short__
+__bantoy_lead_casting_kit_named_medium__
+__bantoy_lead_casting_kit_named_long__

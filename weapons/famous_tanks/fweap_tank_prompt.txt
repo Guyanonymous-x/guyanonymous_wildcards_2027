@@ -1,0 +1,6 @@
+__fweap_screen_tank_named_prompt__
+__fweap_screen_tank_look_prompt__
+__fweap_screen_tank_inuse_prompt__
+__fweap_real_tank_named_prompt__
+__fweap_real_tank_look_prompt__
+__fweap_real_tank_inuse_prompt__

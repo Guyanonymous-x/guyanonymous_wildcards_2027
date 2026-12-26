@@ -1,0 +1,6 @@
+__fweap_screen_bow_named_prompt__
+__fweap_screen_bow_look_prompt__
+__fweap_screen_bow_inuse_prompt__
+__fweap_real_bow_named_prompt__
+__fweap_real_bow_look_prompt__
+__fweap_real_bow_inuse_prompt__

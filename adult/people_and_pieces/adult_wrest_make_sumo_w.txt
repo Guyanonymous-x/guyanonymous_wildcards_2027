@@ -1,0 +1,2 @@
+__adult_wrest_make_sumo_heavy_w__
+__adult_wrest_make_sumo_light_w__

@@ -1,0 +1,1 @@
+A retro arcade bar in 2018, rows of restored upright arcade cabinets and pinball machines, a long bar with taps along one wall, neon signs reading "GAME OVER" and "COLD BEER". The ground is __hr_xen_pl_barcade_2018_l0_surface__. Details include __hr_xen_pl_barcade_2018_l0_detail__. The light is __hr_lw_neon__.

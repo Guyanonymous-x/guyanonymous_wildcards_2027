@@ -1,0 +1,3 @@
+__fadtoy_furry_talking_robot_named_short__
+__fadtoy_furry_talking_robot_named_medium__
+__fadtoy_furry_talking_robot_named_long__

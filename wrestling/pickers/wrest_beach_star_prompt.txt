@@ -1,0 +1,3 @@
+__wrest_beach_2000s_star_prompt__
+__wrest_beach_2010s_star_prompt__
+__wrest_beach_2020s_star_prompt__

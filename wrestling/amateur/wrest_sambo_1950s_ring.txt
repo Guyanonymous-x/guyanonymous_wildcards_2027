@@ -1,0 +1,2 @@
+It is a square of canvas-covered mats with a painted circle in the middle and a red border.
+It is a row of canvas mats pushed together on the polished floor.

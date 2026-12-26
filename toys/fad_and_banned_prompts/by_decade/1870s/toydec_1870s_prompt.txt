@@ -1,0 +1,2 @@
+__fadtoy_hand_stereoscope_prompt__
+__fadtoy_hand_stereoscope_named_prompt__

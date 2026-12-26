@@ -1,0 +1,4 @@
+cotton, in red and white
+wool, in __comp_colour__ and white
+cotton, in black and white
+silk, in __comp_colour__ and cream

@@ -1,0 +1,3 @@
+__hr_people_1960_hippie__, selling crafts at a table and looking at a buyer
+__hr_people_1960_hippie_pair__, walking, both looking at a bookstore window
+__hr_people_1960_antiwar__, handing out leaflets and looking at a passerby

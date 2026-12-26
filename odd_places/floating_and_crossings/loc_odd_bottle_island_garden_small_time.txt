@@ -1,0 +1,2 @@
+The little island floats through every hour, tugging gently on its rope with each breeze
+__loc_time_of_day__

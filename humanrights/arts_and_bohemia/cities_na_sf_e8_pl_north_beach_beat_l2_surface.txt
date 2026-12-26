@@ -1,0 +1,2 @@
+clipped grass
+a paved path through turf

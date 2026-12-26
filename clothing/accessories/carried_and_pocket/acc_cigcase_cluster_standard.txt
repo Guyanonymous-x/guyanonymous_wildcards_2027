@@ -748,3 +748,4 @@ an orderly novelty printed cigarette case, made of __acc_cigcase_mat_all_standar
 an orderly novelty printed cigarette case, made of __acc_cigcase_mat_all_standard__. It is a case with a playful printed lid. It also includes __acc_cigcase_practical__.
 an orderly wooden cigarette case, made of __acc_cigcase_mat_all_standard__. It is a case turned from fine wood.
 an orderly wooden cigarette case, made of __acc_cigcase_mat_all_standard__. It is a case turned from fine wood. It also includes __acc_cigcase_practical__.
+__acc_adj_standard__ long cigarette holder, made of __acc_cigcase_cigarette_holder_material__. It is a slim tube about thirty centimetres long that holds a cigarette at its tip, as carried in the 1920s.

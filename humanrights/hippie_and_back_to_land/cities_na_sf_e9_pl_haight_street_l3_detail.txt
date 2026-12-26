@@ -1,0 +1,3 @@
+a ticket window
+a parking meter
+a fire hydrant

@@ -1,0 +1,3 @@
+__hr_people_1970_homestead__, pulling carrots and looking at the soil
+__hr_people_1970_homestead_pair__, carrying a basket, both looking at the path
+__hr_people_1970_homestead__, picking tomatoes and looking at the vine

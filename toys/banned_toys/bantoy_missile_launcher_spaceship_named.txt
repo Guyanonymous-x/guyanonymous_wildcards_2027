@@ -1,0 +1,3 @@
+__bantoy_missile_launcher_spaceship_named_short__
+__bantoy_missile_launcher_spaceship_named_medium__
+__bantoy_missile_launcher_spaceship_named_long__

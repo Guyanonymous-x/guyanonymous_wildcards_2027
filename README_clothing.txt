@@ -1,15 +1,15 @@
-Guyanonymous' Wildcards 2027: Clothing v4.0
+Guyanonymous' Wildcards 2027: Clothing v5.0
 ===========================================
 
-File: Guyanonymous_Wildcards_2027_CORE_Clothing_v4.0.zip (version v4.0)
-Part of the core: People, Clothing and Helpers are always installed together, all three at v4.0.
+File: Guyanonymous_Wildcards_2027_CORE_Clothing_v5.0.zip (version v5.0)
+Part of the core: People, Clothing and Helpers are always installed together, all three at v5.0.
 
 What it holds: all clothing: garments, accessories, costumes, uniforms, period dress, onesies, occasions, costume nudity, and the makers and whole-person prompts that dress people (dressed_people, dressed_looks by sex and age band).
 
-18,038 lists in 76 folders. 629 of them end in _prompt: each of those builds a whole prompt.
+20,796 lists in 77 folders. 632 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
-  accessories (3,410)
+  accessories (3,449)
   by_body (247)
   costume_nudity (521)
   costumes (1,590)
@@ -22,11 +22,12 @@ Top folders (lists in each):
   medical_wear (186)
   occasions (719)
   onesies (864)
-  period (497)
+  period (510)
   shared_pieces (3)
   uniforms (884)
   work_and_activity (603)
-  world_and_everyday_dress (2,148)
+  world_and_everyday_dress (2,309)
+  wrestling (2,545)
 
 Good first ones:
   __acc_prompt__
@@ -40,7 +41,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __acc_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_clothing_v4.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __acc_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_clothing_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

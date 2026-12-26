@@ -1,0 +1,3 @@
+__ferries_lines_people_passenger__, carrying a picnic basket up the gangway, looking at the deck above
+__ferries_lines_people_union_crew__, pushing a loaded baggage cart along the wharf, looking ahead along the planks
+__ferries_lines_people_coast_worker__, waiting by a pile of crates with a duffel bag over the left shoulder, looking at the steamer

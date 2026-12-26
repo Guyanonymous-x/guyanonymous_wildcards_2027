@@ -873,3 +873,4 @@ an orderly tonneau watch, made of __acc_watch_mat_all_standard__. It has a barre
 an orderly tonneau watch, made of __acc_watch_mat_all_standard__. It has a barrel-shaped case. It also includes __acc_watch_practical__.
 an orderly world-time watch, made of __acc_watch_mat_all_standard__. It shows the time in many cities at once.
 an orderly world-time watch, made of __acc_watch_mat_all_standard__. It shows the time in many cities at once. It also includes __acc_watch_practical__.
+__acc_adj_standard__ trench wristwatch, made of __acc_watch_trench_wristwatch_material__. It is a First World War wristwatch with a round case, wire lugs and a pierced metal grille over the glass.

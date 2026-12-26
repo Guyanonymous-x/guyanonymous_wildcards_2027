@@ -1,0 +1,3 @@
+__ferries_dogwood_people_cafeteria_1970s__, setting a plate of fried eggs, bacon and toast on the counter, looking at the next passenger in line
+__ferries_dogwood_people_passenger_1970s__, sliding a tray along the tray rail, looking at the menu board
+__ferries_dogwood_people_passenger_1970s_pair__, sitting at a table by the window over plates of breakfast, both looking out at the water

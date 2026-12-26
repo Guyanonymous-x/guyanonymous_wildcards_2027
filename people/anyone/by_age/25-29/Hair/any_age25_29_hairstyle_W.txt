@@ -207,7 +207,7 @@ collarbone-length hair with choppy textured layers, wispy see-through bangs, wit
 a graduated stacked bob, long side-swept bangs, worn loose and down
 mid-back-length hair with soft U-shaped layers at the back, long side-swept bangs, with a deep side part
 mid-back-length hair with long flowing layers, covered loosely by a headscarf with a few strands showing at the front
-shoulder-length hair with a soft graduated shape, in a sleek low chignon
+shoulder-length hair with a soft graduated shape, in a sleek low chignon, a smooth coiled bun at the nape
 mid-back-length hair with wispy feathered ends, with a deep side part
 mid-back-length hair with a V-shaped cut at the back, wispy see-through bangs, air-dried and loosely tousled
 shoulder-length hair with long soft layers, long side-swept bangs, slightly messy as if freshly woken
@@ -376,7 +376,7 @@ twin pigtails style
 collarbone-length hair with blunt one-length ends, face-framing pieces at the front, in a long braid down the back
 a rounded layered chin-length bob, air-dried and loosely tousled
 mid-back-length hair with very subtle layers, curtain bangs parted in the middle, twisted into a low bun at the nape
-collarbone-length hair with long soft layers, in a sleek low chignon
+collarbone-length hair with long soft layers, in a sleek low chignon, a smooth coiled bun at the nape
 mid-back-length hair with long face-framing layers, twisted into a low bun at the nape
 waist-length hair with soft U-shaped layers at the back, worn loose and down
 mid-back-length hair with long flowing layers, a soft fringe brushed to one side, with a deep side part
@@ -537,7 +537,7 @@ mid-back-length hair with a V-shaped cut at the back, a soft fringe brushed to o
 waist-length hair with a V-shaped cut at the back, worn loose and down
 mid-back-length hair with long face-framing layers, face-framing pieces at the front, tucked behind the ears
 collarbone-length hair with heavy blunt ends and a sharp part, swept back off the face
-vintage finger waves
+vintage finger waves, glossy S-shaped ridges set in even rows close to the head
 shoulder-length hair with long soft layers, with a deep side part
 shoulder-length hair with heavy blunt ends and a sharp part, wispy see-through bangs, worn loose and down
 waist-length hair with thick heavy ends, tucked behind the ears
@@ -783,7 +783,7 @@ a burst fade blended into a medium-length top, tousled and messy
 a rockabilly pompadour with a defined sweep, slicked with a little pomade
 medium-length hair pushed back from the forehead
 medium-length tousled hair falling over the ears
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 a burst fade blended into a medium-length top, neatly combed
 a top knot with a short fade at the sides, slicked with a little pomade
 a uniform clipper cut with a faint taper
@@ -827,7 +827,7 @@ a short caesar cut with a straight fringe, with a clean razor-cut neckline
 a classic crew cut with short tapered sides and a slightly longer top, air-dried and natural
 a long slicked-back style behind the ears, tousled and messy
 a voluminous quiff swept up and back
-a high pompadour with tight sides, air-dried and natural
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides, air-dried and natural
 a mid skin fade with a swept-back top
 a short business cut with a clean neckline, with a clean razor-cut neckline
 short hair thinning at the crown and temples
@@ -913,7 +913,7 @@ a mid skin fade with a swept-back top, slicked with a little pomade
 a short side-parted cut with tapered sides, with a clean razor-cut neckline
 a messy textured crop with choppy layers, styled with matte clay
 long layered hair with a center part, styled with matte clay
-a high pompadour with tight sides, tousled and messy
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides, tousled and messy
 a short cropped cut with a forward-swept fringe, styled with matte clay
 a short back-and-sides cut with a tidy top, neatly combed
 a short back-and-sides cut with a tidy top, styled with matte clay
@@ -979,3 +979,51 @@ a messy textured crop with choppy layers, with a sharp lineup along the forehead
 a disconnected undercut with long hair on top, slicked with a little pomade
 a short back-and-sides cut with a tidy top, with a sharp lineup along the forehead
 shoulder-length hair worn loose behind the ears, styled with matte clay
+a large, padded low chignon, a heavy bun at the nape inside a black silk-chenille hairnet with a fine diamond mesh, parted down the center and waved softly over the temples
+a low netted chignon, a bun at the nape held in a hairnet, drawn back from a center part, with velvet ribbon streamers hanging from it down the back
+a large, low-slung chignon, a bun at the nape held in a fine dark net
+a heavy padded chignon, a bun of added false hair at the back inside a fine hairnet, with the hair smoothed flat over the crown
+a voluminous braided and rolled chignon, a bun padded out with hidden hairpieces, with long glossy ringlets falling over one shoulder
+braided coils piled high on the crown over hidden pads, with glossy corkscrew ringlets falling past the collarbone over one shoulder
+a tall chignon, a high bun on the back of the head, with shoulder-length corkscrew ringlets hanging down at the back
+a tall tower of crimped waves and braided coils, with long spiraling ringlets down the back and small diamond star hairpins
+crimped waves brushed up over a pad at the forehead, with a tall braided bun on the crown and corkscrew ringlets trailing behind one ear
+an updo gathered up at the back, with thick corkscrew ringlets resting on the shoulders
+a full, rounded pompadour, the hair brushed softly up from the forehead, sides and nape over hidden pads and coiled at the top of the head, with loose wisps around the face
+a full pompadour, the hair swept up high from the forehead under a fine black horsehair net
+a swept-up pompadour, the hair piled high above the forehead, with soft curls framing the face
+a voluminous pompadour, puffed out wide around the face and coiled in a knot on the crown
+an Eton crop, a very short cut tapered close at the back, with sharp points curving forward onto the cheeks in flat spit curls, small curls pressed flat against the skin
+a shingled bob, a short bob tapered close at the back, with the ends curling forward onto the cheeks
+Victory Rolls, two hollow rolls of hair pinned above the temples from a side part, with the back hair gathered into a crocheted snood hairnet at the nape
+Victory Rolls, two smooth, hollow, cylindrical rolls of hair pinned above the forehead
+Victory Rolls, two even, hollow rolls of hair framing the forehead, with the back hair curled
+a snood, a rhinestone-studded mesh hairnet holding the lower curls behind the shoulders, with the hair set in deep, glossy curls
+a bouffant flip, backcombed high and smooth at the crown, with the chin-length ends curled outward
+a towering bouffant flip, teased high into a rounded shape and lacquered with hairspray, with the ends curled outward
+a five-point cut, a crisp, geometric pixie cut with five sharp points at the nape
+a perm, voluminous spiral curls with tall, hairspray-stiff bangs
+a perm, teased high above the forehead into a tall, upright, sprayed fringe
+a perm, a tall, spray-set crown of curls
+big teased hair, lacquered and standing high above the forehead
+a swoop bang, flat-ironed hair with a sweeping side bang that covers one eye, with horizontal neon-pink striped hair extensions
+a swoop bang, flat-ironed straight hair with the bang swept across one eye
+Marcel waves, a chin-length bob pressed with heated tongs into deep, glossy, even waves, ridge after ridge
+a teased crown, the hair backcombed high at the top of the head, with long side-swept bangs
+a blowout, the hair blow-dried into big, tousled, voluminous waves
+voluminous teased waves, full at the crown
+a slicked center part, the hair parted sharply down the center and slicked flat with heavy pomade to a mirror shine
+center-parted hair slicked with pomade, smooth and gleaming
+slicked-back hair, close to the head, hard and glossy with pomade, with a razor-sharp center part
+a shaggy mop-top, brushed forward into full bangs that graze the eyebrows and cover the ears
+a rounded mop-top, with long bangs on the brow and thick sideburns in front of the ears
+a perm, tight curls sprayed high above the forehead
+a teased mane, long layered hair teased into a massive volume, stiff with hairspray, cascading over the shoulders
+teased hair, backcombed sky-high and sprayed stiff
+long, voluminous teased hair framing the face
+a swoop bang, glossy flat-ironed hair with dramatic side-swept bangs that sweep across one eye
+a swoop bang, long side-swept bangs over one eye, with the back cut short and choppy
+pomade waves, side-parted hair combed into deep, glossy waves
+pomade waves, sleek, waved and glossy
+pomade waves, short at the sides, combed back from a side part in smooth waves
+a teased crown, the hair backcombed up at the crown, with a long side-swept fringe

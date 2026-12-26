@@ -1,0 +1,3 @@
+__adult_l3_wrest_oilsheet_1990s_prompt__
+__adult_l3_wrest_oilsheet_2000s_prompt__
+__adult_l3_wrest_oilsheet_2020s_prompt__

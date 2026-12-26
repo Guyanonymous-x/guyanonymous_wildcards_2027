@@ -1,0 +1,5 @@
+__culture_gw_tr1950_bullet_bra_f__
+__culture_gw_tr1950_capri_f__
+__culture_gw_tr1950_poodle_skirt_f__
+__culture_gw_tr1950_sweater_girl_f__
+__culture_gw_tr1950_wiggle_dress_f__

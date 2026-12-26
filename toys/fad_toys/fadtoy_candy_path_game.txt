@@ -1,0 +1,3 @@
+__fadtoy_candy_path_game_short__
+__fadtoy_candy_path_game_medium__
+__fadtoy_candy_path_game_long__

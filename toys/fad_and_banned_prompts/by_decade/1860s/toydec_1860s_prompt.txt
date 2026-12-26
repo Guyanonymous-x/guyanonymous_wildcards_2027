@@ -1,0 +1,4 @@
+__fadtoy_checkered_life_game_prompt__
+__fadtoy_checkered_life_game_named_prompt__
+__fadtoy_interlocking_blocks_prompt__
+__fadtoy_interlocking_blocks_named_prompt__

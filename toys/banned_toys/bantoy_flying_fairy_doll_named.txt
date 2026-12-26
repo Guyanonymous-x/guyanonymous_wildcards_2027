@@ -1,0 +1,3 @@
+__bantoy_flying_fairy_doll_named_short__
+__bantoy_flying_fairy_doll_named_medium__
+__bantoy_flying_fairy_doll_named_long__

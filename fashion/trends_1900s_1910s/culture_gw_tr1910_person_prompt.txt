@@ -1,0 +1,9 @@
+The picture contains one person, Nayeli. Nayeli is __f_create_random_woman_short_named_nohairstyle__ Nayeli's hair is __culture_tr1910_hair_f__. Nayeli wears __culture_gw_tr1910_f__.
+The picture contains one person, Nayeli. Nayeli is __f_create_random_woman_short_named_nohairstyle__ Nayeli's hair is __culture_tr1910_hair_f__. Nayeli wears __culture_gw_tr1910_f__, in the fashion of the 1910s.
+The picture contains one person, Nayeli. Nayeli is __f_create_random_woman_short_named_nohairstyle__ Nayeli's hair is __culture_tr1910_hair_f__. Nayeli wears __culture_gw_tr1910_f__, and __clothing_period_d1910_jewel__. Nayeli carries __clothing_period_d1910_bag__. Nayeli's clothes are in the fashion of the 1910s.
+The picture contains one person, Karim. Karim is __m_create_random_man_short_named__ Karim wears __culture_gw_tr1910_m__.
+The picture contains one person, Karim. Karim is __m_create_random_man_short_named__ Karim wears __culture_gw_tr1910_m__, in the fashion of the 1910s.
+The picture contains one person, Karim. Karim is __m_create_random_man_short_named__ Karim wears __culture_gw_tr1910_m__, and __clothing_period_d1910_jewel__. Karim carries __clothing_period_d1910_bag__. Karim's clothes are in the fashion of the 1910s.
+The picture contains one person, Linh. Linh is __any_create_random_mix_10_45_45_person_short_named_nohairstyle__ Linh's hair is __culture_tr1910_hair_f__. Linh wears __culture_gw_tr1910_f__.
+The picture contains one person, Linh. Linh is __any_create_random_mix_10_45_45_person_short_named__ Linh wears __culture_gw_tr1910_m__, in the fashion of the 1910s.
+The picture contains one person, Linh. Linh is __any_create_random_mix_10_45_45_person_short_named__ Linh wears __culture_gw_tr1910_m__, and __clothing_period_d1910_jewel__. Linh carries __clothing_period_d1910_bag__. Linh's clothes are in the fashion of the 1910s.

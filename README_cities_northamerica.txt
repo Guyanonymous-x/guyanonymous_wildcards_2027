@@ -1,8 +1,8 @@
-Guyanonymous' Wildcards 2027: Cities North America v4.0
+Guyanonymous' Wildcards 2027: Cities North America v5.0
 =======================================================
 
-File: Guyanonymous_Wildcards_2027_Cities_NorthAmerica_v4.0.zip (version v4.0)
-An add-on. Needs: People v4.0, Clothing v4.0 and Helpers v4.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Cities_NorthAmerica_v5.0.zip (version v5.0)
+An add-on. Needs: People v5.0, Clothing v5.0 and Helpers v5.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: 30 North American cities and towns, 31,536 lists, one folder per city. Canada (16): Toronto, Victoria, Vancouver, Montreal, Quebec City, Vulcan (Alberta), Drumheller, Iqaluit, Churchill, Dawson City, Barkerville, Yellowknife, Lunenburg, St. John's, Lytton and Africville. United States (13): New York, Los Angeles, Las Vegas, New Orleans, San Francisco, Seattle, Portland, Santa Fe, Savannah, Key West, Juneau, Utqiagvik and Leavenworth. Mexico (1): Mexico City.
 
@@ -51,7 +51,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __cities_na_pick_place__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_cities_northamerica_v4.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __cities_na_pick_place__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_cities_northamerica_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

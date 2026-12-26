@@ -1,0 +1,1 @@
+__loc_odd_big_bar_cable_chair_clean__ The location is __loc_odd_big_bar_cable_chair_condition__. The loose items include __loc_odd_big_bar_cable_chair_items__.

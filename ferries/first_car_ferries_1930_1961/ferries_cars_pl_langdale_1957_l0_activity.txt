@@ -1,0 +1,3 @@
+__ferries_cars_people_passenger_1950s__, standing beside a car in the waiting line, looking at the ferry
+__ferries_cars_people_crew_1950s__, waving the line of cars toward the ramp with the right arm, looking at the first car
+__ferries_cars_people_passenger_1950s_pair__, walking across the lot toward the dock, both looking at the water

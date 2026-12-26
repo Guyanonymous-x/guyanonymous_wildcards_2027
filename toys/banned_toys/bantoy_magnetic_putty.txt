@@ -1,0 +1,3 @@
+__bantoy_magnetic_putty_short__
+__bantoy_magnetic_putty_medium__
+__bantoy_magnetic_putty_long__

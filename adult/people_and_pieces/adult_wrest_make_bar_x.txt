@@ -1,0 +1,6 @@
+__adult_wrest_make_pro_brawler_x__
+__adult_wrest_make_pro_power_x__
+__adult_wrest_make_veteran_x__
+__adult_wrest_make_am_middle_x__
+__adult_wrest_make_am_heavy_x__
+__adult_wrest_make_folk_stocky_x__

@@ -1,0 +1,3 @@
+__wrest_make_am_middle_any__
+__wrest_make_am_heavy_any__
+__wrest_make_folk_stocky_any__

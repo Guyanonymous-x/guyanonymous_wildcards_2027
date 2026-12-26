@@ -1,0 +1,3 @@
+__ferries_cars_people_passenger_1930s__, standing beside a parked car, looking at the ferry
+__ferries_cars_people_crew_1930s__, waving a car down the ramp with the right arm, looking at the driver
+__ferries_cars_people_passenger_1930s_pair__, walking down the ramp toward the car deck, both looking at the water

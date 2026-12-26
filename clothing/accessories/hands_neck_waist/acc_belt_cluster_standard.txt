@@ -798,3 +798,6 @@ an orderly western belt, made of __acc_belt_mat_all_standard__. It is a tooled b
 an orderly western belt, made of __acc_belt_mat_all_standard__. It is a tooled belt with a big oval buckle and silver tips. It also includes __acc_belt_practical__.
 an orderly woven stretch belt, made of __acc_belt_mat_all_standard__. It is a flexible woven belt with no holes.
 an orderly woven stretch belt, made of __acc_belt_mat_all_standard__. It is a flexible woven belt with no holes. It also includes __acc_belt_practical__.
+__acc_adj_standard__ Swiss waist belt, made of __acc_belt_swiss_waist_corselet_belt_material__. It is an 1860s wide corselet belt laced over a blouse, coming to a point above and below the waist at the front.
+__acc_adj_standard__ Sam Browne belt, made of __acc_belt_sam_browne_belt_material__. It is a wide officer's belt with a narrower strap crossing from the belt over the right shoulder, fastened with brass buckles.
+__acc_adj_standard__ studded belt, made of __acc_belt_studded_belt_material__. It is a wide belt set with rows of small metal pyramid studs, worn loose on the hips.

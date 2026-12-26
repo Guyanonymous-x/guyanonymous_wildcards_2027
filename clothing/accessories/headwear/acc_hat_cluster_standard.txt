@@ -1058,3 +1058,7 @@ an orderly trapper hat, made of __acc_hat_mat_f6_standard__. It is a fur-lined h
 an orderly trucker cap, made of __acc_hat_mat_f2_standard__. It has a high foam-front crown with a mesh back and a slightly curved visor. It adjusts at the back with a leather strap with a brass buckle.
 an orderly turban, made of __acc_hat_mat_f1_standard__. It is a draped, wrapped hat gathered at the front into soft folds.
 an orderly turban, made of __acc_hat_mat_f1_standard__. It is a draped, wrapped hat gathered at the front into soft folds. It also includes __acc_hat_practical__.
+__acc_adj_standard__ space-age helmet hat, made of __acc_hats_space_helmet_hat_material__. It has a smooth round crown that covers the head and ears, with a cut-out opening for the face, in the 1960s couture style.
+__acc_adj_standard__ fitted cap, made of __acc_hats_fitted_cap_material__. It is a six-panel baseball cap with a closed, sized back and a flat, stiff brim, with an embroidered emblem on the front.
+__acc_adj_standard__ durag, made of __acc_hats_durag_material__. It is a close-fitting cloth cap tied snugly over the head with a centre seam down the crown and two long tails hanging down the back of the neck.
+__acc_adj_standard__ pink knit protest hat, made of __acc_hats_pink_knit_protest_hat_material__. It is a simple hand-knit hat made from a flat rectangle, its two top corners standing up as pointed cat ears, as worn at the women's marches of 2017.

@@ -1,0 +1,3 @@
+__wrest_egypt_oldkingdom_match_prompt__
+__wrest_egypt_middlekingdom_match_prompt__
+__wrest_egypt_newkingdom_match_prompt__

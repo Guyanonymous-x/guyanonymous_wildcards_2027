@@ -1,0 +1,3 @@
+__ferries_lines_people_coast_worker__, wheeling a hand truck of salmon cases toward the steamer, looking at the gangway
+__ferries_lines_people_coast_worker_pair__, mending a fishing net on the wharf, both looking at the net
+__ferries_lines_people_union_crew__, swinging a sling of cases aboard with the cargo boom, looking up at the load

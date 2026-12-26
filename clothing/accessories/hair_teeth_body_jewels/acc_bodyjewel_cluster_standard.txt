@@ -848,3 +848,4 @@ an orderly thigh chain, made of __acc_bodyjewel_mat_all_standard__. It is a deli
 an orderly thigh chain, made of __acc_bodyjewel_mat_all_standard__. It is a delicate chain worn round the thigh. It also includes __acc_bodyjewel_practical__.
 an orderly tongue barbell, made of __acc_bodyjewel_mat_all_standard__. It is a straight bar with two ball ends.
 an orderly tongue barbell, made of __acc_bodyjewel_mat_all_standard__. It is a straight bar with two ball ends. It also includes __acc_bodyjewel_practical__.
+__acc_adj_standard__ navel ring, made of __acc_bodyjewel_navel_ring_material__. It is a small curved bar or hoop through a piercing at the top of the navel.

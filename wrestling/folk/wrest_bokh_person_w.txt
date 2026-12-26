@@ -1,0 +1,5 @@
+__wrest_make_folk_stocky_w__
+__wrest_make_am_light_w__
+__wrest_make_am_middle_w__
+__wrest_make_am_heavy_w__
+__wrest_make_veteran_w__

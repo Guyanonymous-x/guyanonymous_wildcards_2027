@@ -1,0 +1,4 @@
+__wrest_grappling_1990s_star_prompt__
+__wrest_grappling_2000s_star_prompt__
+__wrest_grappling_2010s_star_prompt__
+__wrest_grappling_2020s_star_prompt__

@@ -1,0 +1,3 @@
+__fadtoy_egg_digital_pet_short__
+__fadtoy_egg_digital_pet_medium__
+__fadtoy_egg_digital_pet_long__

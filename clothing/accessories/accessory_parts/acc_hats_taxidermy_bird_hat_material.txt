@@ -1,0 +1,3 @@
+wool felt with a whole stuffed bird, in __comp_colour__
+straw with a whole stuffed bird, in __comp_colour__
+velvet with a whole stuffed bird, in __comp_colour__

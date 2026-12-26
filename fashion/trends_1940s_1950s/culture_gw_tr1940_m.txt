@@ -1,0 +1,4 @@
+__culture_gw_tr1940_bold_look_m__
+__culture_gw_tr1940_ike_jacket_m__
+__culture_gw_tr1940_utility_suit_m__
+__culture_gw_tr1940_victory_suit_m__

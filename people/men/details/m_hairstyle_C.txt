@@ -14,13 +14,13 @@ shoulder-length hair worn loose behind the ears
 slicked-back curls laid flat
 a textured French crop with a short straight fringe, with a sharp lineup along the forehead
 a classic gentleman's cut with a deep side part
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a burst fade blended into a medium-length top, slicked with a little pomade
 a mid skin fade with a swept-back top, air-dried and natural
 a short cut with visible thinning on top
 a skin fade with a tidy comb-over top
 a classic crew cut with short tapered sides and a slightly longer top
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 a very short number-two buzz cut
 a high fade with a curly top
 a thinning top with a short buzzed horseshoe of hair
@@ -57,7 +57,7 @@ a medium side-swept cut with natural movement
 a short tapered curly cut
 a curly quiff with tapered sides, tousled and messy
 a low taper fade with a textured top and a side part
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a side-parted cut with soft curls on top
 a short cut with visible thinning on top
 a curly ponytail
@@ -69,9 +69,9 @@ a side-parted cut with soft curls on top
 a high fade with a curly top
 a short tapered curly cut, slicked with a little pomade
 a thinning top with a short buzzed horseshoe of hair
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a mid skin fade with a swept-back top, styled with matte clay
-a medium curly mop top, neatly combed
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, neatly combed
 a low taper fade with a textured top and a side part
 a curly crop with a tapered neckline
 a receding hairline with short hair brushed forward
@@ -82,7 +82,7 @@ a thinning top with a short buzzed horseshoe of hair
 a classic gentleman's cut with a deep side part
 a short tapered curly cut, neatly combed
 a curly quiff with tapered sides
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a skin fade with a defined curl crop
 a short back-and-sides cut with a tidy top, slicked with a little pomade
 ear-length curtains parted in the middle
@@ -103,7 +103,7 @@ a long slicked-back style behind the ears, tousled and messy
 a curly ponytail, air-dried and natural
 a temple fade with a short pompadour top, with a clean razor-cut neckline
 a medium-length wavy shag, air-dried and natural
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a short caesar cut with a straight fringe
 a classic crew cut with short tapered sides and a slightly longer top, slicked with a little pomade
 a very short number-two buzz cut
@@ -139,15 +139,15 @@ a classic crew cut with short tapered sides and a slightly longer top
 long curly hair falling past the shoulders, with a clean razor-cut neckline
 short hair thinning at the crown and temples
 long curly hair falling past the shoulders
-a high pompadour with tight sides, slicked with a little pomade
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides, slicked with a little pomade
 an undercut with a braided section on top, air-dried and natural
 short hair thinning at the crown and temples
 a mid fade with loose curls on top
 a receding hairline with short hair brushed forward
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a thinning top with a short buzzed horseshoe of hair
 a conservative short cut brushed to one side
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a side-parted cut with soft curls on top, neatly combed
 a messy textured crop with choppy layers
 a short cut with visible thinning on top
@@ -238,7 +238,7 @@ a mid fade with loose curls on top, with a sharp lineup along the forehead
 shoulder-length curls worn loose
 a thinning top with a short buzzed horseshoe of hair
 a long mullet falling over the nape, with a clean razor-cut neckline
-a medium curly mop top, air-dried and natural
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, air-dried and natural
 a curly quiff with tapered sides
 a mid skin fade with a swept-back top, with a clean razor-cut neckline
 a medium side-swept cut with natural movement
@@ -256,8 +256,8 @@ medium-length curls falling over the ears, neatly combed
 a neat side part with scissor-cut length on top
 a comb-over covering a thinning top
 a thinning top with a short buzzed horseshoe of hair
-a high pompadour with tight sides
-a medium curly mop top
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a close buzz cut with an even length all over
 a military-style high-and-tight buzz
 slicked-back curls laid flat
@@ -278,7 +278,7 @@ long curly hair falling past the shoulders, air-dried and natural
 a thinning top with a short buzzed horseshoe of hair
 a side-parted cut with soft curls on top
 a long slicked-back style behind the ears, air-dried and natural
-a high pompadour with tight sides, with a sharp lineup along the forehead
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides, with a sharp lineup along the forehead
 a long slicked-back style behind the ears, slicked with a little pomade
 short hair thinning at the crown and temples
 a messy textured crop with choppy layers
@@ -294,7 +294,7 @@ a military-style high-and-tight buzz
 a messy textured crop with choppy layers, with a clean razor-cut neckline
 a conservative short cut brushed to one side, tousled and messy
 slicked-back curls laid flat, styled with matte clay
-a medium curly mop top, with a sharp lineup along the forehead
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, with a sharp lineup along the forehead
 a short back-and-sides cut with a tidy top
 slicked-back curls laid flat
 a thinning top with a short buzzed horseshoe of hair
@@ -330,9 +330,9 @@ a drop fade with a messy textured fringe
 a comb-over covering a thinning top
 a thinning top with a short buzzed horseshoe of hair
 slicked-back hair combed straight back
-a medium curly mop top, styled with matte clay
-a medium curly mop top
-a medium curly mop top, tousled and messy
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, styled with matte clay
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, tousled and messy
 long hair falling past the shoulders
 a short business cut with a clean neckline
 slicked-back curls laid flat, neatly combed
@@ -393,7 +393,7 @@ a very short number-two buzz cut
 a mid fade with loose curls on top, with a clean razor-cut neckline
 a side-swept comb-over with short sides
 short hair thinning at the crown and temples
-a medium curly mop top, air-dried and natural
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, air-dried and natural
 a medium side-swept cut with natural movement
 medium-length hair pushed back from the forehead
 short hair thinning at the crown and temples
@@ -486,7 +486,7 @@ a burst fade blended into a medium-length top, air-dried and natural
 shoulder-length hair worn loose behind the ears, styled with matte clay
 a shaved-sides undercut with a swept top
 a curly mullet
-a high pompadour with tight sides, neatly combed
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides, neatly combed
 a side-parted cut with soft curls on top
 a neat scissor-cut with short layers, styled with matte clay
 a conservative short cut brushed to one side
@@ -556,7 +556,7 @@ a medium side-swept cut with natural movement
 slicked-back hair combed straight back
 a neat scissor-cut with short layers
 medium-length hair pushed back from the forehead
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a messy man bun with shaved sides, slicked with a little pomade
 a neat side part with scissor-cut length on top, styled with matte clay
 a high fade with a curly top
@@ -565,7 +565,7 @@ a skin fade with a tidy comb-over top, slicked with a little pomade
 a side-swept comb-over with short sides
 a short cut with visible thinning on top
 a skin fade with a tidy comb-over top, neatly combed
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a thinning top with a short buzzed horseshoe of hair
 a short caesar cut with a straight fringe
 a side-parted cut with soft curls on top
@@ -637,9 +637,9 @@ long curly hair falling past the shoulders
 a short tapered curly cut
 medium-length hair pushed back from the forehead, slicked with a little pomade
 a very short number-two buzz cut
-a medium curly mop top, styled with matte clay
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, styled with matte clay
 an undercut with a braided section on top
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a wet-look combed-back cut with short sides, with a sharp lineup along the forehead
 a skin fade with a defined curl crop
 a shaved-sides undercut with a swept top
@@ -711,7 +711,7 @@ a messy man bun with shaved sides
 a high fade with a curly top, air-dried and natural
 a curly quiff with tapered sides, slicked with a little pomade
 a short business cut with a clean neckline
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 long hair tied in a low ponytail, slicked with a little pomade
 medium-length curls falling over the ears, with a sharp lineup along the forehead
 a short side-parted cut with tapered sides, neatly combed
@@ -734,7 +734,7 @@ a medium side-swept cut with natural movement, tousled and messy
 a short caesar cut with a straight fringe
 short hair thinning at the crown and temples
 a mid fade with loose curls on top
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a textured French crop with a short straight fringe
 a neat scissor-cut with short layers, air-dried and natural
 a mid fade with loose curls on top
@@ -747,7 +747,7 @@ a taper fade with a slicked-back top
 a high fade with a curly top, air-dried and natural
 a mid fade with loose curls on top
 a temple fade with a short pompadour top, air-dried and natural
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a short business cut with a clean neckline, slicked with a little pomade
 a top knot with a short fade at the sides, with a clean razor-cut neckline
 medium-length curls falling over the ears
@@ -783,13 +783,13 @@ a classic crew cut with short tapered sides and a slightly longer top
 slicked-back hair combed straight back, air-dried and natural
 a side-parted cut with soft curls on top
 a short cut with visible thinning on top
-a high pompadour with tight sides, tousled and messy
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides, tousled and messy
 an ivy league cut with a short side part, with a clean razor-cut neckline
 long curly hair falling past the shoulders
 a skin fade with a tidy comb-over top, with a clean razor-cut neckline
 a jaw-length layered cut with a loose part, air-dried and natural
 a comb-over covering a thinning top
-a medium curly mop top, neatly combed
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, neatly combed
 a neat side part with scissor-cut length on top
 a side-swept comb-over with short sides
 a short back-and-sides cut with a tidy top
@@ -869,7 +869,7 @@ long layered hair with a center part, slicked with a little pomade
 a thinning top with a short buzzed horseshoe of hair
 a thinning top with a short buzzed horseshoe of hair
 shoulder-length curls worn loose
-a high pompadour with tight sides, slicked with a little pomade
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides, slicked with a little pomade
 a short back-and-sides cut with a tidy top, styled with matte clay
 a comb-over covering a thinning top
 a textured quiff with a short taper
@@ -879,7 +879,7 @@ long layered hair with a center part, slicked with a little pomade
 a side-parted cut with soft curls on top
 a short tapered curly cut, neatly combed
 a short side-parted cut with tapered sides
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 short hair thinning at the crown and temples
 a short side-parted cut with tapered sides, neatly combed
 a messy textured crop with choppy layers
@@ -913,7 +913,7 @@ a temple fade with a short pompadour top
 a thinning top with a short buzzed horseshoe of hair
 a burst fade blended into a medium-length top
 an ivy league cut with a short side part
-a medium curly mop top, neatly combed
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, neatly combed
 shoulder-length curls worn loose
 a classic crew cut with short tapered sides and a slightly longer top, neatly combed
 a combed-back undercut, neatly combed
@@ -966,7 +966,7 @@ a long slicked-back style behind the ears
 a conservative short cut brushed to one side
 short hair thinning at the crown and temples
 a curly quiff with tapered sides
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a uniform clipper cut with a faint taper
 a medium side-swept cut with natural movement
 long curly hair falling past the shoulders, air-dried and natural
@@ -998,3 +998,10 @@ a side-swept comb-over with short sides
 a military-style high-and-tight buzz
 a short cut with visible thinning on top
 a skin fade with a defined curl crop, with a sharp lineup along the forehead
+a slicked center part, the hair parted sharply down the center and slicked flat with heavy pomade to a mirror shine
+center-parted hair slicked with pomade, smooth and gleaming
+slicked-back hair, close to the head, hard and glossy with pomade, with a razor-sharp center part
+a perm, tight curls sprayed high above the forehead
+a teased mane, long layered hair teased into a massive volume, stiff with hairspray, cascading over the shoulders
+teased hair, backcombed sky-high and sprayed stiff
+long, voluminous teased hair framing the face

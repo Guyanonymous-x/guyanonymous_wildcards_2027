@@ -1,0 +1,4 @@
+__wrest_canaria_1500s_match_prompt__
+__wrest_gouren_1500s_match_prompt__
+__wrest_ringen_1500s_match_prompt__
+__wrest_sumo_1500s_match_prompt__

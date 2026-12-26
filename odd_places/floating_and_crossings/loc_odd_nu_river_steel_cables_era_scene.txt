@@ -1,0 +1,1 @@
+__loc_odd_nu_river_steel_cables_clean__ The location is __loc_odd_nu_river_steel_cables_condition__. The loose items include __loc_odd_nu_river_steel_cables_items__.

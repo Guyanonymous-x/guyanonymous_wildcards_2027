@@ -1,0 +1,5 @@
+__fweap_blade_prompt__
+__fweap_bow_prompt__
+__fweap_firearm_prompt__
+__fweap_heavy_prompt__
+__fweap_tank_prompt__

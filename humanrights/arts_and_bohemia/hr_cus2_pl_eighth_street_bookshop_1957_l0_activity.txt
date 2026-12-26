@@ -1,0 +1,3 @@
+__hr_people_1950_beat__, reading a new novel at the table and looking at the page
+__hr_people_1950_beat_pair__, both looking at the window
+__hr_people_1950_beat__, coming out with a book and looking at the street

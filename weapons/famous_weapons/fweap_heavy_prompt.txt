@@ -1,0 +1,6 @@
+__fweap_screen_heavy_named_prompt__
+__fweap_screen_heavy_look_prompt__
+__fweap_screen_heavy_inuse_prompt__
+__fweap_real_heavy_named_prompt__
+__fweap_real_heavy_look_prompt__
+__fweap_real_heavy_inuse_prompt__

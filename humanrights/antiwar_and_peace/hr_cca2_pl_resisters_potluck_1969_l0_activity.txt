@@ -1,0 +1,3 @@
+__hr_people_1960_toronto__, pointing at the map and looking at a newcomer
+__hr_people_1960_young_pair__, passing a casserole, both looking at the dish
+__hr_people_1960_young_mix__, reading a pamphlet and looking at the page

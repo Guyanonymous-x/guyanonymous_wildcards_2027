@@ -1,0 +1,8 @@
+__fadtoy_candy_path_game__
+__fadtoy_coil_spring_toy__
+__bantoy_electric_toy_stove__
+__bantoy_lead_casting_kit__
+__bantoy_sparking_ray_gun__
+__fadtoy_wooden_yoyo__
+__fadtoy_monopoly_named__
+__fadtoy_shirley_temple_doll_named__

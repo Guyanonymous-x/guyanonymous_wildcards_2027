@@ -1,0 +1,6 @@
+__adult_wrest_make_pro_brawler_x__
+__adult_wrest_make_pro_flyer_x__
+__adult_wrest_make_pro_giant_x__
+__adult_wrest_make_pro_power_x__
+__adult_wrest_make_pro_sculpted_x__
+__adult_wrest_make_veteran_x__

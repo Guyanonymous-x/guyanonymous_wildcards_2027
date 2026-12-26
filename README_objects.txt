@@ -1,8 +1,8 @@
-Guyanonymous' Wildcards 2027: Objects v4.0
+Guyanonymous' Wildcards 2027: Objects v5.0
 ==========================================
 
-File: Guyanonymous_Wildcards_2027_Objects_v4.0.zip (version v4.0)
-An add-on. Needs: People v4.0, Clothing v4.0 and Helpers v4.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Objects_v5.0.zip (version v5.0)
+An add-on. Needs: People v5.0, Clothing v5.0 and Helpers v5.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: everyday objects by material, building fixtures, brands, camera gear, devices, art and craft, tools and gear, African art, collections and curios, luck and charms, bones and traces, print and paper, food, drink and smokes.
 
@@ -38,7 +38,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __ad_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_objects_v4.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __ad_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_objects_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

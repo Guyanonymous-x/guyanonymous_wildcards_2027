@@ -1,0 +1,3 @@
+__fadtoy_checkered_life_game_short__
+__fadtoy_checkered_life_game_medium__
+__fadtoy_checkered_life_game_long__

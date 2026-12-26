@@ -45,9 +45,9 @@ a neat scissor-cut with short layers
 a long slicked-back style behind the ears
 long layered hair with a center part, neatly combed
 a comb-over covering a thinning top
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 a skin fade with a tidy comb-over top
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 a long slicked-back style behind the ears
 a drop fade with a messy textured fringe, styled with matte clay
 a conservative short cut brushed to one side
@@ -135,7 +135,7 @@ a combed-back undercut
 a messy textured crop with choppy layers, styled with matte clay
 a classic gentleman's cut with a deep side part
 a thinning top with a short buzzed horseshoe of hair
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 short hair thinning at the crown and temples
 a neat scissor-cut with short layers, styled with matte clay
 a short cropped cut with a forward-swept fringe, slicked with a little pomade
@@ -149,7 +149,7 @@ slicked-back hair combed straight back
 a short caesar cut with a straight fringe
 a close buzz cut with an even length all over
 a skin fade with a tidy comb-over top
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 a temple fade with a short pompadour top
 a textured quiff with a short taper
 a skin fade with a tidy comb-over top
@@ -204,7 +204,7 @@ a temple fade with a short pompadour top, slicked with a little pomade
 a shaved-sides undercut with a swept top
 short hair thinning at the crown and temples
 a thinning top with a short buzzed horseshoe of hair
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 a disconnected undercut with long hair on top
 a wet-look combed-back cut with short sides
 a burst fade blended into a medium-length top
@@ -998,3 +998,18 @@ a mid skin fade with a swept-back top
 a burst fade blended into a medium-length top
 a neat scissor-cut with short layers
 shoulder-length hair worn loose behind the ears, styled with matte clay
+a slicked center part, the hair parted sharply down the center and slicked flat with heavy pomade to a mirror shine
+center-parted hair slicked with pomade, smooth and gleaming
+slicked-back hair, close to the head, hard and glossy with pomade, with a razor-sharp center part
+a shaggy mop-top, brushed forward into full bangs that graze the eyebrows and cover the ears
+a rounded mop-top, with long bangs on the brow and thick sideburns in front of the ears
+a perm, tight curls sprayed high above the forehead
+a teased mane, long layered hair teased into a massive volume, stiff with hairspray, cascading over the shoulders
+teased hair, backcombed sky-high and sprayed stiff
+long, voluminous teased hair framing the face
+a swoop bang, glossy flat-ironed hair with dramatic side-swept bangs that sweep across one eye
+a swoop bang, long side-swept bangs over one eye, with the back cut short and choppy
+pomade waves, side-parted hair combed into deep, glossy waves
+pomade waves, sleek, waved and glossy
+pomade waves, short at the sides, combed back from a side part in smooth waves
+a teased crown, the hair backcombed up at the crown, with a long side-swept fringe

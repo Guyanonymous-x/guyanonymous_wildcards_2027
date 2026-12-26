@@ -1,0 +1,3 @@
+__hr_people_1920_village__, knocking on the door and looking at the slot
+__hr_people_1920_village_pair__, on the steps, both looking at the door
+__hr_people_1920_village__, glancing back up the street and looking at the corner

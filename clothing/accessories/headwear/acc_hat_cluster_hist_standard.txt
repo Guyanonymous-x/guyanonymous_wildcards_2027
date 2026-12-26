@@ -1006,3 +1006,14 @@ an orderly sou'wester, made of __acc_hat_mat_hist_standard__. It is a brimmed oi
 an orderly sou'wester, made of __acc_hat_mat_hist_standard__. It is a brimmed oilskin rain hat, longer at the back. __acc_hat_trim_standard__
 an orderly tricorne, made of __acc_hat_mat_hist_standard__. It is a hat with the brim turned up on three sides.
 an orderly tricorne, made of __acc_hat_mat_hist_standard__. It is a hat with the brim turned up on three sides. __acc_hat_trim_standard__
+a balanced spoon bonnet, made of __acc_hats_spoon_bonnet_material__. It is an 1860s bonnet whose narrow brim rises in a tall spoon shape above the forehead, filled inside with small flowers and lace, and tied under the chin with wide ribbons.
+a balanced 1860s porkpie hat, made of __acc_hats_porkpie_hat_1860s_material__. It is a small women's hat with a low flat crown and a narrow turned-up brim, tipped forward over the brow and trimmed with a short feather at one side.
+a balanced slouch hat, made of __acc_hats_slouch_hat_material__. It is an 1860s hat with a soft rounded crown and a wide brim that droops at the sides, one side sometimes pinned up.
+a balanced tilted 1870s hat, made of __acc_hats_tilted_hat_1870s_material__. It is a small hat with a shallow crown and a narrow brim, set far forward over the brow above a high bun of hair, trimmed with ribbon loops and flowers at the back.
+a balanced 1880s bird hat, made of __acc_hats_taxidermy_bird_hat_material__. It is a tall-crowned hat with a whole stuffed bird perched on the front of the crown, its wings spread wide and its glass eyes shining.
+a balanced 1880s plume hat, made of __acc_hats_plume_hat_material__. It is a high-crowned hat with a medium brim, and three tall curling ostrich plumes rise from a band at the front of the crown.
+a balanced crush opera hat, made of __acc_hats_crush_opera_hat_material__. It is a tall top hat with a matte surface that folds flat on a hidden steel spring frame and pops back up with a tap on the brim.
+a balanced merry widow hat, made of __acc_hats_merry_widow_hat_material__. It is an enormous 1908 hat with a brim wider than the shoulders, heaped with curling ostrich plumes and pinned to a high pile of hair.
+a balanced motoring veil hood, made of __acc_hats_motoring_veil_hood_material__. It is a flat cap or small hat with a long sheer veil drawn down over the face and wrapped around the neck, knotted under the chin against road dust, as worn in open cars around 1905.
+a balanced doll hat, made of __acc_hats_doll_hat_material__. It is a tiny 1930s hat no bigger than a saucer, tipped far forward over one eye and held on with an elastic band behind the head, often with a short net veil.
+a balanced halo hat, made of __acc_hats_halo_hat_material__. It is a 1930s hat set at the back of the head, its round upturned brim standing in a circle around the face.

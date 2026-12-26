@@ -1,0 +1,3 @@
+__cities_na_vi_e3_people_miner__, coming ashore among a crowd of passengers and looking at the town ahead
+__cities_na_vi_e3_people_miner_pair__, standing side by side with their baggage, both looking toward the fort
+__cities_na_vi_e3_people_chinese__, stepping onto land and looking up at the hills

@@ -898,3 +898,6 @@ an orderly snood, made of __acc_hairpiece_mat_all_standard__. It is a bag-like n
 an orderly snood, made of __acc_hairpiece_mat_all_standard__. It is a bag-like net worn at the back of the head. It also includes __acc_hairpiece_practical__.
 an orderly tiara, made of __acc_hairpiece_mat_all_standard__. It is a jewelled band worn on the head.
 an orderly tiara, made of __acc_hairpiece_mat_all_standard__. It is a jewelled band worn on the head. It also includes __acc_hairpiece_practical__.
+__acc_adj_standard__ long hatpin, made of __acc_hairpiece_long_hatpin_material__. It is a pin about twenty-five centimetres long with an ornamental head, pushed through the hat and the hair to hold a large hat in place.
+__acc_adj_standard__ garland tiara, made of __acc_hairpiece_garland_tiara_material__. It is an Edwardian tiara worked as a lacy garland of leaves, ribbon bows and swags, set low on the head.
+__acc_adj_standard__ bandeau headpiece, made of __acc_hairpiece_banded_bandeau_headpiece_material__. It is a 1920s band worn low across the forehead and around the head, often with a feather or jewel at one side.

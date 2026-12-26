@@ -1,0 +1,1 @@
+a 1960s hot plate bug maker, a toy heater of bare metal that bakes molds filled with liquid plastic goop into rubbery bugs, about as wide as a forearm is long. __bantoy_hot_plate_bug_maker_var__.

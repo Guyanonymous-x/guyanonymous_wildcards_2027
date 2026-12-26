@@ -1,0 +1,3 @@
+__odd_people_uros__
+__odd_people_uros_pair__
+__odd_people_uros_three__

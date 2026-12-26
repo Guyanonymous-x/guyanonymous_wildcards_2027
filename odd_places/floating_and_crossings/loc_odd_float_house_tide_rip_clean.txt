@@ -1,0 +1,1 @@
+The location is a float house under tow in a tide rip on the British Columbia coast, a small wooden house on a raft of cedar logs pulled behind a tugboat through a channel of fast churning water. Its materials are __loc_odd_float_house_tide_rip_materials__. __loc_odd_float_house_tide_rip_light__. __loc_odd_float_house_tide_rip_signature__.

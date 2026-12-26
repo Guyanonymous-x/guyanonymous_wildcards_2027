@@ -1,0 +1,3 @@
+__ferries_canoes_people_journeys__, standing in a canoe just offshore and asking the hosts for permission to come ashore, looking at the people on the beach
+__ferries_canoes_people_journeys_pair__, standing at the waterline to welcome the canoes, both looking at the nearest canoe
+__ferries_canoes_people_journeys__, beating a hand drum and singing, looking out at the canoes

@@ -1,0 +1,3 @@
+__hr_people_1980_va_rain__, closing an umbrella and looking at a shop window
+__hr_people_1980_va_rain_pair__, walking arm in arm, both looking at each other
+__hr_people_1980_va_village__, waiting at the bus stop and looking at the street

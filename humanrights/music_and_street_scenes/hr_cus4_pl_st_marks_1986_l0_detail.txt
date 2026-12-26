@@ -1,0 +1,4 @@
+record shops
+racks of leather jackets
+a sidewalk vendor
+gig posters reading "HARDCORE MATINEE"

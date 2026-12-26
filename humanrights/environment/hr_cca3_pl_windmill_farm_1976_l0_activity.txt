@@ -1,0 +1,3 @@
+__hr_people_1970_homestead__, on the ladder, bolting a blade and looking at the windmill
+__hr_people_1970_homestead_pair__, carrying a solar panel, both looking at the frame
+__hr_people_1970_homestead__, checking a gauge and looking at the needle

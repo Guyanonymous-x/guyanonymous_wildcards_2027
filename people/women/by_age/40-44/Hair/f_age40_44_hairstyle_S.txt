@@ -124,7 +124,7 @@ mid-back-length hair with long face-framing layers, tucked behind the ears
 mid-back-length hair with long face-framing layers, blunt full bangs, pinned up in a claw-clip updo
 waist-length hair with wispy feathered ends, with a deep side part
 mid-back-length hair with very subtle layers, pulled up into a high ponytail
-waist-length hair with thick heavy ends, long side-swept bangs, in a sleek low chignon
+waist-length hair with thick heavy ends, long side-swept bangs, in a sleek low chignon, a smooth coiled bun at the nape
 mid-back-length hair with a V-shaped cut at the back, long side-swept bangs, worn loose and down
 shoulder-length hair with blunt one-length ends, with a deep side part
 mid-back-length hair with thick heavy ends, with a deep side part
@@ -137,7 +137,7 @@ a rounded layered chin-length bob, with a center part
 shoulder-length hair with face-framing layers and curtain bangs, windblown and tousled
 waist-length hair with soft U-shaped layers at the back, curtain bangs parted in the middle, with a center part
 shoulder-length hair with a wolf-style layered cut, face-framing pieces at the front, held back with a headband
-waist-length hair with thick heavy ends, face-framing pieces at the front, in a sleek low chignon
+waist-length hair with thick heavy ends, face-framing pieces at the front, in a sleek low chignon, a smooth coiled bun at the nape
 mid-back-length hair with wispy feathered ends, pulled back into a low ponytail
 mid-back-length hair with thick heavy ends, wispy see-through bangs, worn half up with a clip
 mid-back-length hair with blunt one-length ends, worn loose and down
@@ -209,7 +209,7 @@ shoulder-length hair with heavy blunt ends and a sharp part, face-framing pieces
 mid-back-length hair with long flowing layers, curtain bangs parted in the middle, pulled up into a high ponytail
 a cropped layered cut with side-swept bangs
 a soft tapered bob with feathered ends, worn loose and down
-mid-back-length hair with long flowing layers, face-framing pieces at the front, in a sleek low chignon
+mid-back-length hair with long flowing layers, face-framing pieces at the front, in a sleek low chignon, a smooth coiled bun at the nape
 shoulder-length hair with face-framing layers and curtain bangs, with a center part
 collarbone-length hair with heavy blunt ends and a sharp part, blunt full bangs, slightly messy as if freshly woken
 shoulder-length hair with a wolf-style layered cut, long side-swept bangs, gathered into a messy top knot
@@ -284,7 +284,7 @@ mid-back-length hair with soft U-shaped layers at the back, short micro bangs, w
 mid-back-length hair with wispy feathered ends, held back with a headband
 mid-back-length hair with a V-shaped cut at the back, long side-swept bangs, worn half up with a clip
 mid-back-length hair with long flowing layers, worn loose and down
-vintage finger waves
+vintage finger waves, glossy S-shaped ridges set in even rows close to the head
 a blunt chin-length bob with a sharp one-length edge, face-framing pieces at the front, swept back off the face
 a graduated stacked bob, covered loosely by a headscarf with a few strands showing at the front
 shoulder-length hair with face-framing layers and curtain bangs, worn loose and down
@@ -360,7 +360,7 @@ shoulder-length hair with feathered layers around the face, pulled up into a hig
 mid-back-length hair with thick heavy ends, with a deep side part
 a short cut with cropped sides and a longer swept top
 mid-back-length hair with long face-framing layers, long side-swept bangs, worn loose and down
-collarbone-length hair with feathered layers around the face, face-framing pieces at the front, in a French twist
+collarbone-length hair with feathered layers around the face, face-framing pieces at the front, in a French twist, the back hair rolled upward into a smooth vertical fold pinned at the back of the head
 shoulder-length hair with long soft layers, tucked behind the ears
 mid-back-length hair with blunt one-length ends, face-framing pieces at the front, tucked behind the ears
 shoulder-length hair with a wolf-style layered cut, worn loose and down
@@ -436,7 +436,7 @@ shoulder-length hair with a wolf-style layered cut, long side-swept bangs, worn 
 shoulder-length hair with long soft layers, long side-swept bangs, with a deep side part
 waist-length hair with thick heavy ends, curtain bangs parted in the middle, worn loose and down
 short messy crop
-waist-length hair with long flowing layers, curtain bangs parted in the middle, in a French twist
+waist-length hair with long flowing layers, curtain bangs parted in the middle, in a French twist, the back hair rolled upward into a smooth vertical fold pinned at the back of the head
 waist-length hair with long face-framing layers, short micro bangs, worn loose and down
 shoulder-length hair with blunt one-length ends, worn half up with a clip
 mid-back-length hair with blunt one-length ends, long side-swept bangs, in two plaits
@@ -559,7 +559,7 @@ mid-back-length hair with blunt one-length ends, worn loose and down
 collarbone-length hair with blunt one-length ends, worn loose and down
 mid-back-length hair with thick heavy ends, curtain bangs parted in the middle, with a center part
 collarbone-length hair with choppy textured layers, worn loose and down
-mid-back-length hair with a V-shaped cut at the back, blunt full bangs, in a sleek low chignon
+mid-back-length hair with a V-shaped cut at the back, blunt full bangs, in a sleek low chignon, a smooth coiled bun at the nape
 waist-length hair with thick heavy ends, blunt full bangs, pulled up into a high ponytail
 collarbone-length hair with face-framing layers and curtain bangs, worn loose and down
 waist-length hair with thick heavy ends, face-framing pieces at the front, pulled back into a low ponytail
@@ -813,7 +813,7 @@ a soft tapered bob with feathered ends, long side-swept bangs, held back with a 
 mid-back-length hair with wispy feathered ends, tucked behind the ears
 collarbone-length hair with blunt one-length ends, tucked behind the ears
 shoulder-length hair with choppy textured layers, long side-swept bangs, worn loose and down
-mid-back-length hair with long flowing layers, curtain bangs parted in the middle, in a sleek low chignon
+mid-back-length hair with long flowing layers, curtain bangs parted in the middle, in a sleek low chignon, a smooth coiled bun at the nape
 a pixie cut with wispy tapered sides and a textured fringe
 mid-back-length hair with a V-shaped cut at the back, a soft fringe brushed to one side, in two plaits
 a razor-cut bob with textured ends, with a center part
@@ -867,7 +867,7 @@ collarbone-length hair with long soft layers, face-framing pieces at the front, 
 mid-back-length hair with thick heavy ends, a soft fringe brushed to one side, worn loose and down
 shoulder-length hair with feathered layers around the face, curtain bangs parted in the middle, worn loose and down
 shoulder-length hair with a shaggy layered cut, face-framing pieces at the front, swept back off the face
-mid-back-length hair with long flowing layers, face-framing pieces at the front, in a sleek low chignon
+mid-back-length hair with long flowing layers, face-framing pieces at the front, in a sleek low chignon, a smooth coiled bun at the nape
 mid-back-length hair with very subtle layers, face-framing pieces at the front, slicked back and tucked behind the ears
 a close-cropped cut with a soft tapered nape
 shoulder-length hair with feathered layers around the face, curtain bangs parted in the middle, worn loose and down
@@ -998,3 +998,36 @@ shoulder-length hair with long soft layers, long side-swept bangs, worn loose an
 waist-length hair with wispy feathered ends, held back with a headband
 collarbone-length hair with long soft layers, face-framing pieces at the front, pulled up into a high ponytail
 mid-back-length hair with soft U-shaped layers at the back, wispy see-through bangs, worn loose and down
+a large, padded low chignon, a heavy bun at the nape inside a black silk-chenille hairnet with a fine diamond mesh, parted down the center and waved softly over the temples
+a low netted chignon, a bun at the nape held in a hairnet, drawn back from a center part, with velvet ribbon streamers hanging from it down the back
+a large, low-slung chignon, a bun at the nape held in a fine dark net
+a heavy padded chignon, a bun of added false hair at the back inside a fine hairnet, with the hair smoothed flat over the crown
+a voluminous braided and rolled chignon, a bun padded out with hidden hairpieces, with long glossy ringlets falling over one shoulder
+braided coils piled high on the crown over hidden pads, with glossy corkscrew ringlets falling past the collarbone over one shoulder
+a tall chignon, a high bun on the back of the head, with shoulder-length corkscrew ringlets hanging down at the back
+a tall tower of crimped waves and braided coils, with long spiraling ringlets down the back and small diamond star hairpins
+crimped waves brushed up over a pad at the forehead, with a tall braided bun on the crown and corkscrew ringlets trailing behind one ear
+an updo gathered up at the back, with thick corkscrew ringlets resting on the shoulders
+a full, rounded pompadour, the hair brushed softly up from the forehead, sides and nape over hidden pads and coiled at the top of the head, with loose wisps around the face
+a full pompadour, the hair swept up high from the forehead under a fine black horsehair net
+a swept-up pompadour, the hair piled high above the forehead, with soft curls framing the face
+a voluminous pompadour, puffed out wide around the face and coiled in a knot on the crown
+an Eton crop, a very short cut tapered close at the back, with sharp points curving forward onto the cheeks in flat spit curls, small curls pressed flat against the skin
+a shingled bob, a short bob tapered close at the back, with the ends curling forward onto the cheeks
+Victory Rolls, two hollow rolls of hair pinned above the temples from a side part, with the back hair gathered into a crocheted snood hairnet at the nape
+Victory Rolls, two smooth, hollow, cylindrical rolls of hair pinned above the forehead
+Victory Rolls, two even, hollow rolls of hair framing the forehead, with the back hair curled
+a snood, a rhinestone-studded mesh hairnet holding the lower curls behind the shoulders, with the hair set in deep, glossy curls
+a bouffant flip, backcombed high and smooth at the crown, with the chin-length ends curled outward
+a towering bouffant flip, teased high into a rounded shape and lacquered with hairspray, with the ends curled outward
+a five-point cut, a crisp, geometric pixie cut with five sharp points at the nape
+a perm, voluminous spiral curls with tall, hairspray-stiff bangs
+a perm, teased high above the forehead into a tall, upright, sprayed fringe
+a perm, a tall, spray-set crown of curls
+big teased hair, lacquered and standing high above the forehead
+a swoop bang, flat-ironed hair with a sweeping side bang that covers one eye, with horizontal neon-pink striped hair extensions
+a swoop bang, flat-ironed straight hair with the bang swept across one eye
+Marcel waves, a chin-length bob pressed with heated tongs into deep, glossy, even waves, ridge after ridge
+a teased crown, the hair backcombed high at the top of the head, with long side-swept bangs
+a blowout, the hair blow-dried into big, tousled, voluminous waves
+voluminous teased waves, full at the crown

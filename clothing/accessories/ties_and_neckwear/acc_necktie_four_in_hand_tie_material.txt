@@ -1,0 +1,3 @@
+silk, in __comp_colour__
+wool, in __comp_colour__
+silk foulard, in __comp_colour__

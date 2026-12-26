@@ -1,0 +1,3 @@
+__fadtoy_memory_game_named_short__
+__fadtoy_memory_game_named_medium__
+__fadtoy_memory_game_named_long__

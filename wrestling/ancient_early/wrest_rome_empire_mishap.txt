@@ -1,0 +1,1 @@
+The location is __wrest_rome_empire_setting_loc__ Left about are __wrest_rome_empire_items__ and __wrest_rome_empire_items__. The place is __wrest_rome_empire_condition__. __wrest_rome_empire_mishap_event__

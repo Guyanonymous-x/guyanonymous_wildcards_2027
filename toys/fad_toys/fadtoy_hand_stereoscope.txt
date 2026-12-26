@@ -1,0 +1,3 @@
+__fadtoy_hand_stereoscope_short__
+__fadtoy_hand_stereoscope_medium__
+__fadtoy_hand_stereoscope_long__

@@ -1,0 +1,3 @@
+rayon, in __comp_colour__
+silk, in __comp_colour__
+gabardine, in __comp_colour__

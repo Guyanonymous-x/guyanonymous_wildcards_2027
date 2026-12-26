@@ -1,0 +1,6 @@
+__bantoy_electric_toy_stove__
+__bantoy_pea_shooter__
+__fadtoy_spool_and_stick_set__
+__fadtoy_teddy_bear__
+__fadtoy_flinch_named__
+__fadtoy_raggedy_ann_named__

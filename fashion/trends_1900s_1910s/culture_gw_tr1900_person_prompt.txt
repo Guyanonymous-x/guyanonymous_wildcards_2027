@@ -1,0 +1,9 @@
+The picture contains one person, Ewa. Ewa is __f_create_random_woman_short_named__ Ewa wears __culture_gw_tr1900_f__.
+The picture contains one person, Ewa. Ewa is __f_create_random_woman_short_named__ Ewa wears __culture_gw_tr1900_f__, in the fashion of the 1900s.
+The picture contains one person, Ewa. Ewa is __f_create_random_woman_short_named__ Ewa wears __culture_gw_tr1900_f__, and __clothing_period_d1900_jewel__. Ewa carries __clothing_period_d1900_bag__. Ewa's clothes are in the fashion of the 1900s.
+The picture contains one person, Tenoch. Tenoch is __m_create_random_man_short_named__ Tenoch wears __culture_gw_tr1900_m__.
+The picture contains one person, Tenoch. Tenoch is __m_create_random_man_short_named__ Tenoch wears __culture_gw_tr1900_m__, in the fashion of the 1900s.
+The picture contains one person, Tenoch. Tenoch is __m_create_random_man_short_named__ Tenoch wears __culture_gw_tr1900_m__, and __clothing_period_d1900_jewel__. Tenoch carries __clothing_period_d1900_bag__. Tenoch's clothes are in the fashion of the 1900s.
+The picture contains one person, Ha-neul. Ha-neul is __any_create_random_mix_10_45_45_person_short_named__ Ha-neul wears __culture_gw_tr1900_f__.
+The picture contains one person, Ha-neul. Ha-neul is __any_create_random_mix_10_45_45_person_short_named__ Ha-neul wears __culture_gw_tr1900_m__, in the fashion of the 1900s.
+The picture contains one person, Ha-neul. Ha-neul is __any_create_random_mix_10_45_45_person_short_named__ Ha-neul wears __culture_gw_tr1900_m__, and __clothing_period_d1900_jewel__. Ha-neul carries __clothing_period_d1900_bag__. Ha-neul's clothes are in the fashion of the 1900s.

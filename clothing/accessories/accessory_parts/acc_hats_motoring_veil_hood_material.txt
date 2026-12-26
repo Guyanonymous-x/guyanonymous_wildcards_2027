@@ -1,0 +1,3 @@
+chiffon, in __comp_colour__
+silk gauze, in __comp_colour__
+tulle, in __comp_colour__

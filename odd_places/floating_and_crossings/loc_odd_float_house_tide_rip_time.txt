@@ -1,0 +1,2 @@
+A tide rip runs only at the turn of the tide, when the water pours through the channel and the tow fights the current
+__loc_time_of_day__

@@ -1,0 +1,3 @@
+wool felt with ostrich plumes, in __comp_colour__
+velvet with ostrich plumes, in __comp_colour__
+straw with ostrich plumes, in __comp_colour__

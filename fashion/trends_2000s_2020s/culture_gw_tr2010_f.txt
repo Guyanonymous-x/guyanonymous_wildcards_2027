@@ -1,0 +1,7 @@
+__culture_gw_tr2010_athleisure_f__
+__culture_gw_tr2010_baddie_f__
+__culture_gw_tr2010_bandage_dress_f__
+__culture_gw_tr2010_festival_boho_f__
+__culture_gw_tr2010_normcore_f__
+__culture_gw_tr2010_twee_f__
+__culture_gw_tr2010_vsco_f__

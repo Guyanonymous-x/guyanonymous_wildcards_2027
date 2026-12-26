@@ -1,0 +1,5 @@
+__culture_gw_tr1970_afghan_coat_m__
+__culture_gw_tr1970_glam_rock_m__
+__culture_gw_tr1970_leisure_suit_m__
+__culture_gw_tr1970_patchwork_m__
+__culture_gw_tr1970_surf_skate_m__

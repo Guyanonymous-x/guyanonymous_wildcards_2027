@@ -1,0 +1,9 @@
+The picture contains one person, Marisol. Marisol is __f_create_random_woman_short_named__ Marisol wears __culture_gw_tr1850_f__.
+The picture contains one person, Marisol. Marisol is __f_create_random_woman_short_named__ Marisol wears __culture_gw_tr1850_f__, in the fashion of the 1850s.
+The picture contains one person, Marisol. Marisol is __f_create_random_woman_short_named__ Marisol wears __culture_gw_tr1850_f__, and __clothing_period_c19b_jewel__. Marisol carries __clothing_period_c19b_bag__. Marisol's clothes are in the fashion of the 1850s.
+The picture contains one person, Tomasz. Tomasz is __m_create_random_man_short_named__ Tomasz's face has __culture_tr1850_facial_hair__. Tomasz wears __culture_gw_tr1850_m__.
+The picture contains one person, Tomasz. Tomasz is __m_create_random_man_short_named__ Tomasz's face has __culture_tr1850_facial_hair__. Tomasz wears __culture_gw_tr1850_m__, in the fashion of the 1850s.
+The picture contains one person, Tomasz. Tomasz is __m_create_random_man_short_named__ Tomasz's face has __culture_tr1850_facial_hair__. Tomasz wears __culture_gw_tr1850_m__, and __clothing_period_c19b_jewel__. Tomasz carries __clothing_period_c19b_bag__. Tomasz's clothes are in the fashion of the 1850s.
+The picture contains one person, Ji-woo. Ji-woo is __any_create_random_mix_10_45_45_person_short_named__ Ji-woo wears __culture_gw_tr1850_f__.
+The picture contains one person, Ji-woo. Ji-woo is __any_create_random_mix_10_45_45_person_short_named__ Ji-woo wears __culture_gw_tr1850_m__, in the fashion of the 1850s.
+The picture contains one person, Ji-woo. Ji-woo is __any_create_random_mix_10_45_45_person_short_named__ Ji-woo wears __culture_gw_tr1850_m__, and __clothing_period_c19b_jewel__. Ji-woo carries __clothing_period_c19b_bag__. Ji-woo's clothes are in the fashion of the 1850s.

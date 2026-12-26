@@ -1,18 +1,18 @@
-__f_create_random_woman_short__ She is wearing __adult_elite_dress_w__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__ with a tall silver goblet raised in one hand.
-__m_create_random_man_short__ He is wearing __adult_elite_dress_m__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__ with a tall silver goblet raised in one hand.
-__any_create_random_androgynous_person_short__ They are wearing __adult_elite_dress_any__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__ with a tall silver goblet raised in one hand.
-__f_create_random_woman_short__ She is wearing __adult_elite_dress_w__ and __adult_elite_mask__, walking slowly __adult_elite_mansion_spot__, a long black taper candle burning in one hand.
-__m_create_random_man_short__ He is wearing __adult_elite_dress_m__ and __adult_elite_mask__, walking slowly __adult_elite_mansion_spot__, a long black taper candle burning in one hand.
-__any_create_random_androgynous_person_short__ They are wearing __adult_elite_dress_any__ and __adult_elite_mask__, walking slowly __adult_elite_mansion_spot__, a long black taper candle burning in one hand.
-__f_create_random_woman_short__ She is wearing __adult_elite_dress_w__ and __adult_elite_mask__, pausing __adult_elite_mansion_spot__ to tie the ribbons of the mask tighter behind the head.
-__m_create_random_man_short__ He is wearing __adult_elite_dress_m__ and __adult_elite_mask__, pausing __adult_elite_mansion_spot__ to tie the ribbons of the mask tighter behind the head.
-__any_create_random_androgynous_person_short__ They are wearing __adult_elite_dress_any__ and __adult_elite_mask__, pausing __adult_elite_mansion_spot__ to tie the ribbons of the mask tighter behind the head.
-__f_create_random_woman_short__ She is wearing __adult_elite_dress_w__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__, a folded robe draped over one arm.
-__m_create_random_man_short__ He is wearing __adult_elite_dress_m__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__, a folded robe draped over one arm.
-__any_create_random_androgynous_person_short__ They are wearing __adult_elite_dress_any__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__, a folded robe draped over one arm.
-__f_create_random_woman_short__ She is wearing __adult_elite_dress_w__ and __adult_elite_mask__, kneeling __adult_elite_mansion_spot__ to set a single red rose down beside the knees.
-__m_create_random_man_short__ He is wearing __adult_elite_dress_m__ and __adult_elite_mask__, kneeling __adult_elite_mansion_spot__ to set a single red rose down beside the knees.
-__any_create_random_androgynous_person_short__ They are wearing __adult_elite_dress_any__ and __adult_elite_mask__, kneeling __adult_elite_mansion_spot__ to set a single red rose down beside the knees.
+__f_create_random_woman_short_20up__ She is wearing __adult_elite_dress_w__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__ with a tall silver goblet raised in one hand.
+__m_create_random_man_short_20up__ He is wearing __adult_elite_dress_m__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__ with a tall silver goblet raised in one hand.
+__any_create_random_androgynous_person_short_20up__ They are wearing __adult_elite_dress_any__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__ with a tall silver goblet raised in one hand.
+__f_create_random_woman_short_20up__ She is wearing __adult_elite_dress_w__ and __adult_elite_mask__, walking slowly __adult_elite_mansion_spot__, a long black taper candle burning in one hand.
+__m_create_random_man_short_20up__ He is wearing __adult_elite_dress_m__ and __adult_elite_mask__, walking slowly __adult_elite_mansion_spot__, a long black taper candle burning in one hand.
+__any_create_random_androgynous_person_short_20up__ They are wearing __adult_elite_dress_any__ and __adult_elite_mask__, walking slowly __adult_elite_mansion_spot__, a long black taper candle burning in one hand.
+__f_create_random_woman_short_20up__ She is wearing __adult_elite_dress_w__ and __adult_elite_mask__, pausing __adult_elite_mansion_spot__ to tie the ribbons of the mask tighter behind the head.
+__m_create_random_man_short_20up__ He is wearing __adult_elite_dress_m__ and __adult_elite_mask__, pausing __adult_elite_mansion_spot__ to tie the ribbons of the mask tighter behind the head.
+__any_create_random_androgynous_person_short_20up__ They are wearing __adult_elite_dress_any__ and __adult_elite_mask__, pausing __adult_elite_mansion_spot__ to tie the ribbons of the mask tighter behind the head.
+__f_create_random_woman_short_20up__ She is wearing __adult_elite_dress_w__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__, a folded robe draped over one arm.
+__m_create_random_man_short_20up__ He is wearing __adult_elite_dress_m__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__, a folded robe draped over one arm.
+__any_create_random_androgynous_person_short_20up__ They are wearing __adult_elite_dress_any__ and __adult_elite_mask__, standing __adult_elite_mansion_spot__, a folded robe draped over one arm.
+__f_create_random_woman_short_20up__ She is wearing __adult_elite_dress_w__ and __adult_elite_mask__, kneeling __adult_elite_mansion_spot__ to set a single red rose down beside the knees.
+__m_create_random_man_short_20up__ He is wearing __adult_elite_dress_m__ and __adult_elite_mask__, kneeling __adult_elite_mansion_spot__ to set a single red rose down beside the knees.
+__any_create_random_androgynous_person_short_20up__ They are wearing __adult_elite_dress_any__ and __adult_elite_mask__, kneeling __adult_elite_mansion_spot__ to set a single red rose down beside the knees.
 The picture contains two people, Lucia and Chen. Lucia is a woman in her sixties, wearing __adult_elite_dress_w__ and __adult_elite_mask__, and Chen is a man in his sixties, wearing __adult_elite_dress_m__ and __adult_elite_mask__. Lucia and Chen dance close together __adult_elite_mansion_spot__, their masked faces almost touching.
 The picture contains two people, Ngozi and Emeka. Ngozi is a woman in her seventies, wearing __adult_elite_dress_w__ and __adult_elite_mask__, and Emeka is a man in his seventies, wearing __adult_elite_dress_m__ and __adult_elite_mask__. Ngozi leads Emeka by the hand __adult_elite_mansion_spot__, each of them holding a burning taper candle in the other hand.
 The picture contains two people, Freya and Luca. Freya is a woman in her twenties, wearing __adult_elite_dress_w__ and __adult_elite_mask__, and Luca is a man in his twenties, wearing __adult_elite_dress_m__ and __adult_elite_mask__. Standing __adult_elite_mansion_spot__, Freya holds a tall silver goblet to the lips of Luca.

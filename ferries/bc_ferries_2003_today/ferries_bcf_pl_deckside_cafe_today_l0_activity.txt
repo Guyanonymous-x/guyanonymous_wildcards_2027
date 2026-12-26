@@ -1,0 +1,3 @@
+__ferries_bcf_people_cafe_today__, setting a plate of a burger and fries on the counter, looking at the next passenger in line
+__ferries_bcf_people_passenger_today__, sliding a tray along the tray rail, looking at the glass cases
+__ferries_bcf_people_passenger_today_pair__, sitting at a table by the window over trays of food, both looking out at the water

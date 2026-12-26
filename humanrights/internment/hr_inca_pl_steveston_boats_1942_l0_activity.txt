@@ -1,0 +1,3 @@
+__hr_people_1940_in_japanese_m__, standing on the pier and looking at the boats
+__hr_people_1940_in_japanese_m_pair__, side by side, both looking at the river
+__hr_people_1940_in_guard_m__, on the patrol boat and looking at the pier

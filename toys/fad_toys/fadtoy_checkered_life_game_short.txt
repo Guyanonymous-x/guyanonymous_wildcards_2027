@@ -1,0 +1,1 @@
+an 1860 checkered game of life, a moral race game played on a folding checkerboard, its board about as wide as a forearm is long. __fadtoy_checkered_life_game_var__.

@@ -1,0 +1,3 @@
+__ferries_air_people_crew_heli_today__, walking around the helicopter on the pad with a hand on the side of the cabin, looking up at the main rotor
+__ferries_air_people_passenger_today__, walking across a footbridge toward the platform, looking at the helicopter
+__ferries_air_people_passenger_today_pair__, standing at the rail of a footbridge, both looking at the helicopter on the pad

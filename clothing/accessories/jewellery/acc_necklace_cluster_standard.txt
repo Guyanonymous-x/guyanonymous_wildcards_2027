@@ -520,3 +520,7 @@ an orderly pendant on chain, made of __acc_necklace_mat_all_standard__. It is a 
 an orderly tennis necklace, made of __acc_necklace_mat_all_standard__. It is a flexible line of identical set stones circling the neck. It fastens with a box clasp.
 an orderly torque necklace, made of __acc_necklace_mat_all_standard__. It is a rigid open neck ring with decorated ends.
 an orderly torque necklace, made of __acc_necklace_mat_all_standard__. It is a rigid open neck ring with decorated ends. It also includes __acc_necklace_practical__.
+__acc_adj_standard__ Whitby jet mourning necklace, made of __acc_necklace_whitby_jet_mourning_necklace_material__. It is a Victorian mourning necklace of carved, deep black polished beads that hangs to the top of the chest.
+__acc_adj_standard__ dog collar choker, made of __acc_necklace_dog_collar_choker_material__. It is a wide band of many rows worn high and tight around the whole neck, held flat by upright bars, as worn around 1900.
+__acc_adj_standard__ rope of sautoir pearls, made of __acc_necklace_sautoir_pearls_material__. It is a 1920s rope of pearls long enough to hang to the waist, often knotted once at the chest or swung behind the back.
+__acc_adj_standard__ shell choker, made of __acc_necklace_shell_choker_material__. It is a short strand of small shells strung close around the base of the neck.

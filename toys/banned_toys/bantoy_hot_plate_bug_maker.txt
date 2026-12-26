@@ -1,0 +1,3 @@
+__bantoy_hot_plate_bug_maker_short__
+__bantoy_hot_plate_bug_maker_medium__
+__bantoy_hot_plate_bug_maker_long__

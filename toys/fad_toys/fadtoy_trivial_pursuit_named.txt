@@ -1,0 +1,3 @@
+__fadtoy_trivial_pursuit_named_short__
+__fadtoy_trivial_pursuit_named_medium__
+__fadtoy_trivial_pursuit_named_long__

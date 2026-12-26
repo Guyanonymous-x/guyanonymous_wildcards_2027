@@ -1,0 +1,2 @@
+The camp wakes before dawn when the crew leave for the woods and fills again at dusk when the crew boat brings them back
+__loc_time_of_day__

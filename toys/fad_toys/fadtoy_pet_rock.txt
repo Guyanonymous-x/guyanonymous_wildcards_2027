@@ -1,0 +1,3 @@
+__fadtoy_pet_rock_short__
+__fadtoy_pet_rock_medium__
+__fadtoy_pet_rock_long__

@@ -1,0 +1,3 @@
+__hr_people_1960_hippie__, laying sod and looking at the ground
+__hr_people_1960_hippie_pair__, planting a sapling, both looking at the roots
+__hr_people_1960_hippie__, hammering a beam and looking at the nail

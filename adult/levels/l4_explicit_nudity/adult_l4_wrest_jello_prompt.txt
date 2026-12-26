@@ -1,0 +1,4 @@
+__adult_l4_wrest_jello_1980s_prompt__
+__adult_l4_wrest_jello_1990s_prompt__
+__adult_l4_wrest_jello_2000s_prompt__
+__adult_l4_wrest_jello_2020s_prompt__

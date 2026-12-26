@@ -1,0 +1,6 @@
+__culture_gw_tr1940_bikini_1946_f__
+__culture_gw_tr1940_bobby_soxer_f__
+__culture_gw_tr1940_leg_paint_f__
+__culture_gw_tr1940_new_look_f__
+__culture_gw_tr1940_riveter_f__
+__culture_gw_tr1940_utility_suit_f__

@@ -1,0 +1,4 @@
+__culture_gw_tr1870_aesthetic_dress_m__
+__culture_gw_tr1870_detachable_collar_m__
+__culture_gw_tr1870_inverness_ulster_m__
+__culture_gw_tr1870_morning_coat_m__

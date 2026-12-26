@@ -1,0 +1,4 @@
+velvet, in __comp_colour__
+silk faille, in __comp_colour__
+velvet, in black
+satin, in __comp_colour__

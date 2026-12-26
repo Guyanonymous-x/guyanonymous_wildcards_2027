@@ -1,0 +1,4 @@
+__fadtoy_checkered_life_game__
+__fadtoy_hand_stereoscope__
+__fadtoy_interlocking_blocks__
+__fadtoy_zoetrope__

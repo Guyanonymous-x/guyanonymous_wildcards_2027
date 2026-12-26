@@ -1,0 +1,2 @@
+The island is lived on through every hour, the cooking done on flat stones at midday and the huts closed against the cold at night
+__loc_time_of_day__

@@ -1,0 +1,1 @@
+The location is __wrest_food_1990s_setting_loc_corn__ Left about are __wrest_food_1990s_items_corn__ and __wrest_food_1990s_items_corn__. The place is __wrest_food_1990s_condition_corn__. __wrest_food_1990s_mishap_event_corn__

@@ -606,7 +606,7 @@ a receding hairline with short hair brushed forward
 a conservative short cut brushed to one side, neatly combed
 a side-swept comb-over with short sides
 a short business cut with a clean neckline
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 a low taper fade with a textured top and a side part, air-dried and natural
 short hair thinning at the crown and temples
 a shaved-sides undercut with a swept top, styled with matte clay
@@ -679,7 +679,7 @@ a short back-and-sides cut with a tidy top, neatly combed
 a neat side part with scissor-cut length on top
 a short cut with visible thinning on top
 a short business cut with a clean neckline, slicked with a little pomade
-a high pompadour with tight sides, neatly combed
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides, neatly combed
 a thinning top with a short buzzed horseshoe of hair
 a short side-parted cut with tapered sides
 a short side-parted cut with tapered sides, air-dried and natural
@@ -998,3 +998,18 @@ a conservative short cut brushed to one side, air-dried and natural
 short hair thinning at the crown and temples
 a neat scissor-cut with short layers
 a medium side-swept cut with natural movement, neatly combed
+a slicked center part, the hair parted sharply down the center and slicked flat with heavy pomade to a mirror shine
+center-parted hair slicked with pomade, smooth and gleaming
+slicked-back hair, close to the head, hard and glossy with pomade, with a razor-sharp center part
+a shaggy mop-top, brushed forward into full bangs that graze the eyebrows and cover the ears
+a rounded mop-top, with long bangs on the brow and thick sideburns in front of the ears
+a perm, tight curls sprayed high above the forehead
+a teased mane, long layered hair teased into a massive volume, stiff with hairspray, cascading over the shoulders
+teased hair, backcombed sky-high and sprayed stiff
+long, voluminous teased hair framing the face
+a swoop bang, glossy flat-ironed hair with dramatic side-swept bangs that sweep across one eye
+a swoop bang, long side-swept bangs over one eye, with the back cut short and choppy
+pomade waves, side-parted hair combed into deep, glossy waves
+pomade waves, sleek, waved and glossy
+pomade waves, short at the sides, combed back from a side part in smooth waves
+a teased crown, the hair backcombed up at the crown, with a long side-swept fringe

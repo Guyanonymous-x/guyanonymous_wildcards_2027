@@ -1,0 +1,1 @@
+a 1949 candy path board game, a simple race game along a winding path of colored squares through a land of sweets, its board about as wide as a forearm is long. __fadtoy_candy_path_game_var__.

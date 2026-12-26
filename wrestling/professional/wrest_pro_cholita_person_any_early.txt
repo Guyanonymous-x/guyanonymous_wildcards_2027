@@ -1,0 +1,5 @@
+__wrest_make_pro_giant_any__
+__wrest_make_pro_power_any__
+__wrest_make_pro_sculpted_any__
+__wrest_make_pro_flyer_any__
+__wrest_make_pro_brawler_any__

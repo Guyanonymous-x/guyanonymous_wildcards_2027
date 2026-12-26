@@ -1,0 +1,3 @@
+__wrest_pro_cholita_2000s_star_prompt__
+__wrest_pro_cholita_2010s_star_prompt__
+__wrest_pro_cholita_2020s_star_prompt__

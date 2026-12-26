@@ -1,0 +1,3 @@
+__bantoy_magnetic_rod_set_short__
+__bantoy_magnetic_rod_set_medium__
+__bantoy_magnetic_rod_set_long__

@@ -75,7 +75,7 @@ a thinning top with a short buzzed horseshoe of hair
 a textured quiff with a short taper, styled with matte clay
 slicked-back curls laid flat
 a messy textured crop with choppy layers
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 medium-length tousled hair falling over the ears, with a clean razor-cut neckline
 a mid fade with loose curls on top
 medium-length hair pushed back from the forehead, with a sharp lineup along the forehead
@@ -90,7 +90,7 @@ a medium-length wavy shag, air-dried and natural
 short hair thinning at the crown and temples
 a high fade with a curly top, air-dried and natural
 a short tapered curly cut
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a burst fade blended into a medium-length top, neatly combed
 a short cut with visible thinning on top
 a side-swept comb-over with short sides
@@ -98,7 +98,7 @@ a short caesar cut with a straight fringe, air-dried and natural
 a conservative short cut brushed to one side
 slicked-back curls laid flat, air-dried and natural
 a classic gentleman's cut with a deep side part
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 a side-swept comb-over with short sides
 a side-parted cut with soft curls on top
 medium-length curls falling over the ears
@@ -117,7 +117,7 @@ a classic crew cut with short tapered sides and a slightly longer top
 a short business cut with a clean neckline
 a short business cut with a clean neckline
 a thinning top with a short buzzed horseshoe of hair
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a neat side part with scissor-cut length on top, neatly combed
 a short tapered curly cut
 a curly crop with a tapered neckline
@@ -138,7 +138,7 @@ a curly crop with a tapered neckline, with a clean razor-cut neckline
 a mid fade with loose curls on top, with a sharp lineup along the forehead
 a thinning top with a short buzzed horseshoe of hair
 a voluminous quiff swept up and back
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 a high fade with a short textured quiff
 a short side-parted cut with tapered sides
 a messy man bun with shaved sides
@@ -181,7 +181,7 @@ a medium side-swept cut with natural movement
 a short side-parted cut with tapered sides
 short hair thinning at the crown and temples
 a short tapered curly cut, with a sharp lineup along the forehead
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a shaved-sides undercut with a swept top, air-dried and natural
 slicked-back curls laid flat
 a jaw-length layered cut with a loose part, styled with matte clay
@@ -300,7 +300,7 @@ a burst fade blended into a medium-length top, tousled and messy
 a conservative short cut brushed to one side
 a short tapered curly cut, tousled and messy
 medium-length curls falling over the ears
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a thinning top with a short buzzed horseshoe of hair
 a short side-parted cut with tapered sides
 a curly mullet, with a clean razor-cut neckline
@@ -440,7 +440,7 @@ a conservative short cut brushed to one side, neatly combed
 a side-parted cut with soft curls on top
 a textured French crop with a short straight fringe, styled with matte clay
 a shaved-sides undercut with a swept top
-a medium curly mop top, neatly combed
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, neatly combed
 a side-parted cut with soft curls on top, slicked with a little pomade
 a voluminous quiff swept up and back, with a sharp lineup along the forehead
 a taper fade with a slicked-back top
@@ -587,13 +587,13 @@ a uniform clipper cut with a faint taper
 a short caesar cut with a straight fringe
 a receding hairline with short hair brushed forward
 a close buzz cut with an even length all over
-a medium curly mop top, air-dried and natural
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, air-dried and natural
 a low taper fade with a textured top and a side part, styled with matte clay
 an ivy league cut with a short side part
 a side-parted cut with soft curls on top
 a thinning top with a short buzzed horseshoe of hair
 curly hair tied in a puffy top knot
-a high pompadour with tight sides, neatly combed
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides, neatly combed
 an ivy league cut with a short side part
 a shaved-sides undercut with a swept top, styled with matte clay
 a uniform clipper cut with a faint taper
@@ -624,7 +624,7 @@ a classic gentleman's cut with a deep side part, slicked with a little pomade
 a short business cut with a clean neckline
 a drop fade with a messy textured fringe, tousled and messy
 a skin fade with a defined curl crop, tousled and messy
-a high pompadour with tight sides, air-dried and natural
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides, air-dried and natural
 a mid skin fade with a swept-back top
 a receding hairline with short hair brushed forward
 a side-parted cut with soft curls on top
@@ -673,7 +673,7 @@ a thinning top with a short buzzed horseshoe of hair
 a side-parted cut with soft curls on top
 collarbone-length hair tucked behind the ears
 a thinning top with a short buzzed horseshoe of hair
-a high pompadour with tight sides
+a high pompadour, the top hair swept up and back into a tall rounded crest, with tight sides
 a close buzz cut with an even length all over
 long hair tied in a low ponytail
 a thinning top with a short buzzed horseshoe of hair
@@ -731,7 +731,7 @@ a side-parted cut with soft curls on top
 a short caesar cut with a straight fringe, styled with matte clay
 a short business cut with a clean neckline, neatly combed
 a short tapered curly cut
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 a high fade with a short textured quiff, neatly combed
 a close buzz cut with an even length all over
 a temple fade with a short pompadour top
@@ -847,7 +847,7 @@ a high fade with a curly top
 a curly crop with a tapered neckline, tousled and messy
 long layered hair with a center part
 a conservative short cut brushed to one side
-a medium curly mop top
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears
 medium-length hair pushed back from the forehead, styled with matte clay
 a uniform clipper cut with a faint taper
 a textured French crop with a short straight fringe
@@ -978,7 +978,7 @@ a high fade with a curly top, styled with matte clay
 a short back-and-sides cut with a tidy top
 long curly hair falling past the shoulders
 a short back-and-sides cut with a tidy top, styled with matte clay
-a medium curly mop top, air-dried and natural
+a medium curly mop top, a full rounded cap of curls falling over the forehead and ears, air-dried and natural
 a medium-length wavy shag
 medium-length curls falling over the ears, air-dried and natural
 a curly crop with a tapered neckline, tousled and messy
@@ -998,3 +998,10 @@ a conservative short cut brushed to one side, styled with matte clay
 a medium-length wavy shag, neatly combed
 a side-parted cut with soft curls on top, air-dried and natural
 a medium-length wavy shag, air-dried and natural
+a slicked center part, the hair parted sharply down the center and slicked flat with heavy pomade to a mirror shine
+center-parted hair slicked with pomade, smooth and gleaming
+slicked-back hair, close to the head, hard and glossy with pomade, with a razor-sharp center part
+a perm, tight curls sprayed high above the forehead
+a teased mane, long layered hair teased into a massive volume, stiff with hairspray, cascading over the shoulders
+teased hair, backcombed sky-high and sprayed stiff
+long, voluminous teased hair framing the face

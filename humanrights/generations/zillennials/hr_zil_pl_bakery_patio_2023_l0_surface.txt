@@ -1,0 +1,2 @@
+brick sidewalk
+concrete curb

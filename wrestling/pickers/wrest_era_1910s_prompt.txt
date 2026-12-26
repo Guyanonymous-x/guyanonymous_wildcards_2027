@@ -1,0 +1,4 @@
+__wrest_folkstyle_1910s_match_prompt__
+__wrest_freestyle_1910s_match_prompt__
+__wrest_greco_1910s_match_prompt__
+__wrest_pro_na_1910s_match_prompt__

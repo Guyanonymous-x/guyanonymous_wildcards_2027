@@ -1,0 +1,3 @@
+__hr_people_2010_athleisure__, returning a shot and looking at the ball
+__hr_people_2010_athleisure_pair__, at the net, both looking at the ball
+__hr_people_2010_athleisure__, resting on the bench and looking at the court

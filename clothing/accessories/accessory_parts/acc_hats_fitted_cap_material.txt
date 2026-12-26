@@ -1,0 +1,3 @@
+wool, in __comp_colour__
+polyester twill, in __comp_colour__
+cotton twill, in __comp_colour__

@@ -1,0 +1,4 @@
+brick shopfronts
+awnings
+a horse and carriage
+a polling place sign reading "POLLING PLACE"

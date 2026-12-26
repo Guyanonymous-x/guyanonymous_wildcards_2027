@@ -1,0 +1,3 @@
+wool felt, in white
+vinyl, in __comp_colour__
+wool jersey, in __comp_colour__

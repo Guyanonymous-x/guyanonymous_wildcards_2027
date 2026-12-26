@@ -1,0 +1,3 @@
+__ferries_dogwood_people_crew_1990s__, waving a car forward into its lane with the right arm, looking at the driver
+__ferries_dogwood_people_passenger_1990s__, climbing out of a parked car, looking at the stairway
+__ferries_dogwood_people_passenger_1990s_pair__, walking between the parked cars toward the stairway, both looking ahead

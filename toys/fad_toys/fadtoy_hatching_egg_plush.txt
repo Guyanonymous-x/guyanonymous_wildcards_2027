@@ -1,0 +1,3 @@
+__fadtoy_hatching_egg_plush_short__
+__fadtoy_hatching_egg_plush_medium__
+__fadtoy_hatching_egg_plush_long__
