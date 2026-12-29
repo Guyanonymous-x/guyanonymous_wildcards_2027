@@ -1,0 +1,16 @@
+__inj_contusion_face_name__ from a punch; __inj_contusion_face_course__
+__inj_contusion_face_name__ from a blow with a fist; __inj_contusion_face_course__
+__inj_periorbital_hematoma_name__ from a punch; __inj_periorbital_hematoma_course__
+__inj_periorbital_hematoma_name__ from a blow with a fist to the eye; __inj_periorbital_hematoma_course__
+__inj_laceration_face_name_punch__ from a punch; __inj_laceration_face_course__
+__inj_laceration_face_name_punch__ from a blow with a fist; __inj_laceration_face_course__
+__inj_split_lip_name__ from a punch to the mouth; __inj_split_lip_course__
+__inj_split_lip_name__ from a blow with a fist, the lip crushed against the teeth; __inj_split_lip_course__
+__inj_fight_bite_knuckle_name__ from punching someone in the mouth; __inj_fight_bite_knuckle_course__
+__inj_fight_bite_knuckle_name__ from a punch that landed on the teeth; __inj_fight_bite_knuckle_course__
+__inj_nasal_fracture_name__ from a punch; __inj_nasal_fracture_course__
+__inj_nasal_fracture_name__ from a punch straight to the face; __inj_nasal_fracture_course__
+__inj_zygomatic_fracture_name__ from a punch; __inj_zygomatic_fracture_course__
+__inj_zygomatic_fracture_name__ from a hard punch to the cheek; __inj_zygomatic_fracture_course__
+__inj_mandible_fracture_name__ from a punch; __inj_mandible_fracture_course__
+__inj_mandible_fracture_name__ from a hard punch to the side of the jaw; __inj_mandible_fracture_course__

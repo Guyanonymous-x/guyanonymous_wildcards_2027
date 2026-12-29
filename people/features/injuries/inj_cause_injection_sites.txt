@@ -1,0 +1,4 @@
+__inj_injection_track_marks_name__ from long-term injection drug use; __inj_injection_track_marks_course__
+__inj_injection_track_marks_name__ from repeated drug injection into the veins; __inj_injection_track_marks_course__
+__inj_injection_abscess_scars_name__ from skin bacteria carried in at an injection site; __inj_injection_abscess_scars_course__
+__inj_injection_abscess_scars_name__ from germs pushed under the skin by a needle; __inj_injection_abscess_scars_course__

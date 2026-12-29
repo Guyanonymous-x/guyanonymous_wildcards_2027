@@ -1,0 +1,2 @@
+__graphic_burial_l6_mass_grave_prompt__
+__graphic_burial_l6_unidentified_prompt__

@@ -1,0 +1,1 @@
+__graphic_inj_view_l1__ __inj_lichtenberg_figure_name__, __graphic_inj_lichtenberg_figure_intent_accident__; __inj_lichtenberg_figure_course__

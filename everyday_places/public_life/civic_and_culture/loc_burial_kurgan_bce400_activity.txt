@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a belted leather jacket, trousers tucked into soft boots and a pointed hood of felted wool, emptying a bag of earth on the mound, looking at the slope.
+__f_create_random_woman_short_20up__ The person wears a long robe lined with felted wool, trousers, soft boots and a tall headdress hung with gold plaques, tending the bronze cauldron, looking at the fire.
+__m_create_random_man_short_20up__ The person wears a belted leather jacket, trousers tucked into soft boots and a pointed hood of felted wool, fitting a roof log on the chamber, looking at the log.
+__m_create_random_man_short_20up__ The person wears a belted leather jacket, trousers tucked into soft boots and a pointed hood of felted wool, leading a horse to the mound, looking at the mound.
+__f_create_random_woman_short_20up__ The person wears a long robe lined with felted wool, trousers, soft boots and a tall headdress hung with gold plaques, laying a saddle cloth of felted wool at the pit edge, looking at the gold plaques.
+__m_create_random_man_short_20up__ The person wears a belted leather jacket, trousers tucked into soft boots and a pointed hood of felted wool, levering the stone figure upright, looking at its face.

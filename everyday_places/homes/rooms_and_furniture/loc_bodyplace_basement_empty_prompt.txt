@@ -1,0 +1,1 @@
+The location is a basement in a house, __loc_bodyplace_basement_layout__. The floor is __loc_bodyplace_basement_surface__. Details include __loc_bodyplace_basement_detail__. __loc_bodyplace_basement_light__

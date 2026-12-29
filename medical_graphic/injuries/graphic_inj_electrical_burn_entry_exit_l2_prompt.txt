@@ -1,0 +1,1 @@
+__graphic_inj_view_l2__ __inj_electrical_burn_entry_exit_name__, __graphic_inj_electrical_burn_entry_exit_intent_accident__; __inj_electrical_burn_entry_exit_course__

@@ -1,0 +1,4 @@
+__inj_patterned_contusion_hoof_name__ from being trampled by cattle; __inj_patterned_contusion_hoof_course_cattle_trampling__
+__inj_patterned_contusion_hoof_name__ from being stepped on by a cow in a pen; __inj_patterned_contusion_hoof_course_cattle_trampling__
+__inj_rib_fracture_name__ from being trampled by cattle in a pen; __inj_rib_fracture_course__
+__inj_rib_fracture_name__ from being knocked down and stepped on by a cow; __inj_rib_fracture_course__

@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, climbing the steep stairs with a bucket of water, looking up the steps.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, pausing on a landing for breath, looking out over the city.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, carrying a bag of gravel up the terraces, looking down at the steps.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, pouring water over a headstone from a ladle, looking at the stone.
+__m_create_random_man_short_20up__ The person wears a dark suit and a black tie under __occasion_funeral_mourning_layer_dressed__, lighting incense at a grave plot, looking at the smoke rising.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, repairing a crack in a terrace wall with mortar, looking at the trowel.

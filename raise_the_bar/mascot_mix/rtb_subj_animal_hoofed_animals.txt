@@ -1,0 +1,136 @@
+an Abyssinian Guinea Pig
+an Addax
+an African Bush Elephant
+an African Elephant
+an African Forest Elephant
+an Alpaca
+an Alpine Goat
+an American Pygmy Goat
+an Angora Goat
+an Antelope
+an Aoudad Sheep
+an Asian Elephant
+a Babirusa
+a Bactrian Camel
+a Beefalo
+a Bhutan Takin
+a Bighorn Sheep
+a Bison
+a Black Rhinoceros
+a Boer Goat
+a Bongo
+a Borneo Elephant
+a Buffalo
+a Camel
+a Canadian Horse
+a Caribou
+a Cashmere Goat
+a Chamois
+a Chinese Water Deer
+a Collared Peccary
+a Coues Deer
+a Cow
+a Deer
+a Dik-Dik
+a Donkey
+an Eland
+an Elephant
+an Elk
+an English Crested Guinea Pig
+English Longhorn Cattle
+a Fallow deer
+Fleckvieh Cattle
+a Gazelle
+a Giraffe
+a Goat
+a Goral
+a Guinea Pig
+a Hartebeest
+Highland Cattle
+a Hippopotamus
+a Hippopotamus gorgops
+a Horse
+a Horse Mackerel
+an Ibex
+an Impala
+an Indian Elephant
+an Indian Rhinoceros
+a Javan Rhinoceros
+a Key Deer
+a Kiang
+a Kiko Goat
+a Kinder Goat
+a Klipspringer
+a Kouprey
+a Kudu
+a LaMancha Goat
+Lineback Cattle
+a Llama
+a Markhor
+a Moose
+a Mule
+a Mule Deer
+a Muntjac
+a Musk Deer
+a Muskox
+Nelore Cattle
+Nguni Cattle
+a Nigerian Goat
+a Nilgai
+a Nubian Goat
+a Nyala
+an Okapi
+an Onager
+an Oribi
+an Ox
+a Peruvian Guinea Pig
+a Pig
+a Pronghorn
+a Pygmy Hippopotamus
+a Pygora Goat
+a Père David's Deer
+a Red Deer
+a Reindeer
+a Rhinoceros
+a Roe Deer
+a Roosevelt Elk
+a Saanen Goat
+a Saiga
+a Sambar
+a Saola
+a Savanna Goat
+a Scimitar-horned Oryx
+Senepol Cattle
+a Sheep
+a Siberian Ibex
+a Sichuan Takin (Tibetan Takin)
+a Sika Deer
+a Spanish Goat
+a Springbok
+a Sri Lankan Elephant
+a Sumatran Elephant
+a Sumatran Rhinoceros
+a Takin
+a Tapir
+a Teacup Miniature Horse
+a Teddy Guinea Pig
+a Tennessee Walking Horse
+an Urial
+a Vicuña
+a Warthog
+a Water Buffalo
+a Waterbuck
+Welsh Black Cattle
+a White Rhinoceros
+a White-tail deer
+a Whitetail Deer
+a Wild Boar
+a Wildebeest
+a Wood Bison
+a Woolly Rhinoceros
+a Zebra
+Zebra Mussels
+a Zebra Pleco
+a Zebu
+a Zonkey
+a Zorse

@@ -1,0 +1,2 @@
+__inj_gunshot_wound_limb_course_handgun_near_untreated__
+__inj_gunshot_wound_limb_course_handgun_near_treated__

@@ -1,0 +1,22 @@
+a Bandicoot
+a Bilby
+a Common Spotted Cuscus
+an Eastern Barred Bandicoot
+an Echidna
+a Kangaroo
+a Koala
+a Kowari
+a Nabarlek
+a Numbat
+an Opossum
+a Pademelon
+a Platypus
+a Possum
+a Potoroo
+a Quokka
+a Quoll
+a Sugar Glider
+a Tasmanian Devil
+a Tree Kangaroo
+a Wallaby
+a Wombat

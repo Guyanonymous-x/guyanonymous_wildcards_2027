@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, replacing the old flowers on the cross with fresh ones, looking at the cross.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, repainting the white cross with a small brush, looking at the lettering.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, kneeling by the cross with a lit candle, looking at the photograph.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, standing beside a parked pickup truck, looking at the cross from the shoulder.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, straightening the solar lights, looking down at the ground.
+__m_create_random_man_short_20up__ The person wears a highway worker's orange vest and hard hat, mowing carefully around the memorial, looking at the cross.

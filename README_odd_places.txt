@@ -1,21 +1,23 @@
-Guyanonymous' Wildcards 2027: Odd Places v5.0
+Guyanonymous' Wildcards 2027: Odd Places v6.0
 =============================================
 
-File: Guyanonymous_Wildcards_2027_Odd_Places_v5.0.zip (version v5.0)
-An add-on. Needs: People v5.0, Clothing v5.0 and Helpers v5.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Odd_Places_v6.0.zip (version v6.0)
+An add-on. Needs: People v6.0, Clothing v6.0 and Helpers v6.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: odd places: abandoned and ruined places, curious rooms and crafts, hidden and underground places, wild nature extremes.
 
-7,192 lists in 7 folders. 29 of them end in _prompt: each of those builds a whole prompt.
+7,315 lists in 7 folders. 74 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
-  abandoned_ruined (982)
+  abandoned_ruined (1,030)
   curious_rooms_and_crafts (3,278)
   floating_and_crossings (898)
-  hidden_underground (891)
-  pickers (127)
+  hidden_underground (923)
+  pickers (130)
   shared_pieces (25)
-  wild_nature_extremes (991)
+  wild_nature_extremes (1,031)
+
+New in v6.0: the abandoned, hidden and wild places where the dead are found, 15 places shown empty (123 lists); start with __odd_pick_bodyplace__.
 
 Good first ones:
   __loc_odd_scene__
@@ -29,7 +31,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __loc_odd_scene__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_odd_places_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __loc_odd_scene__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_odd_places_v6.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

@@ -1,0 +1,2 @@
+__graphic_inj_electrical_burn_entry_exit_time_untreated__
+__graphic_inj_electrical_burn_entry_exit_time_treated__

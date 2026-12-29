@@ -1,0 +1,1 @@
+The location is a room in a roadside motel. The layout is __loc_bodyplace_motel_room_layout__. The floor is __loc_bodyplace_motel_room_surface__. Details include __loc_bodyplace_motel_room_detail__. __loc_bodyplace_motel_room_activity__ __loc_bodyplace_motel_room_light__

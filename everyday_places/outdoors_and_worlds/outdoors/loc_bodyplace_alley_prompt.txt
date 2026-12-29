@@ -1,0 +1,1 @@
+The location is an alley behind shops. The layout is __loc_bodyplace_alley_layout__. The ground is __loc_bodyplace_alley_surface__. Details include __loc_bodyplace_alley_detail__. __loc_bodyplace_alley_activity__ __loc_bodyplace_alley_light__

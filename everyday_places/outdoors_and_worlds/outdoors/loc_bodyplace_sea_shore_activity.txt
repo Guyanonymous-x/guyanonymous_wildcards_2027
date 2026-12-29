@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, walking the tide line, looking down at the seaweed.
+__f_create_random_woman_short_20up__ The person wears a rain jacket, jeans and rubber boots, picking up litter into a bag, looking at the sand.
+__m_create_random_man_short_20up__ The person wears a beach patrol's red jacket and shorts, standing by the warning flag, looking out to sea.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, collecting shells in a bucket, looking down at the shells.
+__m_create_random_man_short_20up__ The person wears a heavy sweater, jeans and boots, walking among the driftwood, looking at a piece of wood.
+__f_create_random_woman_short_20up__ The person wears a running jacket and leggings, jogging on the wet sand, looking ahead along the beach.

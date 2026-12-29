@@ -1,0 +1,6 @@
+__inj_subungual_hematoma_name_forklift_crush__ from the wheel of a forklift rolling onto the foot; __inj_subungual_hematoma_course__
+__inj_subungual_hematoma_name_forklift_crush__ from a load dropped from a forklift onto the foot; __inj_subungual_hematoma_course__
+__inj_foot_crush_name__ from the wheel of a forklift running over the foot; __inj_foot_crush_course__
+__inj_foot_crush_name__ from a pallet load lowered onto the foot by a forklift; __inj_foot_crush_course__
+__inj_crush_injury_leg_fasciotomy_name__ from a leg pinned under a load that fell from a forklift; __inj_crush_injury_leg_fasciotomy_course__
+__inj_crush_injury_leg_fasciotomy_name__ from a leg trapped between a forklift and a rack; __inj_crush_injury_leg_fasciotomy_course__

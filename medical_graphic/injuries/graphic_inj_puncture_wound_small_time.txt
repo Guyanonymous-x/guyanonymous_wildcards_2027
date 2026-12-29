@@ -1,0 +1,2 @@
+__graphic_inj_puncture_wound_small_time_untreated__
+__graphic_inj_puncture_wound_small_time_treated__

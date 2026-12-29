@@ -1,0 +1,13 @@
+__rtb_fig_era_prehistory_prompt__
+__rtb_fig_era_ancient_prompt__
+__rtb_fig_era_1800s_prompt__
+__rtb_fig_era_today_prompt__
+__rtb_fig_d150_prompt__
+__rtb_fig_d15000bc_prompt__
+__rtb_fig_d1686_prompt__
+__rtb_fig_d1850bc_prompt__
+__rtb_fig_d1949_prompt__
+__rtb_fig_d250_prompt__
+__rtb_fig_d600_prompt__
+__rtb_fig_d790_prompt__
+__rtb_fig_d950_prompt__

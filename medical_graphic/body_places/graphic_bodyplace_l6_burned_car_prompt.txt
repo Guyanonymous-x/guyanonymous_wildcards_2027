@@ -1,0 +1,1 @@
+__graphic_bodyplace_view__ __graphic_bodyplace_burned_car_pose__. The body shows the signs of __graphic_inj_fatal_burns_l6_name__; __graphic_inj_fatal_burns_l6_wound__. __loc_odd_bodyplace_burned_car_empty_prompt__

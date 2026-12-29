@@ -8,3 +8,4 @@ __vx_monorail_frame_prompt__
 __vx_funicular_frame_prompt__
 __vx_cable_car_frame_prompt__
 __vx_handcar_frame_prompt__
+__vx_horse_tram_frame_prompt__

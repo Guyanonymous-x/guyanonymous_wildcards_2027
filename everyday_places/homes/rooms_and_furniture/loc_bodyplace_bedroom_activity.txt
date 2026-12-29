@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, changing the sheets on the bed, looking down at the fitted sheet.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, folding a sweater on the bed, looking at the folded stack.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, opening the curtains, looking out of the window.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, running a vacuum cleaner across the floor beside the bed, looking down at the vacuum cleaner.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, sitting on the edge of the bed tying shoelaces, looking down at the shoes.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, hanging a shirt on the back of the door, looking at the hanger.

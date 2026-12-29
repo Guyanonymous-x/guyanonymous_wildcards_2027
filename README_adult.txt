@@ -1,22 +1,22 @@
-Guyanonymous' Wildcards 2027: Adult v5.0   18+ / NSFW
+Guyanonymous' Wildcards 2027: Adult v6.0   18+ / NSFW
 =====================================================
 
 18+ / NSFW. This module holds explicit adult content. For adults only.
 
-File: Guyanonymous_Wildcards_2027_Adult_v5.0.zip (version v5.0)
-An add-on. Needs: People v5.0, Clothing v5.0 and Helpers v5.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Adult_v6.0.zip (version v6.0)
+An add-on. Needs: People v6.0, Clothing v6.0 and Helpers v6.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: sexual (NSFW) content: six levels from suggestive to climax and groups, kama sutra, themed scenes, sex toys and chastity devices, secret masked balls, erections and fluids, sex dolls, camera views and superpowers.
 
-7,003 lists in 17 folders. 3,138 of them end in _prompt: each of those builds a whole prompt.
+7,274 lists in 17 folders. 3,215 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
   camera_views (115)
   erections_and_fluids (82)
   kama_sutra (871)
-  levels (3,262)
-  people_and_pieces (206)
-  scene_settings (1,429)
+  levels (3,355)
+  people_and_pieces (307)
+  scene_settings (1,506)
   secret_masked_balls (264)
   sex_dolls (159)
   sex_toys_and_chastity (380)
@@ -43,6 +43,8 @@ Some folders, in plain words:
   superpowers: comic sexual superpowers.
   shared_pieces: lists the scenes here call, the same as in the Genres and Jobs modules.
 
+New in v6.0: the Taiwan electric flower car show, the truck stage at funerals and temple festivals, in the 1980s and today, at levels 1 to 4, in scene_settings and the level folders; the occasion pickers __adult_l1_occasion_prompt__ to __adult_l4_occasion_prompt__ call it.
+
 Good first ones:
   __adult_prompt__
   __adult_l1_prompt__
@@ -54,7 +56,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __adult_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_adult_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __adult_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_adult_v6.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

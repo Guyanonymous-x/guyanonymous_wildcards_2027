@@ -1,0 +1,3 @@
+__rtb_fig_yupik_figure_prompt__
+__rtb_fig_yupik_group_prompt__
+__rtb_fig_yupik_art_prompt__

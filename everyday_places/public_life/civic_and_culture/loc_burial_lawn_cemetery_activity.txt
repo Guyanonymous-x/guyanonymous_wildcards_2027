@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, kneeling to turn up the vase on a bronze plaque, looking at the flowers going into it.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, driving a ride-on mower in long stripes across the lawn, looking ahead along the row.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, walking across the lawn searching the plaques, looking down at the names.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, sitting on the stone bench under the tree, looking out over the lawn.
+__m_create_random_man_short_20up__ The person wears a dark suit and a black tie under __occasion_funeral_mourning_layer_dressed__, brushing grass clippings off a plaque, looking at the plaque.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, checking plaque numbers against a tablet, looking at the screen.

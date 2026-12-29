@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a knee-length tunic of woven wool, a leather belt, a hide cloak pinned at the shoulder and leather shoes, carrying a basket of chalk up the mound, looking at the slope.
+__f_create_random_woman_short_20up__ The person wears a long woven wool dress, a hide cloak fastened with a wooden pin, a string of stone beads and leather shoes, loosening chalk in the ditch with an antler pick, looking down at the chalk.
+__m_create_random_man_short_20up__ The person wears a knee-length tunic of woven wool, a leather belt, a hide cloak pinned at the shoulder and leather shoes, laying a square of turf on the mound, looking at the turf.
+__f_create_random_woman_short_20up__ The person wears a long woven wool dress, a hide cloak fastened with a wooden pin, a string of stone beads and leather shoes, setting a pottery beaker on the stone, looking at the beaker.
+__m_create_random_man_short_20up__ The person wears a knee-length tunic of woven wool, a leather belt, a hide cloak pinned at the shoulder and leather shoes, feeding the fire with brushwood, looking at the flames.
+__f_create_random_woman_short_20up__ The person wears a long woven wool dress, a hide cloak fastened with a wooden pin, a string of stone beads and leather shoes, standing on top of the mound, looking out across the valley.

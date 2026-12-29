@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, climbing the stone steps to a tomb door, looking up at the facade.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, standing in a dark doorway, looking out across the valley.
+__f_create_random_woman_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, measuring a carved doorway with a tape, looking at the measurement.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, photographing the facade, looking up through the viewfinder.
+__m_create_random_man_short_20up__ The person wears a local guide's long robe and head scarf, pointing up at the carving, looking at the visitors.
+__m_create_random_man_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, standing on a ladder at the cliff, looking at the carved surface.

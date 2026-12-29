@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a police officer's navy uniform and a high-visibility vest, setting out traffic cones, looking down the road at the traffic.
+__f_create_random_woman_short_20up__ The person wears a firefighter's tan turnout coat and helmet, the thick fireproof coat of a firefighter, checking a crushed car door, looking at the hinge.
+__m_create_random_man_short_20up__ The person wears a tow truck driver's reflective jacket and work gloves, hooking a chain to the wreck, looking at the hook.
+__f_create_random_woman_short_20up__ The person wears a police officer's navy uniform and a high-visibility vest, rolling a measuring wheel along the skid marks, looking at the counter on the wheel.
+__m_create_random_man_short_20up__ The person wears a paramedic's dark blue uniform and gloves, carrying a medical bag toward the wreck, looking at the driver's door.
+__f_create_random_woman_short_20up__ The person wears a highway worker's orange vest and hard hat, sweeping broken glass off the road, looking down at the glass.

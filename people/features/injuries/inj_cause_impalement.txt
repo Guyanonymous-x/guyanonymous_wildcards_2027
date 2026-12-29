@@ -1,0 +1,4 @@
+__inj_ragged_laceration_leg_name__ from a fall onto an iron fence spike; __inj_ragged_laceration_leg_course_impalement__
+__inj_ragged_laceration_leg_name__ from a fall onto a jutting length of rebar on a building site; __inj_ragged_laceration_leg_course_impalement__
+__inj_laparotomy_scar_name__ to remove a fence spike driven into the belly; __inj_laparotomy_scar_course__
+__inj_laparotomy_scar_name__ for an impalement on a length of rebar through the belly wall; __inj_laparotomy_scar_course__

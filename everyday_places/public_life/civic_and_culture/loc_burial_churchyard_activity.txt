@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, kneeling to clear the moss from an old headstone, looking closely at the lettering.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, walking slowly along the path between the graves, looking at the names on the stones.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, mowing the grass between the graves with a push mower, looking down at the line of the cut.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, standing at a grave with a small bunch of flowers, looking down at the headstone.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, copying the words of an old headstone into a notebook, looking from the stone to the page.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, sitting on the bench by the wall, looking across the churchyard to the church.

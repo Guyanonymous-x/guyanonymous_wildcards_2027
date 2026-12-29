@@ -1,0 +1,6 @@
+a mascot of __rtb_masc_1900_1945_bareanimals__, __rtb_style_food_wholeskin_build__, with __rtb_style_food_face__
+a mascot of __rtb_masc_1900_1945_bareanimals__, __rtb_style_food_headdress_build__
+a mascot of __rtb_masc_1945_1970_animals__, __rtb_style_food_wholeskin_build__, with __rtb_style_food_face__
+a mascot of __rtb_masc_1945_1970_animals__, __rtb_style_food_headdress_build__
+a mascot of __rtb_masc_today_character__, __rtb_style_food_wholeskin_build__, with __rtb_style_food_face__
+a mascot of __rtb_masc_today_animals__, __rtb_style_food_headdress_build__

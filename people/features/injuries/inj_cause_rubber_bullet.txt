@@ -1,0 +1,4 @@
+__inj_contusion_round_projectile_name__ from a rubber bullet fired by police; __inj_contusion_round_projectile_course__
+__inj_contusion_round_projectile_name__ from a plastic baton round fired at a crowd; __inj_contusion_round_projectile_course__
+__inj_eye_injury_patched_name__ from a rubber bullet striking the eye at a street protest; __inj_eye_injury_patched_course__
+__inj_eye_injury_patched_name__ from a plastic baton round fired by police striking the face; __inj_eye_injury_patched_course__

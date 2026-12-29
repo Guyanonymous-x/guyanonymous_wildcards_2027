@@ -1,0 +1,3 @@
+__adult_l1_rtb_fund_prompt__
+__adult_l1_rtb_meme_prompt__
+__adult_l1_rtb_onefinger_any__

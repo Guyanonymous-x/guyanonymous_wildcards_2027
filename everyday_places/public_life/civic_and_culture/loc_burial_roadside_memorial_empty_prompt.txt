@@ -1,0 +1,1 @@
+The location is a roadside memorial, a descanso, __loc_burial_roadside_memorial_layout__. The ground is __loc_burial_roadside_memorial_surface__. Details include __loc_burial_roadside_memorial_detail__. __loc_burial_roadside_memorial_light__

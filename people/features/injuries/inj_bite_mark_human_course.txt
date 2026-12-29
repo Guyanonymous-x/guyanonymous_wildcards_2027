@@ -1,0 +1,2 @@
+__inj_bite_mark_human_course_untreated__
+__inj_bite_mark_human_course_treated__

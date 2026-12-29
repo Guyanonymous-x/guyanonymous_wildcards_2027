@@ -1,0 +1,3 @@
+from a lightning strike in a storm, an accident
+from a nearby lightning strike on open ground, an accident
+from a lightning strike on a hilltop during a storm, an accident

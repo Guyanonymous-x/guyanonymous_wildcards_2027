@@ -1,0 +1,6 @@
+__inj_bite_wound_small_animal_name__ from a dog bite; __inj_bite_wound_small_animal_course__
+__inj_bite_wound_small_animal_name__ from a bite by a dog running loose; __inj_bite_wound_small_animal_course__
+__inj_bite_wound_face_name__ from a dog bite; __inj_bite_wound_face_course__
+__inj_bite_wound_face_name__ from a bite by a dog the person leaned over; __inj_bite_wound_face_course__
+__inj_facial_reconstruction_scars_name__ after a dog bite to the face; __inj_facial_reconstruction_scars_course_dog_bite__
+__inj_facial_reconstruction_scars_name__ after a large dog's bite tore the face; __inj_facial_reconstruction_scars_course_dog_bite__

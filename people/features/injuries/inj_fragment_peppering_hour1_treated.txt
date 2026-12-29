@@ -1,0 +1,3 @@
+__inj_fragment_peppering_hour1_treated_lighter__
+__inj_fragment_peppering_hour1_treated_medium__
+__inj_fragment_peppering_hour1_treated_darker__

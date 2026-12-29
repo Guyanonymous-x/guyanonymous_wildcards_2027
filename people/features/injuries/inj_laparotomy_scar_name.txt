@@ -1,0 +1,8 @@
+a midline laparotomy, a surgical incision along the center of the belly to reach the abdomen, running above and below the navel
+a midline laparotomy, a surgical incision down the middle of the belly to reach the abdomen, curving around the navel
+a midline laparotomy, a surgical incision down the middle of the belly to reach the abdomen, skirting the right of the navel
+a midline laparotomy, a surgical incision down the middle of the belly to reach the abdomen, skirting the left of the navel
+an exploratory laparotomy, a long midline incision made to find and repair damage inside the belly, running down the middle above and below the navel
+an exploratory laparotomy, a long midline incision made to find and repair damage inside the belly, passing to the right of the navel
+an exploratory laparotomy, a long midline incision made to find and repair damage inside the belly, passing to the left of the navel
+an exploratory laparotomy, a long midline incision made to find and repair damage inside the belly, curving around the navel

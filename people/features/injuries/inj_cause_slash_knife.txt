@@ -1,0 +1,6 @@
+__inj_incised_wound_face_name__ from a knife in an assault; __inj_incised_wound_face_course__
+__inj_incised_wound_face_name__ from a knife blade in a fight; __inj_incised_wound_face_course__
+__inj_incised_wound_forearm_name__ from a knife in an assault; __inj_incised_wound_forearm_course__
+__inj_incised_wound_forearm_name__ from a slip of a boning knife at work in a meat plant; __inj_incised_wound_forearm_course__
+__inj_defensive_cuts_hand_name__ from a knife, in a slashing; __inj_defensive_cuts_hand_course__
+__inj_defensive_cuts_hand_name__ from a knife blade, as defensive cuts in a slashing; __inj_defensive_cuts_hand_course__

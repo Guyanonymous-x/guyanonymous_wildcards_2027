@@ -1,0 +1,3 @@
+a mascot of __rtb_masc_f3025_character__, __rtb_style_living_plant_notworn_build__
+a mascot of __rtb_masc_f3025_character__, __rtb_style_swarm_notworn_build__, with __rtb_style_swarm_face__
+a mascot of __rtb_masc_f3025_character__, __rtb_style_ice_glass_notworn_build__

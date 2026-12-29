@@ -1,21 +1,27 @@
-Guyanonymous' Wildcards 2027: Medical Graphic v5.0   18+ / NSFW
+Guyanonymous' Wildcards 2027: Medical Graphic v6.0   18+ / NSFW
 ===============================================================
 
 18+ / NSFW. This module holds explicit adult content. For adults only.
 
-File: Guyanonymous_Wildcards_2027_Medical_Graphic_v5.0.zip (version v5.0)
-An add-on. Needs: People v5.0, Clothing v5.0 and Helpers v5.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Medical_Graphic_v6.0.zip (version v6.0)
+An add-on. Needs: People v6.0, Clothing v6.0 and Helpers v6.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
-What it holds: medical scenes above PG-13: intimate clinical exams (pelvic, Pap, breast, mammogram, prostate, rectal, testicular), surgery in progress, and all of childbirth: labour scenes at levels 1 to 4 and the full-term birth at levels 1 to 6.
+What it holds: medical scenes above PG-13: intimate clinical exams (pelvic, Pap, breast, mammogram, prostate, rectal, testicular), surgery in progress, all of childbirth: labour scenes at levels 1 to 4 and the full-term birth at levels 1 to 6; and, from v6.0, the section from injuries to funerals: injuries, bodies over time, the morgue and autopsy, embalming, the body where it is found, and burial remains.
 
-1,135 lists in 9 folders. 117 of them end in _prompt: each of those builds a whole prompt.
+5,047 lists in 15 folders. 739 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
+  bodies_over_time (161)
+  body_places (186)
+  burial_remains (54)
   childbirth (539)
   death_and_autopsy (2)
+  embalming (273)
+  injuries (2,809)
   intimate_exams (212)
-  pickers (7)
-  shared_pieces (118)
+  morgue_and_autopsy (161)
+  pickers (11)
+  shared_pieces (382)
   surgery_in_progress (257)
 
 Some folders, in plain words:
@@ -27,8 +33,23 @@ Some folders, in plain words:
   labour_and_helpers: the person in labour and the people helping, including labour at home.
   unclothed: the bare body of the person giving birth, by age and build.
   after_birth: the moments right after the birth.
+  injuries: the open wounds at their levels, the injuries at four times after death (within an hour, about six hours, a day, three days), the intents that fit each cause, and the prompts at levels 1 to 6 that join them to the People injury lists (People, features\injuries); 27 fatal injuries at level 6, picked by __graphic_inj_l6_prompt__.
+  bodies_over_time: how a body changes after death in 14 places over seven stages, from an hour to years. Start with __graphic_bodytime_prompt__.
+  morgue_and_autopsy: the rooms where the dead are kept, identified and examined, and the people who work there, in 8 eras from the anatomy theater to today and a proposed future. Start with __graphic_morgue_prompt__.
+  embalming: how the dead are embalmed, or washed and dressed without embalming, in 11 eras from the Chinchorro to today and in 8 cultures. Start with __graphic_embalm_prompt__.
+  body_places: the body at each of the 45 places where the dead are found (the places themselves are in Everyday Places and Odd Places), covered, fresh and found late, at levels 2, 3 and 6. Start with __graphic_bodyplace_prompt__.
+  burial_remains: the remains at 11 burial sites, from the mass grave to the potter's field, at levels 2, 3 and 6. Start with __graphic_burial_prompt__.
   pickers: lists that pick one scene or piece from the folders above (their names start with graphic_).
   shared_pieces: medical lists the scenes here call, the same as in the Medical module.
+
+New in v6.0, six folders for the section from injuries to funerals:
+  injuries (2,809 lists): the open wounds at their levels, the injuries at four times after death (within an hour, about six hours, a day, three days), the intents that fit each cause, and the prompts at levels 1 to 6 that join them to the People injury lists; 27 fatal injuries at level 6, picked by __graphic_inj_l6_prompt__.
+  bodies_over_time (161 lists): how a body changes after death in 14 places over seven stages, from an hour to years; __graphic_bodytime_prompt__.
+  morgue_and_autopsy (161 lists): the rooms where the dead are kept, identified and examined, and the people who work there, in 8 eras from the anatomy theater to today and a proposed future, levels 1 to 6; __graphic_morgue_prompt__.
+  embalming (273 lists): how the dead are embalmed, or washed and dressed without embalming, in 11 eras from the Chinchorro to today and in 8 cultures, levels 1 to 6; __graphic_embalm_prompt__.
+  body_places (186 lists): the body at each of the 45 places where the dead are found, covered, fresh and found late, at levels 2, 3 and 6; __graphic_bodyplace_prompt__.
+  burial_remains (54 lists): the remains at 11 burial sites, from the mass grave to the potter's field, at levels 2, 3 and 6; __graphic_burial_prompt__.
+Please note: the new injury lists are far from perfect, but they give a good start for many injuries.
 
 Good first ones:
   __birth_prompt__
@@ -42,7 +63,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __birth_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_medical_graphic_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __birth_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_medical_graphic_v6.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

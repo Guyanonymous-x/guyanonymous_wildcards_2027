@@ -1,0 +1,1 @@
+__graphic_inj_view_l2__ __inj_defensive_cuts_hand_name__, __graphic_inj_defensive_cuts_hand_intent_assault__; __inj_defensive_cuts_hand_course__

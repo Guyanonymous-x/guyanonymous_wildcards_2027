@@ -1,0 +1,1 @@
+The location is a memorial reef on the sea floor, __loc_burial_memorial_reef_layout__. The sea floor is __loc_burial_memorial_reef_surface__. Details include __loc_burial_memorial_reef_detail__. __loc_burial_memorial_reef_light__

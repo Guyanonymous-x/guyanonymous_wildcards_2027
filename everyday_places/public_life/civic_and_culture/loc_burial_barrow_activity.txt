@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, climbing the path to the top of the mound, looking out over the land.
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, reading the information board, looking at the drawing.
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, crouching to look into the stone entrance, looking into the dark.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, photographing the row of mounds, looking through the viewfinder.
+__f_create_random_woman_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, measuring the ditch with a tape, looking at the tape.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, resting against the stile, looking up at the mound.

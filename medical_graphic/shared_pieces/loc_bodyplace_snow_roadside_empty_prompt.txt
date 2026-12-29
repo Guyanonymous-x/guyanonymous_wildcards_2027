@@ -1,0 +1,1 @@
+The location is a snowy roadside in winter, __loc_bodyplace_snow_roadside_layout__. The ground is __loc_bodyplace_snow_roadside_surface__. Details include __loc_bodyplace_snow_roadside_detail__. __loc_bodyplace_snow_roadside_light__

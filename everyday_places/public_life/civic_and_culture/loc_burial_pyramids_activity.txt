@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, a sun hat, standing at the foot of a pyramid, looking up at the blocks.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, bending to enter the low tunnel, looking down the passage.
+__m_create_random_man_short_20up__ The person wears a long robe and head scarf, leading a camel, looking at the tourists.
+__f_create_random_woman_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, copying hieroglyphs into a notebook, looking at the wall.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, photographing the pyramids at sunrise, looking through the viewfinder.
+__m_create_random_man_short_20up__ The person wears a guard's uniform, standing by the gated entrance, looking at the visitors.

@@ -1,0 +1,2 @@
+__graphic_inj_finger_amputation_l5_wound_clean__; __graphic_inj_finger_amputation_hour1_treated__
+__inj_finger_amputation_extent__; __graphic_inj_finger_amputation_day1_treated__

@@ -1,0 +1,8 @@
+__inj_laceration_scalp_name__ from a blow with a glass bottle; __inj_laceration_scalp_course__
+__inj_laceration_scalp_name__ from being struck over the head with a glass bottle; __inj_laceration_scalp_course__
+__inj_laceration_face_name__ from a blow with a glass bottle; __inj_laceration_face_course__
+__inj_laceration_face_name__ from being struck in the face with a bottle; __inj_laceration_face_course__
+__inj_split_lip_name__ from a blow to the mouth with a glass bottle; __inj_split_lip_course__
+__inj_split_lip_name__ from being struck in the face with a bottle; __inj_split_lip_course__
+__inj_eye_injury_patched_name__ from a blow to the eye with a glass bottle in a bar fight; __inj_eye_injury_patched_course__
+__inj_eye_injury_patched_name__ from being hit across the eye with a glass bottle in an assault; __inj_eye_injury_patched_course__

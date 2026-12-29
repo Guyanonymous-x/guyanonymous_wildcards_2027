@@ -1,0 +1,8 @@
+__inj_leg_fracture_external_fixator_name_rifle__ from a rifle bullet through the shin; __inj_leg_fracture_external_fixator_course_rifle__
+__inj_leg_fracture_external_fixator_name_rifle__ from a stray rifle bullet striking the lower leg; __inj_leg_fracture_external_fixator_course_rifle__
+__inj_gunshot_wound_limb_name__ from a rifle bullet; __inj_gunshot_wound_limb_course_rifle__
+__inj_gunshot_wound_limb_name__ from a stray rifle bullet at long range; __inj_gunshot_wound_limb_course_rifle__
+__inj_laparotomy_scar_name__ for a rifle bullet wound to the belly; __inj_laparotomy_scar_course__
+__inj_laparotomy_scar_name__ for blood in the belly from a rifle bullet; __inj_laparotomy_scar_course__
+__inj_skin_graft_limb_name__ from a rifle bullet that tore a wide exit wound; __inj_skin_graft_limb_course__
+__inj_skin_graft_limb_name__ from a high-velocity rifle bullet; __inj_skin_graft_limb_course__

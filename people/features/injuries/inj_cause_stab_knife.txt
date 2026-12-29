@@ -1,0 +1,6 @@
+__inj_defensive_cuts_hand_name__ from a knife, in a stabbing; __inj_defensive_cuts_hand_course__
+__inj_defensive_cuts_hand_name__ from a knife blade, as defensive cuts in a stabbing; __inj_defensive_cuts_hand_course__
+__inj_stab_wound_torso_name__ from a knife, in a stabbing; __inj_stab_wound_torso_course_stab_knife__
+__inj_stab_wound_torso_name__ from a kitchen knife, in a stabbing; __inj_stab_wound_torso_course_stab_knife__
+__inj_laparotomy_scar_name__ for a knife wound to the belly; __inj_laparotomy_scar_course__
+__inj_laparotomy_scar_name__ to repair the damage from a stab wound through the belly wall; __inj_laparotomy_scar_course__

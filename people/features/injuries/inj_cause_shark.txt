@@ -1,0 +1,4 @@
+__inj_bite_wound_large_predator_name__ from a shark bite while swimming; __inj_bite_wound_large_predator_course_shark__
+__inj_bite_wound_large_predator_name__ from a shark bite while wading in the surf; __inj_bite_wound_large_predator_course_shark__
+__inj_leg_amputation_name__ from a shark bite while surfing; __inj_leg_amputation_course_shark__
+__inj_leg_amputation_name__ from a shark attack while swimming off a reef; __inj_leg_amputation_course_shark__

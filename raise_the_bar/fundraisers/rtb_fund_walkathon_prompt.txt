@@ -1,0 +1,4 @@
+__rtb_fund_walkathon_1970s_group_prompt__
+__rtb_fund_walkathon_1970s_pair_prompt__
+__rtb_fund_walkathon_1970s_one_prompt__
+__rtb_fund_walkathon_1970s_crowd_prompt__

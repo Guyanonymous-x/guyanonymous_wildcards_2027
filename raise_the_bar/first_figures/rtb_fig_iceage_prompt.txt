@@ -1,0 +1,3 @@
+__rtb_fig_iceage_figure_prompt__
+__rtb_fig_iceage_group_prompt__
+__rtb_fig_iceage_art_prompt__

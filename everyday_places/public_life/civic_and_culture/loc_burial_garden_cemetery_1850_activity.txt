@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a full-skirted striped silk day dress, a paisley shawl and a ribboned bonnet, carrying a parasol, strolling the walk with a guidebook, looking at an obelisk.
+__m_create_random_man_short_20up__ The person wears a frock coat, a checked waistcoat, light trousers and a tall hat, carrying a cane, reading the lettering on a new tomb, looking at the words.
+__f_create_random_woman_short_20up__ The person wears a full-skirted black crape mourning dress, black gloves and a black bonnet with a long crape veil, sitting on a cast-iron bench beside a grave, looking at the marble lamb.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_1800s__, raking the gravel walk, looking at the rake.
+__m_create_random_man_short_20up__ The person wears a frock coat, a checked waistcoat, light trousers and a tall hat, carrying a cane, a sketchbook in hand, drawing the chapel from the drive, looking at the drawing.
+__f_create_random_woman_short_20up__ The person wears a full-skirted black crape mourning dress, black gloves and a black bonnet with a long crape veil, planting flowers at a new grave, looking down at the bed.

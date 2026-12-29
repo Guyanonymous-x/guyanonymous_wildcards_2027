@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a wool blouse, a short corded skirt, a bronze belt disc and a cloak, setting the lidded urn into the pit, looking down at the urn.
+__m_create_random_man_short_20up__ The person wears a wool tunic, a cloak fastened with a bronze pin and leather shoes, digging a small pit with a wooden spade, looking at the sand.
+__m_create_random_man_short_20up__ The person wears a wool tunic, a cloak fastened with a bronze pin and leather shoes, fitting a slab into the cist, looking at the stones.
+__f_create_random_woman_short_20up__ The person wears a wool blouse, a short corded skirt, a bronze belt disc and a cloak, placing a clay cup beside the pit, looking at the cup.
+__m_create_random_man_short_20up__ The person wears a wool tunic, a cloak fastened with a bronze pin and leather shoes, driving a wooden post at a mound, looking at the post.
+__f_create_random_woman_short_20up__ The person wears a wool blouse, a short corded skirt, a bronze belt disc and a cloak, laying stones in a ring, looking at the circle.

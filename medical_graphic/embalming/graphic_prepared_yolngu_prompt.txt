@@ -1,0 +1,3 @@
+__graphic_prepared_yolngu_l1_prompt__
+__graphic_prepared_yolngu_l3_prompt__
+__graphic_prepared_yolngu_l6_prompt__

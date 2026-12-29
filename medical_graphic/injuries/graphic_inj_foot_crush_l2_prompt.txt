@@ -1,0 +1,2 @@
+__graphic_inj_view_l2__ __inj_foot_crush_name__, __graphic_inj_foot_crush_intent_accident__; __inj_foot_crush_course__
+__graphic_inj_view_l2__ __inj_foot_crush_name__, __graphic_inj_foot_crush_intent_war__; __inj_foot_crush_course__

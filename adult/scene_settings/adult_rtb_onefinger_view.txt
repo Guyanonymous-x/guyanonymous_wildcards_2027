@@ -1,0 +1,4 @@
+Eye-level view into the mirror, a 26mm phone lens.
+Chest-height view into the mirror, a 26mm phone lens.
+Slightly low view into the mirror, a 24mm phone lens.
+Slightly high view into the mirror, a 26mm phone lens, a soft glare where the phone faces the glass.

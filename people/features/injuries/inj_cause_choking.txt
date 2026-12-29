@@ -1,0 +1,3 @@
+__inj_contusion_body_name_choking__ from abdominal thrusts given to clear a blocked airway; __inj_contusion_body_course_choking__
+__inj_contusion_body_name_choking__ from firm upward thrusts below the breastbone to clear a blocked airway; __inj_contusion_body_course_choking__
+__inj_petechiae_face_name_choking__ from choking on food lodged in the throat; __inj_petechiae_face_course_choking__

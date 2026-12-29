@@ -1,0 +1,86 @@
+an Aardvark
+an Aardwolf
+an African Civet
+an African Palm Civet
+an Angora Ferret
+an Anteater
+an Apennine Wolf
+an Arabian Wolf
+an Arctic Fox
+an Arctic Wolf
+an Armadillo
+an Asian Palm Civet
+a Badger
+a Banded Palm Civet
+a Bat-Eared Fox
+a Binturong
+a Black-Footed Ferret
+a Brown Hyena
+a Cinnamon Ferret
+a Coati
+a Coyote
+a Crab-Eating Fox
+a Cross Fox
+a Darwin's fox
+a Desert Wolf
+a Dhole
+a Dire Wolf
+an Elephant Shrew
+an Ermine
+a Eurasian Wolf
+a European Polecat
+a Fennec Fox
+a Ferret
+a Fisher
+a Fossa
+a Fox
+a Genet
+a Giant Armadillo
+a Giant Golden Mole
+a Golden Jackal
+a Golden Mole
+a Golden-Crowned Flying Fox
+a Gray Fox
+a Hedgehog
+a Honey Badger
+a Hyena
+a Jackal
+a Kinkajou
+a Kit Fox
+a Mackenzie Valley Wolf
+a Malayan Civet
+a Maned Wolf
+a Marble Fox
+a Masked Palm Civet
+a Meerkat
+a Mink
+a Mole
+a Mongoose
+an Olingo
+an Otter
+a Pangolin
+a Pine Marten
+a Pink Fairy Armadillo
+a Polecat
+a Raccoon
+a Red Fox
+a Red Wolf
+a River Otter
+a Rock Hyrax
+a Sable
+a Sable Ferret
+a Sea Otter
+a Shrew
+a Skunk
+a Sloth
+a Spotted Skunk
+a Star-nosed mole
+a Stoat
+a Striped Hyena
+a Tenrec
+a Tibetan Fox
+a Unau (Linnaeus's Two-Toed Sloth)
+a Weasel
+White Ferret / Albino Ferrets
+a Wolf
+a Wolverine

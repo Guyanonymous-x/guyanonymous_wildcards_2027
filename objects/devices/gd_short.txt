@@ -40,3 +40,4 @@ __gd_monitor_short__
 __gd_printer_short__
 __gd_router_short__
 __gd_mouse_short__
+__gd_tvconsole_short__

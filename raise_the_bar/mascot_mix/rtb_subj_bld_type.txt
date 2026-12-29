@@ -1,0 +1,20 @@
+a detached house
+a semi-detached house
+a terraced house
+a bungalow
+a cottage
+a farmhouse
+a townhouse
+a mansion
+a villa
+a manor house
+an apartment block
+a shop with flat above
+an inn or pub
+a schoolhouse
+a church
+a warehouse
+a mill
+a gatehouse
+a barn
+a railway station

@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a caver's coveralls, a helmet with a lamp and boots, climbing over the rocks, looking into the passage.
+__f_create_random_woman_short_20up__ The person wears a caver's coveralls and a helmet with a lamp, coiling a rope, looking at the rope.
+__m_create_random_man_short_20up__ The person wears a cave rescue team's red coveralls and a helmet, carrying a stretcher, looking at the floor.
+__f_create_random_woman_short_20up__ The person wears a park ranger's tan shirt, green trousers and a helmet, standing at the warning sign, looking into the cave.
+__m_create_random_man_short_20up__ The person wears a hiking jacket, cargo pants and a headlamp, ducking under the roof, looking ahead.
+__f_create_random_woman_short_20up__ The person wears a geologist's vest, a helmet and boots, tapping the wall with a hammer, looking at the rock.

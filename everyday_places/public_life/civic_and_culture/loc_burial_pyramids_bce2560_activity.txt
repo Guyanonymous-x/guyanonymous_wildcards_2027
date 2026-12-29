@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a white linen kilt and a linen head cloth, barefoot, hauling a sledge rope with a gang, looking at the block.
+__m_create_random_man_short_20up__ The person wears a white linen kilt and a linen head cloth, barefoot, pouring water from a jar in front of the sledge, looking at the sand.
+__m_create_random_man_short_20up__ The person wears a pleated linen kilt, a broad bead collar and a wig, the overseer's staff in hand, looking up the ramp.
+__f_create_random_woman_short_20up__ The person wears a long white linen sheath dress and a short dark wig, baking bread at a clay oven, looking at the loaves.
+__m_create_random_man_short_20up__ The person wears a white linen kilt and a linen head cloth, barefoot, cutting a block in the quarry with a copper chisel, looking at the stone.
+__m_create_random_man_short_20up__ The person wears a scribe's linen kilt and wig, writing tallies on papyrus, looking at the roll.

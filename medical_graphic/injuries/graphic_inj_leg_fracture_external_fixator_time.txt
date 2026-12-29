@@ -1,0 +1,2 @@
+__graphic_inj_leg_fracture_external_fixator_time_untreated__
+__graphic_inj_leg_fracture_external_fixator_time_treated__

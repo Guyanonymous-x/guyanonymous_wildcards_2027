@@ -1,0 +1,13 @@
+a Box Jellyfish
+a Comb Jellyfish
+a Coral
+a Freshwater Jellyfish
+a Giant Siphonophore
+an Immortal Jellyfish
+a Jellyfish
+a Man of War Jellyfish
+a Moon Jellyfish
+a Pyrosome
+a Sea Anemone
+a Sea Squirt
+a Sponge

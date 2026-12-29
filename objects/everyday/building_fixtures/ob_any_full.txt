@@ -1179,3 +1179,16 @@ __ob_gatepost_full__
 __ob_taxidermy_full__
 __ob_mounted_head_full__
 __ob_trophy_full__
+__ob_concert_poster_full__
+__ob_mimeograph_full__
+__ob_vhs_tape_full__
+__ob_floppy_disk_full__
+__ob_pride_flag_full__
+__ob_vigil_candle_full__
+__ob_memorial_quilt_panel_full__
+__ob_lava_lamp_full__
+__ob_kaleidoscope_full__
+__ob_vcr_full__
+__ob_skirt_lifter_full__
+__ob_cloth_face_mask_full__
+__ob_powder_compact_full__

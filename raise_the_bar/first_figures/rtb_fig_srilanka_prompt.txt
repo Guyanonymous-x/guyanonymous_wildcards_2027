@@ -1,0 +1,3 @@
+__rtb_fig_srilanka_figure_prompt__
+__rtb_fig_srilanka_group_prompt__
+__rtb_fig_srilanka_art_prompt__

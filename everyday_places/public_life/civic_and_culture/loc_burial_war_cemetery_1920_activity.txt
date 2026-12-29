@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_1900_1945__, setting a white headstone in place of a wooden cross, looking at the line of the row.
+__f_create_random_woman_short_20up__ The person wears a black calf-length coat, black gloves and a cloche hat, kneeling at a wooden cross, looking at the name strip.
+__m_create_random_man_short_20up__ The person wears a dark overcoat over a suit, a black armband and a trilby hat, a cane in hand, walking slowly along a row, looking at each cross.
+__m_create_random_man_short_20up__ The person wears a khaki army uniform with puttees and a peaked cap, carrying a stack of crosses to the cart, looking at the path.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_1900_1945__, laying turf between the rows, looking down at the strip.
+__f_create_random_woman_short_20up__ The person wears a black calf-length coat, black gloves and a cloche hat, writing in the register at the post, looking at the page.

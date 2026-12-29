@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a sculptor's long white smock and a soft cap, dusted with marble, carving the lace of a statue, looking at the chisel.
+__f_create_random_woman_short_20up__ The person wears a black silk mourning dress with a bustle and a black lace veil, standing before a new statue, looking at its face.
+__m_create_random_man_short_20up__ The person wears a black frock coat, a cravat and a tall hat, studying a tomb's bronze door, looking at the relief.
+__m_create_random_man_short_20up__ The person wears a stone carver's apron, a cap and rolled sleeves, polishing a marble step, looking at the stone.
+__f_create_random_woman_short_20up__ The person wears a black silk mourning dress with a bustle and a black lace veil, lighting the lamp in a tomb window, looking at the flame.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_1800s__, sweeping marble dust from the arcade floor, looking at the broom.

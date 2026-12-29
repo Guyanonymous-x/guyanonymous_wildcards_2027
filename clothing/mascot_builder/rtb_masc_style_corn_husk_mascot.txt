@@ -1,0 +1,6 @@
+a mascot of __rtb_masc_1900_1945_bareanimals__, __rtb_style_corn_husk_cape_build__
+a mascot of __rtb_masc_1900_1945_bareanimals__, __rtb_style_corn_husk_headdress_build__
+a mascot of __rtb_masc_1900_1945_bareanimals__, __rtb_style_corn_husk_wholeskin_build__, with __rtb_style_corn_husk_face__
+a mascot of __rtb_masc_today_animals__, __rtb_style_corn_husk_cape_build__
+a mascot of __rtb_masc_today_animals__, __rtb_style_corn_husk_headdress_build__
+a mascot of __rtb_masc_today_character__, __rtb_style_corn_husk_wholeskin_build__, with __rtb_style_corn_husk_face__

@@ -1,0 +1,30 @@
+an Assassin Snail
+a Bigfin Reef Squid
+a Blanket Octopus
+a Blue Dragon Sea Slug
+a Blue-Ringed Octopus
+a Chiton
+a Chromodoris Willani
+a Cockle
+a Colossal Squid
+a Cone Snail
+a Cuttlefish
+a Disco Clam
+a Giant African Land Snail
+a Giant Clam
+a Humboldt Squid
+a Limpet
+a Mollusk
+a Nautilus
+a Nudibranch
+an Octopus
+an Oyster
+an Oyster Toadfish
+a Quahog Clam
+Scallops
+a Sea Slug
+a Slug
+a Snail
+a Squid
+a Vampire Squid
+a Volcano Snail

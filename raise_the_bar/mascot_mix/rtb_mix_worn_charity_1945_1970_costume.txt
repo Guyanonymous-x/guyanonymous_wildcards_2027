@@ -1,0 +1,48 @@
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_papier_mache_head_bighead_build__, with __rtb_style_papier_mache_head_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_heavy_studio_head_bighead_build__, with __rtb_style_heavy_studio_head_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_heavy_studio_head_wholeskin_build__, with __rtb_style_heavy_studio_head_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_felt_fleece_wholeskin_build__, with __rtb_style_felt_fleece_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_latex_rubber_wholeskin_build__, with __rtb_style_latex_rubber_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_painted_burlap_wholeskin_build__, with __rtb_style_painted_burlap_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_painted_burlap_bighead_build__, with __rtb_style_painted_burlap_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_pantomime_skin_twoperson_build__, with __rtb_style_pantomime_skin_face__. Inside Zibby are Teodor at the front, __rtb_masc_wearer_m__, and Ikenna at the back, __rtb_masc_wearer_m__, both hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_pantomime_skin_wholeskin_build__, with __rtb_style_pantomime_skin_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_wholeskin_build__, with __rtb_style_cardboard_box_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_bighead_build__, with __rtb_style_cardboard_box_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_helmet_build__. Wearing Zibby is Teodor, __rtb_masc_wearer_m__.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_riding_build__, with __rtb_style_cardboard_box_face__. Riding as Zibby is Teodor, __rtb_masc_wearer_m__, with Teodor's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_rubber_overhead_mask_facemask_build__, with __rtb_style_rubber_overhead_mask_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_ape_suit_wholeskin_build__, with __rtb_style_ape_suit_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_boxed_vinyl_smock_facemask_build__, with __rtb_style_boxed_vinyl_smock_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_tin_sheet_metal_wholeskin_build__, with __rtb_style_tin_sheet_metal_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_tin_sheet_metal_helmet_build__. Wearing Zibby is Teodor, __rtb_masc_wearer_m__.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_tin_sheet_metal_bighead_build__, with __rtb_style_tin_sheet_metal_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_foam_latex_prosthetic_facemask_build__, with __rtb_style_foam_latex_prosthetic_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_feather_showgirl_headdress_build__. Wearing Zibby on the head is Teodor, __rtb_masc_wearer_m__, with Teodor's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_feed_sack_patchwork_wholeskin_build__, with __rtb_style_feed_sack_patchwork_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_feed_sack_patchwork_bighead_build__, with __rtb_style_feed_sack_patchwork_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_ghillie_jute_wholeskin_build__, with __rtb_style_ghillie_jute_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_newspaper_wholeskin_build__, with __rtb_style_newspaper_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_newspaper_bighead_build__, with __rtb_style_newspaper_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_newspaper_headdress_build__. Wearing Zibby on the head is Teodor, __rtb_masc_wearer_m__, with Teodor's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_leaves_wholeskin_build__, with __rtb_style_leaves_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_leaves_cape_build__. Wearing Zibby over the shoulders is Teodor, __rtb_masc_wearer_m__, with Teodor's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_leaves_headdress_build__. Wearing Zibby on the head is Teodor, __rtb_masc_wearer_m__, with Teodor's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_food_wholeskin_build__, with __rtb_style_food_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_food_headdress_build__. Wearing Zibby on the head is Teodor, __rtb_masc_wearer_m__, with Teodor's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_candy_wrappers_wholeskin_build__, with __rtb_style_candy_wrappers_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_candy_wrappers_headdress_build__. Wearing Zibby on the head is Teodor, __rtb_masc_wearer_m__, with Teodor's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_tinsel_baubles_wholeskin_build__, with __rtb_style_tinsel_baubles_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_tinsel_baubles_headdress_build__. Wearing Zibby on the head is Teodor, __rtb_masc_wearer_m__, with Teodor's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_carved_polystyrene_bighead_build__, with __rtb_style_carved_polystyrene_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_carved_polystyrene_giant_build__, with __rtb_style_carved_polystyrene_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a figure of __rtb_subj_any__, made as __rtb_style_carved_polystyrene_carried_build__, with __rtb_style_carved_polystyrene_face__. Carrying Zibby is Teodor, __rtb_masc_wearer_m__.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_sequin_beaded_wholeskin_build__, with __rtb_style_sequin_beaded_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_sequin_beaded_headdress_build__. Wearing Zibby on the head is Teodor, __rtb_masc_wearer_m__, with Teodor's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_flower_seed_float_bighead_build__, with __rtb_style_flower_seed_float_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a figure of __rtb_subj_any__, made as __rtb_style_flower_seed_float_carried_build__, with __rtb_style_flower_seed_float_face__. Carrying Zibby is Teodor, __rtb_masc_wearer_m__.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_aluminum_foil_home_wholeskin_build__, with __rtb_style_aluminum_foil_home_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_aluminum_foil_home_helmet_build__. Wearing Zibby is Teodor, __rtb_masc_wearer_m__.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_aluminum_foil_home_bighead_build__, with __rtb_style_aluminum_foil_home_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_cotton_batting_wholeskin_build__, with __rtb_style_cotton_batting_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_cotton_batting_bighead_build__, with __rtb_style_cotton_batting_face__. Inside Zibby is Teodor, __rtb_masc_wearer_m__, hidden from view.

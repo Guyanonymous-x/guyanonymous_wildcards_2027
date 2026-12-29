@@ -1,0 +1,26 @@
+__inj_contusion_face_name__ from the airbag in a car crash, as the driver; __inj_contusion_face_course__
+__inj_contusion_face_name__ from striking the steering wheel in a car crash; __inj_contusion_face_course__
+__inj_contusion_body_name_car_driver__ from striking the door and console in a car crash, as the driver; __inj_contusion_body_course__
+__inj_contusion_body_name_car_driver__ from the force of a car crash, as the driver; __inj_contusion_body_course__
+__inj_periorbital_hematoma_name__ from the airbag in a car crash, as the driver; __inj_periorbital_hematoma_course__
+__inj_periorbital_hematoma_name__ from striking the steering wheel in a car crash, as the driver; __inj_periorbital_hematoma_course__
+__inj_seatbelt_contusion_name__ from the seat belt in a car crash, as the driver; __inj_seatbelt_contusion_course__
+__inj_seatbelt_contusion_name__ from the seat belt holding the driver back in the sudden stop of a crash; __inj_seatbelt_contusion_course__
+__inj_airbag_abrasion_name__ from the airbag in a car crash, as the driver; __inj_airbag_abrasion_course__
+__inj_airbag_abrasion_name__ from the steering-wheel airbag going off in a crash, as the driver; __inj_airbag_abrasion_course__
+__inj_hip_fracture_name__ from the knee striking the dashboard in a car crash, as the driver; __inj_hip_fracture_course__
+__inj_hip_fracture_name__ from a head-on car crash, as the driver, the force driven up the thigh into the hip; __inj_hip_fracture_course__
+__inj_pelvic_fracture_name_car_driver__ from a pickup truck striking the driver's door in a crash, as the driver; __inj_pelvic_fracture_course__
+__inj_pelvic_fracture_name_car_driver__ from a car struck broadside at an intersection, as the driver; __inj_pelvic_fracture_course__
+__inj_spine_fracture_name__ from a head-on car crash, as the driver; __inj_spine_fracture_course__
+__inj_spine_fracture_name__ from a car crash into a tree at speed, as the driver; __inj_spine_fracture_course__
+__inj_rib_fracture_name_car_driver__ from the seatbelt and steering wheel in a head-on car crash, as the driver; __inj_rib_fracture_course__
+__inj_rib_fracture_name_car_driver__ from the shoulder belt locking in a head-on car crash, as the driver; __inj_rib_fracture_course__
+__inj_nasal_fracture_name__ from striking the steering wheel in a car crash, as the driver; __inj_nasal_fracture_course__
+__inj_nasal_fracture_name__ from the airbag in a car crash, as the driver; __inj_nasal_fracture_course__
+__inj_zygomatic_fracture_name_car_driver__ from striking the steering wheel in a car crash, as the driver; __inj_zygomatic_fracture_course__
+__inj_zygomatic_fracture_name_car_driver__ from striking the door frame in a car crash, as the driver; __inj_zygomatic_fracture_course__
+__inj_mandible_fracture_name_car_driver__ from striking the steering wheel in a car crash, as the driver; __inj_mandible_fracture_course__
+__inj_mandible_fracture_name_car_driver__ from the jaw striking the steering wheel in a head-on car crash, as the driver; __inj_mandible_fracture_course__
+__inj_laparotomy_scar_name__ for blood in the belly from a car crash, as the driver; __inj_laparotomy_scar_course__
+__inj_laparotomy_scar_name__ for a torn bowel from the lap belt in a car crash, as the driver; __inj_laparotomy_scar_course__

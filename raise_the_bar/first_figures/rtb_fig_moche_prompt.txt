@@ -1,0 +1,3 @@
+__rtb_fig_moche_figure_prompt__
+__rtb_fig_moche_group_prompt__
+__rtb_fig_moche_art_prompt__

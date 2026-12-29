@@ -1,0 +1,2 @@
+__inj_laparotomy_scar_time_untreated__
+__inj_laparotomy_scar_time_treated__

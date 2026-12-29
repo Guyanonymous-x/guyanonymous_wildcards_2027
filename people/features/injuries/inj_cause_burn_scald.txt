@@ -1,0 +1,4 @@
+__inj_superficial_burn_name_burn_scald__ from a spilled cup of hot coffee; __inj_superficial_burn_course__
+__inj_superficial_burn_name_burn_scald__ from a splash of boiling water from a pan; __inj_superficial_burn_course__
+__inj_partial_thickness_burn_name__ from a pan of boiling water tipped over; __inj_partial_thickness_burn_course__
+__inj_partial_thickness_burn_name__ from a spilled pot of hot soup; __inj_partial_thickness_burn_course__

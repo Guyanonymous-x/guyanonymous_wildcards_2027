@@ -1,0 +1,1 @@
+The location is rock-cut tombs in a cliff face. The layout is __loc_burial_rock_cut_layout__. The ground is __loc_burial_rock_cut_surface__. Details include __loc_burial_rock_cut_detail__. __loc_burial_rock_cut_activity__ __loc_burial_rock_cut_light__

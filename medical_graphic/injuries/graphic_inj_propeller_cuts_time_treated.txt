@@ -1,0 +1,2 @@
+__graphic_inj_propeller_cuts_l4_wound__; __graphic_inj_propeller_cuts_hour1_treated__
+__inj_propeller_cuts_extent__; __graphic_inj_propeller_cuts_day1_treated__

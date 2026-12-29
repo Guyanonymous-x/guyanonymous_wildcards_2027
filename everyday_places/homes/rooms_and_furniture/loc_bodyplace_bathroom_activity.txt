@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, scrubbing the sink with a sponge, looking down at the faucet.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, shaving at the mirror, looking at the reflection in the mirror.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, hanging fresh towels on the rail, looking at the towels.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, fixing the toilet handle, looking down into the open tank.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, wiping the mirror with a cloth, looking at the glass.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, changing a bulb above the mirror, looking up at the light fitting.

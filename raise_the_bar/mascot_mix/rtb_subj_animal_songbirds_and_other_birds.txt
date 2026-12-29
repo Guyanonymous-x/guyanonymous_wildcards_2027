@@ -1,0 +1,165 @@
+an Acadian Flycatcher
+an Amazonian Royal Flycatcher
+an American Robin
+an Anna's Hummingbird
+a Barbet
+a Barn Swallow
+a Baya
+a Bee-Eater
+a Belgian Canary
+a Bird
+a Bird Of Paradise
+a Black and White Warbler
+a Black-Capped Chickadee
+a Blackburnian Warbler
+a Blackpoll Warbler
+a Blue Gray Gnatcatcher
+a Blue Jay
+a Blue Tanager (Blue-Grey Tanager)
+a Blue Tit
+a Blue grosbeak
+a Bobolink
+a Brown Headed Cowbird
+a Cactus Wren
+a Canada Warbler
+a Cardinal
+a Cedar Waxwing
+a Chestnut-Sided Warbler
+a Chickadee
+a Chipping Sparrow
+a Common Grackle
+a Common Green Magpie
+a Common Raven
+a Common Yellowthroat
+a Costa's Hummingbird
+a Crow
+a Cuckoo
+a Dark-Eyed Junco
+a Dickcissel
+a Downy Woodpecker
+a Dunnock
+an Eastern Bluebird
+an Eastern Kingbird
+an Eastern Meadowlark
+an Eastern Phoebe
+an Emerald Toucanet
+a Eurasian Bullfinch
+a Eurasian Collared Dove
+a Eurasian Jay
+a Eurasian Nuthatch
+a European Bee-Eater
+a European Goldfinch
+a European Robin
+a European Starling
+an Evening Grosbeak
+a Fairy-Wren
+a Finch
+a Flycatcher
+a Goldcrest
+a Golden Oriole
+a Golden-Crowned Kinglet
+a Gouldian Finch
+a Gray Catbird
+a Great Crested Flycatcher
+a Great Kiskadee
+a Great Potoo Bird
+a Green Bee-Eater
+a Hairy Woodpecker
+a Hammond's flycatcher
+a Hawaiian Crow
+a Hepatic Tanager (Red Tanager)
+a Hooded Oriole
+a Hoopoe
+a Hornbill
+a House Finch
+a House Sparrow (English Sparrow)
+a House wren
+a Hummingbird
+an Ivory-billed woodpecker
+a Jackdaw
+a Keel-Billed Toucan
+a Kentucky Warbler
+a Laughing Kookaburra
+a Least Flycatcher
+a Linnet
+a Loggerhead Shrike
+a Long-Tailed Tit
+a Lyrebird
+a MacGillivray's Warbler
+a Magnolia Warbler
+a Magpie
+a Mockingbird
+a Mountain Bluebird
+a Mourning Dove
+a Mourning Warbler
+a Myna Bird
+a Nicobar pigeon
+a Nightingale
+a Nightjar
+a Northern Cardinal
+a Northern Flicker
+a Northern Parula
+a Northern Potoo
+a Nuthatch
+an Orange Tanager (Orange-Headed Tanager)
+an Orange-Crowned Warbler
+an Orchard Oriole
+an Ortolan Bunting
+an Ovenbird
+an Oxpecker
+a Painted Bunting
+a Pigeon
+a Pileated Woodpecker
+a Pine Siskin
+a Pink-Necked Green Pigeon
+a Potoo
+a Purple Finch
+a Quetzal
+a Red Finch
+a Red-Bellied Woodpecker
+a Red-Billed Quelea Bird
+a Red-winged blackbird
+a Redstart
+a Roadrunner
+a Robin
+a Rose-Breasted Grosbeak
+a Ruby-Crowned Kinglet
+a Ruby-Throated Hummingbird
+a Rufous Hummingbird
+a Savannah Sparrow
+a Scale-Crested Pygmy Tyrant
+a Scarlet Tanager
+a Scissor-tailed Flycatcher
+a Sedge Warbler
+a Snow Bunting
+a Song Sparrow
+a Song Thrush
+a Sparrow
+a Stonechat
+a Summer Tanager
+a Swallow
+a Tawny Frogmouth
+a Thrush
+a Toucan
+a Towhee
+a Tree swallow
+a Treecreeper
+a Tufted Coquette
+a Tufted Titmouse
+a Turaco
+an Uguisu
+an Umbrellabird
+a Veery
+a Vermilion Flycatcher
+a Warbler
+a Weaver Bird
+a Western Kingbird
+a Western Tanager
+a Whinchat
+a White-Crowned Sparrow
+a White-Eyed Vireo
+a Willow Flycatcher
+a Willow Warbler
+a Woodpecker
+a Wryneck
+a Zebra Finch

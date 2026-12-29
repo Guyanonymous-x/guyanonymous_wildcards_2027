@@ -1,0 +1,4 @@
+a typical grade of every material, priced between the low and the high
+a standard grade of the materials at moderate cost
+a mid-range grade of every material at a fair price
+the materials of the regular grade, with an average spend

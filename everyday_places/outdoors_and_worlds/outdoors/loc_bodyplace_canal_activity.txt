@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a cycling jacket and a helmet, riding a bicycle along the towpath, looking ahead along the path.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, walking along the towpath, looking at the water.
+__m_create_random_man_short_20up__ The person wears a canal worker's high-visibility jacket and waders, pulling weed from the water with a rake, looking at the rake.
+__f_create_random_woman_short_20up__ The person wears a running jacket and leggings, jogging along the towpath, looking ahead.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, sitting on the bench, looking across the water.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, stopping to read the sign, looking at the post.

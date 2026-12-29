@@ -1,0 +1,4 @@
+__f_create_random_woman_short_20up__ The person is a composting facility technician in gray scrubs and a work apron, spreading wood chips in a cradle.
+__m_create_random_man_short_20up__ The person is a water cremation operator in __wear_deathcare_removal_technician_today__, closing the round door of the vessel.
+__f_create_random_woman_short_20up__ The person is a funeral director in __wear_deathcare_funeral_director_today_women__, placing flowers on the side table.
+__m_create_random_man_short_20up__ The person is a cryonics technician in a blue coverall, thick insulated gloves and a face shield, checking a tank.

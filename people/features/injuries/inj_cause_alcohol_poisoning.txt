@@ -1,0 +1,2 @@
+__inj_alcohol_poisoning_recovery_name__ from drinking a large amount of spirits in a short time; __inj_alcohol_poisoning_recovery_course__
+__inj_alcohol_poisoning_recovery_name__ from a drinking game at a party; __inj_alcohol_poisoning_recovery_course__

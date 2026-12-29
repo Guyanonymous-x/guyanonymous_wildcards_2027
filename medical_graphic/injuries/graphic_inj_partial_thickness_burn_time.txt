@@ -1,0 +1,2 @@
+__graphic_inj_partial_thickness_burn_time_untreated__
+__graphic_inj_partial_thickness_burn_time_treated__

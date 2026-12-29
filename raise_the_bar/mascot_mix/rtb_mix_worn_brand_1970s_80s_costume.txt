@@ -1,0 +1,58 @@
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_carved_foam_fur_wholeskin_build__, with __rtb_style_carved_foam_fur_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_carved_foam_fur_bighead_build__, with __rtb_style_carved_foam_fur_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_plush_wholeskin_build__, with __rtb_style_plush_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_plush_bighead_build__, with __rtb_style_plush_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_plush_riding_build__, with __rtb_style_plush_face__. Riding as Tullo is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_fiberglass_shell_bighead_build__, with __rtb_style_fiberglass_shell_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_fiberglass_shell_helmet_build__. Wearing Tullo is Bram, __rtb_masc_wearer_m__.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_papier_mache_head_bighead_build__, with __rtb_style_papier_mache_head_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_felt_fleece_wholeskin_build__, with __rtb_style_felt_fleece_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_foam_wire_plastic_wholeskin_build__, with __rtb_style_foam_wire_plastic_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_foam_wire_plastic_headdress_build__. Wearing Tullo on the head is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_latex_rubber_wholeskin_build__, with __rtb_style_latex_rubber_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_wholeskin_build__, with __rtb_style_cardboard_box_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_bighead_build__, with __rtb_style_cardboard_box_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_helmet_build__. Wearing Tullo is Bram, __rtb_masc_wearer_m__.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_riding_build__, with __rtb_style_cardboard_box_face__. Riding as Tullo is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_painted_burlap_wholeskin_build__, with __rtb_style_painted_burlap_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_painted_burlap_bighead_build__, with __rtb_style_painted_burlap_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_rubber_overhead_mask_facemask_build__, with __rtb_style_rubber_overhead_mask_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_ape_suit_wholeskin_build__, with __rtb_style_ape_suit_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_knitted_wholeskin_build__, with __rtb_style_knitted_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_knitted_bighead_build__, with __rtb_style_knitted_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_twisted_balloon_wholeskin_build__, with __rtb_style_twisted_balloon_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_twisted_balloon_headdress_build__. Wearing Tullo on the head is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_boxed_vinyl_smock_facemask_build__, with __rtb_style_boxed_vinyl_smock_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_foam_latex_prosthetic_facemask_build__, with __rtb_style_foam_latex_prosthetic_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_feather_showgirl_headdress_build__. Wearing Tullo on the head is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_feather_showgirl_backpiece_build__. Carrying Tullo strapped to the back is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_feather_showgirl_stilts_build__. Walking on stilts as Tullo is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_ghillie_jute_wholeskin_build__, with __rtb_style_ghillie_jute_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_newspaper_wholeskin_build__, with __rtb_style_newspaper_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_newspaper_bighead_build__, with __rtb_style_newspaper_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_newspaper_headdress_build__. Wearing Tullo on the head is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_pipe_cleaner_headdress_build__. Wearing Tullo on the head is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_pipe_cleaner_wholeskin_build__, with __rtb_style_pipe_cleaner_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_glitter_wholeskin_build__, with __rtb_style_glitter_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_glitter_onskin_build__. Dressed and painted as Tullo is Bram, __rtb_masc_wearer_m__.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_body_paint_onskin_build__. Dressed and painted as Tullo is Bram, __rtb_masc_wearer_m__.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_egg_cartons_wholeskin_build__, with __rtb_style_egg_cartons_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_egg_cartons_bighead_build__, with __rtb_style_egg_cartons_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_egg_cartons_helmet_build__. Wearing Tullo is Bram, __rtb_masc_wearer_m__.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_old_neckties_wholeskin_build__, with __rtb_style_old_neckties_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_safety_pins_wholeskin_build__, with __rtb_style_safety_pins_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_mirror_tile_helmet_build__. Wearing Tullo is Bram, __rtb_masc_wearer_m__.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_mirror_tile_wholeskin_build__, with __rtb_style_mirror_tile_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_carved_polystyrene_bighead_build__, with __rtb_style_carved_polystyrene_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_carved_polystyrene_giant_build__, with __rtb_style_carved_polystyrene_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a figure of __rtb_subj_any__, made as __rtb_style_carved_polystyrene_carried_build__, with __rtb_style_carved_polystyrene_face__. Carrying Tullo is Bram, __rtb_masc_wearer_m__.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_sequin_beaded_wholeskin_build__, with __rtb_style_sequin_beaded_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_sequin_beaded_headdress_build__. Wearing Tullo on the head is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_sequin_beaded_backpiece_build__. Carrying Tullo strapped to the back is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_mylar_foil_wholeskin_build__, with __rtb_style_mylar_foil_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_mylar_foil_helmet_build__. Wearing Tullo is Bram, __rtb_masc_wearer_m__.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_aluminum_foil_home_wholeskin_build__, with __rtb_style_aluminum_foil_home_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_aluminum_foil_home_helmet_build__. Wearing Tullo is Bram, __rtb_masc_wearer_m__.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_aluminum_foil_home_bighead_build__, with __rtb_style_aluminum_foil_home_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_macrame_rope_wholeskin_build__, with __rtb_style_macrame_rope_face__. Inside Tullo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_macrame_rope_headdress_build__. Wearing Tullo on the head is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.

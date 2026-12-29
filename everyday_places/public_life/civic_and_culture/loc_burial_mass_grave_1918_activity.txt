@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_1900_1945__, a gauze mask over the nose and mouth, shoveling earth into the trench, looking at the shovel.
+__m_create_random_man_short_20up__ The person wears a long dark overcoat, a flat cap and a white gauze mask over the nose and mouth, standing at the gate notice, looking at the trench beyond.
+__f_create_random_woman_short_20up__ The person wears a long dark coat, an ankle-length skirt, a wide hat and a white gauze mask over the nose and mouth, waiting at the gate with a small bunch of flowers, looking at the trench.
+__f_create_random_woman_short_20up__ The person wears a long white nurse's apron over a gray dress, a white veil cap and a gauze mask, walking along the trench with a list, looking at the coffins.
+__m_create_random_man_short_20up__ The person wears a khaki army uniform with puttees and a peaked cap, a gauze mask, carrying a coffin with another soldier, looking at the path.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_funeral_director_1900_1945__, a gauze mask, chalking numbers on the coffin lids, looking at the chalk.

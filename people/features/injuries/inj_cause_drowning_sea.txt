@@ -1,0 +1,4 @@
+__inj_near_drowning_survivor_name__ from going under in a rip current at sea; __inj_near_drowning_survivor_course__
+__inj_near_drowning_survivor_name__ from being pulled from rough surf after going under; __inj_near_drowning_survivor_course__
+__inj_hypothermia_rewarming_name__ from going overboard into cold sea water before rescue; __inj_hypothermia_rewarming_course__
+__inj_hypothermia_rewarming_name__ from a long time in cold sea water after a boat capsized; __inj_hypothermia_rewarming_course__

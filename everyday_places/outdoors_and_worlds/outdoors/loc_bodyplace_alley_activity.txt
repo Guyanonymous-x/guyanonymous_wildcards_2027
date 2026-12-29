@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a cook's white jacket and checked trousers, carrying a trash bag to the dumpster, looking at the lid.
+__f_create_random_woman_short_20up__ The person wears a delivery driver's brown uniform, wheeling a hand truck of boxes, looking at a back door.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, smoking by a back door, looking down the alley.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, cutting through the alley, looking at the far end.
+__m_create_random_man_short_20up__ The person wears a sanitation worker's high-visibility shirt and gloves, tipping a trash can into a truck, looking at the can.
+__f_create_random_woman_short_20up__ The person wears a kitchen apron over a T-shirt, stacking crates, looking at the crates.

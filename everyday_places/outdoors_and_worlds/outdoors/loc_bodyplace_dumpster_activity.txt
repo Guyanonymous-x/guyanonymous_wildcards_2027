@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a sanitation worker's high-visibility shirt and gloves, guiding the truck forks to the dumpster, looking at the forks.
+__f_create_random_woman_short_20up__ The person wears a fast-food uniform shirt and cap, throwing a trash bag into the dumpster, looking at the bag.
+__m_create_random_man_short_20up__ The person wears a supermarket worker's apron over a polo shirt, breaking down boxes, looking at the cardboard.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, dropping a bag into the bin, looking into the bin.
+__m_create_random_man_short_20up__ The person wears a contractor's work shirt, jeans and boots, tossing broken boards into the dumpster, looking at the boards.
+__f_create_random_woman_short_20up__ The person wears a building superintendent's navy work shirt and trousers, rolling a bin to the curb, looking at the wheels.

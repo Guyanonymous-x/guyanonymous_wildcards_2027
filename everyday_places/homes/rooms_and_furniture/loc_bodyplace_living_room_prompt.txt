@@ -1,0 +1,1 @@
+The location is a living room in a small home. The layout is __loc_bodyplace_living_room_layout__. The floor is __loc_bodyplace_living_room_surface__. Details include __loc_bodyplace_living_room_detail__. __loc_bodyplace_living_room_activity__ __loc_bodyplace_living_room_light__

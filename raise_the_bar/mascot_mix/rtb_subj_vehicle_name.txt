@@ -1,0 +1,30 @@
+a rocket
+a hot-air balloon
+a fire truck
+a steam locomotive
+a tram
+a submarine
+a helicopter
+an airship
+a double-decker bus
+an ice-cream van
+a race car
+a canoe
+a sailing ship
+a tugboat
+a school bus
+an ambulance
+a police car
+a taxi
+a dump truck
+a bulldozer
+a cement mixer truck
+a garbage truck
+a tricycle
+a unicycle
+a stagecoach
+a covered wagon
+a space shuttle
+a hovercraft
+a cable car
+a snowmobile

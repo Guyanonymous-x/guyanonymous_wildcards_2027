@@ -1,0 +1,2 @@
+__graphic_inj_road_rash_time_untreated__
+__graphic_inj_road_rash_time_treated__

@@ -1,0 +1,4 @@
+__rtb_trad_dances_prompt__
+__rtb_trad_folkfigures_prompt__
+__rtb_trad_giants_prompt__
+__rtb_trad_d1650_prompt__

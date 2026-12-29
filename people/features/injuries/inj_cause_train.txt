@@ -1,0 +1,2 @@
+__inj_leg_amputation_name__ from a train wheel passing over the leg after a fall from the platform; __inj_leg_amputation_course__
+__inj_leg_amputation_name__ from being struck by a train while crossing the tracks; __inj_leg_amputation_course__

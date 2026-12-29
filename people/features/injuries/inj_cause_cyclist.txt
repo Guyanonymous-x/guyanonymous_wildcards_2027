@@ -1,0 +1,10 @@
+__inj_contusion_body_name__ from a fall from a bicycle; __inj_contusion_body_course__
+__inj_contusion_body_name__ from striking a car in a bicycle crash; __inj_contusion_body_course__
+__inj_abrasion_name__ from a fall off a bicycle onto the road; __inj_abrasion_course__
+__inj_abrasion_name__ from a bicycle skidding out on gravel; __inj_abrasion_course__
+__inj_road_rash_name__ from a bicycle crash and a slide along the asphalt; __inj_road_rash_course__
+__inj_road_rash_name__ from being thrown from a road bike in a group crash; __inj_road_rash_course__
+__inj_wrist_fracture_name__ from a fall off a bicycle onto an outstretched hand; __inj_wrist_fracture_course__
+__inj_wrist_fracture_name__ from being thrown over the handlebars of a bicycle onto the hands; __inj_wrist_fracture_course__
+__inj_clavicle_fracture_name__ from a fall over the handlebars of a bicycle; __inj_clavicle_fracture_course__
+__inj_clavicle_fracture_name__ from landing on the shoulder in a bicycle crash; __inj_clavicle_fracture_course__

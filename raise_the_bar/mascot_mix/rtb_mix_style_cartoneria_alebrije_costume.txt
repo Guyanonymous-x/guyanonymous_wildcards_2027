@@ -1,0 +1,4 @@
+a figure of __rtb_subj_any__, made as __rtb_style_cartoneria_alebrije_notworn_build__
+a costume of __rtb_subj_any__, made as __rtb_style_cartoneria_alebrije_bighead_build__, with __rtb_style_cartoneria_alebrije_face__
+a costume of __rtb_subj_any__, made as __rtb_style_cartoneria_alebrije_giant_build__, with __rtb_style_cartoneria_alebrije_face__
+a figure of __rtb_subj_any__, made as __rtb_style_cartoneria_alebrije_carried_build__, with __rtb_style_cartoneria_alebrije_face__

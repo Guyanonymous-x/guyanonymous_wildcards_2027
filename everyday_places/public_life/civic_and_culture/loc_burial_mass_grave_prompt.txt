@@ -1,0 +1,1 @@
+The location is a mass grave under forensic excavation. The layout is __loc_burial_mass_grave_layout__. The ground is __loc_burial_mass_grave_surface__. Details include __loc_burial_mass_grave_detail__. __loc_burial_mass_grave_activity__ __loc_burial_mass_grave_light__

@@ -1,12 +1,12 @@
-Guyanonymous' Wildcards 2027: Jobs and Life v5.0
+Guyanonymous' Wildcards 2027: Jobs and Life v6.0
 ================================================
 
-File: Guyanonymous_Wildcards_2027_Jobs_v5.0.zip (version v5.0)
-An add-on. Needs: People v5.0, Clothing v5.0 and Helpers v5.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Jobs_v6.0.zip (version v6.0)
+An add-on. Needs: People v6.0, Clothing v6.0 and Helpers v6.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: trades by craft, roles by sector, job sectors, sport and adventure, crime, performance, societies and life happenings.
 
-16,989 lists in 32 folders. 2,853 of them end in _prompt: each of those builds a whole prompt.
+17,045 lists in 32 folders. 2,853 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
   crime (2,456)
@@ -15,7 +15,9 @@ Top folders (lists in each):
   pickers (2)
   societies (417)
   sport_and_adventure (3,508)
-  work (9,468)
+  work (9,524)
+
+New in v6.0: 56 lists for the people who work with the dead, in work\roles\health and work\roles\faith: coroners and medical examiners, pathologists, autopsy and mortuary staff, embalmers, funeral directors, hearse drivers, pallbearers, gravediggers, sextons and more, each line a task of the work in its era.
 
 Good first ones:
   __rg_prompt__
@@ -28,7 +30,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __rg_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_jobs_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __rg_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_jobs_v6.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

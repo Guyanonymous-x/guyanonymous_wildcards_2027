@@ -1,0 +1,8 @@
+a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_clay_bighead_build__, with __rtb_style_clay_face__
+a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_clay_helmet_build__
+a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_clay_headdress_build__
+a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_clay_onskin_build__
+a mascot of __rtb_masc_today_character__, __rtb_style_clay_bighead_build__, with __rtb_style_clay_face__
+a mascot of __rtb_masc_today_animals__, __rtb_style_clay_helmet_build__
+a mascot of __rtb_masc_today_animals__, __rtb_style_clay_headdress_build__
+a mascot of __rtb_masc_today_character__, __rtb_style_clay_onskin_build__

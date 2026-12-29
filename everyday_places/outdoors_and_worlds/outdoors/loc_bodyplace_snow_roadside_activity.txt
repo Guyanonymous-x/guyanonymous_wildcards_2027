@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a parka, snow pants, a wool hat and boots, shoveling snow, looking down at the shovel.
+__f_create_random_woman_short_20up__ The person wears a long down coat, a scarf, mittens and boots, walking along the road, looking at the snowbank.
+__m_create_random_man_short_20up__ The person wears a snowplow driver's high-visibility parka and a wool hat, standing beside the plow, looking at the drift.
+__f_create_random_woman_short_20up__ The person wears a parka, snow pants and snowshoes, wide frames strapped to the boots for walking on snow, crossing a field, looking at the snow ahead.
+__m_create_random_man_short_20up__ The person wears a police officer's winter jacket and a fur hat, probing the drift with a pole, looking at the snow.
+__f_create_random_woman_short_20up__ The person wears a ski jacket, snow pants and boots, sweeping snow from a car roof with a brush, looking at the windshield.

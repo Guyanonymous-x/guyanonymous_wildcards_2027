@@ -1,0 +1,4 @@
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_wholeskin_build__, with __rtb_style_led_pixel_strip_face__. Inside Quorry is Hiroshi, __rtb_masc_wearer_m__, hidden from view.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_headdress_build__. Wearing Quorry on the head is Hiroshi, __rtb_masc_wearer_m__, with Hiroshi's own face showing.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_backpiece_build__. Carrying Quorry strapped to the back is Hiroshi, __rtb_masc_wearer_m__, with Hiroshi's own face showing.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_stilts_build__. Walking on stilts as Quorry is Hiroshi, __rtb_masc_wearer_m__, with Hiroshi's own face showing.

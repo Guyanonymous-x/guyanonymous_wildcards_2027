@@ -1,0 +1,1 @@
+The location is a railway line. The layout is __loc_bodyplace_railway_line_layout__. The ground is __loc_bodyplace_railway_line_surface__. Details include __loc_bodyplace_railway_line_detail__. __loc_bodyplace_railway_line_activity__ __loc_bodyplace_railway_line_light__

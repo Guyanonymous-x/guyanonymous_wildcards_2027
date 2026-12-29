@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a high-necked black mourning dress with full sleeves and a wide black hat with a veil, laying a wreath at a vault door, looking down at the flowers.
+__m_create_random_man_short_20up__ The person wears a dark three-piece suit, a stiff white collar, a black armband and a bowler hat, standing at a grave with hat in hand, looking at the headstone.
+__f_create_random_woman_short_20up__ The person wears a white high-necked blouse, a long dark skirt and a wide hat trimmed with flowers, walking the drive under a parasol, looking up at an angel.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_1900_1945__, filling in a grave with a shovel, looking down at the earth.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_funeral_director_1900_1945__, leading the carriage up the drive on foot, looking ahead.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_1900_1945__, clipping ivy from an obelisk, looking at the shears.

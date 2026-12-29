@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a city outreach worker's blue jacket and a lanyard, crouching by the doorway with a thermos, looking at the cardboard.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, walking past on the sidewalk, looking into the doorway.
+__m_create_random_man_short_20up__ The person wears a shop owner's apron over a sweater, raising the shutter, looking up at the shutter.
+__f_create_random_woman_short_20up__ The person wears a police officer's navy uniform, standing at the doorway, looking down at the step.
+__m_create_random_man_short_20up__ The person wears a street sweeper's orange vest, sweeping the sidewalk, looking at the broom.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, waiting by the door with a coffee, looking at a phone.

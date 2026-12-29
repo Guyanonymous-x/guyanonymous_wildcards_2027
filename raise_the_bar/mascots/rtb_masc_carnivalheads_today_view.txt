@@ -1,0 +1,2 @@
+Eye-level view from the curb, a camera with a 35mm lens.
+Low view from the street, a camera with a 24mm lens tilted upward.

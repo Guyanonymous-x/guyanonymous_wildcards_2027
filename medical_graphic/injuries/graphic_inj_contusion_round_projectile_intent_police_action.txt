@@ -1,0 +1,3 @@
+from a rubber bullet fired by police during a riot, a police action
+from a plastic baton round fired during crowd control, a police action
+from a less-lethal round fired by police at a protest, a police action

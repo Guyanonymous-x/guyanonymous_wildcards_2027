@@ -1,0 +1,4 @@
+__inj_bite_mark_human_name__ from a human bite in a fight; __inj_bite_mark_human_course__
+__inj_bite_mark_human_name__ from being bitten during an assault; __inj_bite_mark_human_course__
+__inj_fight_bite_knuckle_name__ from a human tooth in a fist fight; __inj_fight_bite_knuckle_course__
+__inj_fight_bite_knuckle_name__ from striking a tooth in a fight; __inj_fight_bite_knuckle_course__

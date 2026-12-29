@@ -1,0 +1,2 @@
+__graphic_inj_incised_wound_forearm_time_untreated__
+__graphic_inj_incised_wound_forearm_time_treated__

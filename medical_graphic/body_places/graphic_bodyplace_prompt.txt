@@ -1,0 +1,3 @@
+__graphic_bodyplace_l2_prompt__
+__graphic_bodyplace_l3_prompt__
+__graphic_bodyplace_l6_prompt__

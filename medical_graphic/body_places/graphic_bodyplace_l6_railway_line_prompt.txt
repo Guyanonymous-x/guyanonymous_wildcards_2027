@@ -1,0 +1,1 @@
+__graphic_bodyplace_view__ __graphic_bodyplace_railway_line_pose__. The body shows the signs of __graphic_inj_fatal_train_l6_name__; __graphic_inj_fatal_train_l6_wound__. __loc_bodyplace_railway_line_empty_prompt__

@@ -1,0 +1,2 @@
+Eye-level view from the floor, a camera with a 35mm lens.
+Low view from a hovering camera just above the floor, a wide lens tilted upward.

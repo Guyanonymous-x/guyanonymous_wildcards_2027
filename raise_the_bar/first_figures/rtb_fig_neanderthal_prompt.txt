@@ -1,0 +1,3 @@
+__rtb_fig_neanderthal_figure_prompt__
+__rtb_fig_neanderthal_group_prompt__
+__rtb_fig_neanderthal_art_prompt__

@@ -1,0 +1,7 @@
+__rtb_fig_egungun_prompt__
+__rtb_fig_dogon_prompt__
+__rtb_fig_barong_prompt__
+__rtb_fig_srilanka_prompt__
+__rtb_fig_japan_prompt__
+__rtb_fig_aboriginal_prompt__
+__rtb_fig_png_prompt__

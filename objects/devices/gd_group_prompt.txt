@@ -40,3 +40,4 @@ __gd_monitor_group_prompt__
 __gd_printer_group_prompt__
 __gd_router_group_prompt__
 __gd_mouse_group_prompt__
+__gd_tvconsole_group_prompt__

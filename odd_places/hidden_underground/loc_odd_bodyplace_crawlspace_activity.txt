@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears white coveralls, a headlamp and knee pads, crawling under the joists, looking at the dirt.
+__f_create_random_woman_short_20up__ The person wears white coveralls, a respirator and blue gloves, digging with a trowel, looking at the soil.
+__m_create_random_man_short_20up__ The person wears a plumber's work shirt and coveralls, a headlamp, lying on the plastic, looking up at a pipe.
+__f_create_random_woman_short_20up__ The person wears a police officer's navy uniform, kneeling at the hatch with a flashlight, looking into the crawlspace.
+__m_create_random_man_short_20up__ The person wears a home inspector's polo shirt and coveralls, a headlamp, crouching at the hatch, looking at the piers.
+__f_create_random_woman_short_20up__ The person wears white coveralls and a headlamp, passing a bucket of soil out of the hatch, looking at the bucket.

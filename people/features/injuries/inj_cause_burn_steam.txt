@@ -1,0 +1,4 @@
+__inj_superficial_burn_name__ from steam released from a pressure cooker; __inj_superficial_burn_course__
+__inj_superficial_burn_name__ from steam from a kettle spout; __inj_superficial_burn_course__
+__inj_partial_thickness_burn_name_burn_steam__ from steam from a burst radiator hose; __inj_partial_thickness_burn_course__
+__inj_partial_thickness_burn_name_burn_steam__ from steam from an opened pressure cooker; __inj_partial_thickness_burn_course__

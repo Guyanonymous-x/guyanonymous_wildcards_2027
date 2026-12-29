@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a knee-length tunic of woven wool, a leather belt, a hide cloak pinned at the shoulder and leather shoes, hauling on the rope with the team, looking at the stone.
+__f_create_random_woman_short_20up__ The person wears a long woven wool dress, a hide cloak fastened with a wooden pin, a string of stone beads and leather shoes, pecking a spiral into the kerbstone with a stone hammer, looking at the carving.
+__m_create_random_man_short_20up__ The person wears a knee-length tunic of woven wool, a leather belt, a hide cloak pinned at the shoulder and leather shoes, wedging a lever under the capstone, looking at the gap.
+__f_create_random_woman_short_20up__ The person wears a long woven wool dress, a hide cloak fastened with a wooden pin, a string of stone beads and leather shoes, carrying quartz stones in a hide sling, looking at the path.
+__m_create_random_man_short_20up__ The person wears a knee-length tunic of woven wool, a leather belt, a hide cloak pinned at the shoulder and leather shoes, setting a timber roller in front of the stone, looking at the roller.
+__f_create_random_woman_short_20up__ The person wears a long woven wool dress, a hide cloak fastened with a wooden pin, a string of stone beads and leather shoes, standing in the passage mouth, looking at the light along the floor.

@@ -1,0 +1,15 @@
+from being squeezed in a crowd crush
+from traumatic asphyxia, the chest compressed in a crowd crush
+from compression of the chest in a crowd surge, survived
+from being pinned under a heavy load across the chest
+from traumatic asphyxia, the chest pinned under a fallen vehicle
+from traumatic asphyxia, the chest pinned under a collapsed wall
+from manual strangulation in an assault
+from being strangled by hands in an assault
+from manual strangulation, survived
+from ligature strangulation in an assault
+from being strangled with a cord in an assault
+from ligature strangulation, survived
+from positional asphyxia, held face down with weight on the back
+from compression of the neck, survived
+from pressure on the neck, rescued in time

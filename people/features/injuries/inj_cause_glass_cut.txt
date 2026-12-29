@@ -1,0 +1,6 @@
+__inj_incised_wound_face_name__ from a broken drinking glass in an assault; __inj_incised_wound_face_course__
+__inj_incised_wound_face_name__ from flying glass when a window shattered; __inj_incised_wound_face_course__
+__inj_incised_wound_forearm_name__ from putting an arm through a glass door in a fall; __inj_incised_wound_forearm_course__
+__inj_incised_wound_forearm_name__ from a pane of glass that broke while being carried; __inj_incised_wound_forearm_course__
+__inj_hand_laceration_tendon_repair_name__ from broken glass, the hand pushed through a window pane; __inj_hand_laceration_tendon_repair_course_glass_cut__
+__inj_hand_laceration_tendon_repair_name__ from a drinking glass that broke in the hand; __inj_hand_laceration_tendon_repair_course_glass_cut__

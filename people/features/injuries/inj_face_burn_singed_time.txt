@@ -1,0 +1,2 @@
+__inj_face_burn_singed_time_untreated__
+__inj_face_burn_singed_time_treated__

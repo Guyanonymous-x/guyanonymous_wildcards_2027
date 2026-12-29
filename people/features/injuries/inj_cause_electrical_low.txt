@@ -1,0 +1,2 @@
+__inj_electrical_burn_small_name_electrical_low__ from touching a live household wire; __inj_electrical_burn_small_course_electrical_low__
+__inj_electrical_burn_small_name_electrical_low__ from a shock from a faulty household appliance; __inj_electrical_burn_small_course_electrical_low__

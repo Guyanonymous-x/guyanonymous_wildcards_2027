@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a black sheath dress, a short fitted jacket, white gloves and a pillbox hat with a small veil, turning up the vase on a plaque, looking down at the flowers.
+__m_create_random_man_short_20up__ The person wears a narrow-lapel dark suit, a thin black tie and a narrow-brimmed hat, standing by the canopy, looking at the chairs.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_1946_1980__, setting a new plaque into the lawn, looking at the level.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_funeral_director_1946_1980_women__, showing a couple a map of plots, looking at the map.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_1946_1980__, driving a small digger to the grave site, looking ahead.
+__m_create_random_man_short_20up__ The person wears a narrow-lapel dark suit, a thin black tie and a narrow-brimmed hat, taking off the hat by a plaque, looking at the name.

@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_disaster_victim_identification_today__, kneeling at the trench edge with a trowel, looking down into the soil.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_disaster_victim_identification_today__, sieving earth over a wheelbarrow, looking at the sieve.
+__f_create_random_woman_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, taking a reading with a total station, looking through the eyepiece.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_disaster_victim_identification_today__, writing on a tag at the tarp, looking at the tag.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, standing at the fence with a framed photograph held to the chest, looking at the dig.
+__m_create_random_man_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, photographing the trench from a ladder, looking down through the viewfinder.

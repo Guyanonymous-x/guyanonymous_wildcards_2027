@@ -1,0 +1,2 @@
+__inj_chemical_burn_alkali_name__ from wet cement soaked through clothing or gloves and trapped against the skin; __inj_chemical_burn_alkali_course__
+__inj_chemical_burn_alkali_name__ from lye, a strong drain cleaner, spilled on the skin; __inj_chemical_burn_alkali_course__

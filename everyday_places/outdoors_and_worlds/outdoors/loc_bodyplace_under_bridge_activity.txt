@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a city outreach worker's blue jacket and a lanyard, carrying a box of water bottles, looking along the underside of the bridge.
+__f_create_random_woman_short_20up__ The person wears a city worker's orange vest and gloves, picking up litter, looking at the ground.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, walking along the path under the bridge, looking up at the deck.
+__f_create_random_woman_short_20up__ The person wears a police officer's navy uniform, shining a flashlight under the deck, looking at the graffiti.
+__m_create_random_man_short_20up__ The person wears a worn parka, jeans and sneakers, sitting on a folded blanket, looking out from the shade.
+__f_create_random_woman_short_20up__ The person wears a bridge inspector's high-visibility vest and hard hat, holding a flashlight, looking up at the underside of the deck.

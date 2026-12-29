@@ -1,0 +1,40 @@
+a daisy
+a daffodil
+a geranium
+a pansy
+a carnation
+a dahlia
+a peony
+a snowdrop
+a chrysanthemum
+a morning glory
+a cornflower
+a forget-me-not
+a hyacinth
+a snapdragon
+a magnolia blossom
+an apple tree
+a fir tree
+an elm tree
+an aspen tree
+a eucalyptus tree
+a monkey puzzle tree
+a lemon tree
+a cedar tree
+a turnip
+a radish
+an onion
+a potato
+a pea pod
+a head of lettuce
+an artichoke
+a barrel cactus
+a pincushion cactus
+a jade plant
+a red-and-white toadstool
+a morel mushroom
+a puffball mushroom
+a Venus flytrap
+a pitcher plant
+a four-leaf clover
+a thistle

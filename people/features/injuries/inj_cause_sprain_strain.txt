@@ -1,0 +1,4 @@
+__inj_ankle_sprain_name__ from rolling the foot inward on uneven ground; __inj_ankle_sprain_course__
+__inj_ankle_sprain_name__ from twisting the ankle while running; __inj_ankle_sprain_course__
+__inj_shoulder_dislocation_name__ from reaching up and back to catch a falling load; __inj_shoulder_dislocation_course__
+__inj_shoulder_dislocation_name__ from a hard throw with the arm raised overhead; __inj_shoulder_dislocation_course__

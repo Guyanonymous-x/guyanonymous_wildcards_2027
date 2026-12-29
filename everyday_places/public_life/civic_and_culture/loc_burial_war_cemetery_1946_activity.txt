@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a khaki battledress uniform and a beret, standing at attention by the flag, looking straight ahead.
+__f_create_random_woman_short_20up__ The person wears a khaki service uniform, a peaked cap and lace-up shoes, checking the markers against a list, looking at the clipboard.
+__f_create_random_woman_short_20up__ The person wears a fitted dark suit with padded shoulders, gloves and a small tilted hat, laying flowers at a cross, looking down at the marker.
+__m_create_random_man_short_20up__ The person wears a double-breasted dark suit, a belted trench coat and a fedora, standing with hat in hand at a row, looking at the names.
+__m_create_random_man_short_20up__ The person wears a khaki battledress uniform and a beret, lettering a marker with a fine brush, looking at the letters.
+__m_create_random_man_short_20up__ The person wears an army chaplain's uniform with a cross on the collar, reading at the field chapel door, looking at the page.

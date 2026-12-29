@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a police officer's navy uniform, shining a flashlight across the room, looking at the far corner.
+__f_create_random_woman_short_20up__ The person wears a building inspector's high-visibility vest and hard hat, testing the floor with a boot, looking at the boards.
+__m_create_random_man_short_20up__ The person wears a demolition worker's orange vest, a hard hat and work gloves, carrying a crowbar, looking up at the ceiling.
+__f_create_random_woman_short_20up__ The person wears a city outreach worker's blue jacket and a lanyard, stepping through the doorway, looking at the floor.
+__m_create_random_man_short_20up__ The person wears a hooded sweatshirt, jeans and boots, pulling back a strip of wallpaper, looking at the wall.
+__f_create_random_woman_short_20up__ The person wears a firefighter's turnout coat and helmet, checking the room with a flashlight, looking along the walls.

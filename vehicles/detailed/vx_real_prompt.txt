@@ -140,3 +140,4 @@ __vx_space_station_prompt__
 __vx_satellite_prompt__
 __vx_probe_prompt__
 __vx_lander_prompt__
+__vx_horse_tram_prompt__

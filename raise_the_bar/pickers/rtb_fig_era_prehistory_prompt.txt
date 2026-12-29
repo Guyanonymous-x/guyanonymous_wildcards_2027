@@ -1,0 +1,5 @@
+__rtb_fig_erectus_prompt__
+__rtb_fig_neanderthal_prompt__
+__rtb_fig_iceage_prompt__
+__rtb_fig_starcarr_prompt__
+__rtb_fig_catalhoyuk_prompt__

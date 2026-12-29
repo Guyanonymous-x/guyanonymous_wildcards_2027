@@ -1,0 +1,3 @@
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_leaves_wholeskin_build__, with __rtb_style_leaves_face__. Inside Quorry is Rafael, __rtb_masc_wearer_m__, hidden from view.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_leaves_cape_build__. Wearing Quorry over the shoulders is Rafael, __rtb_masc_wearer_m__, with Rafael's own face showing.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_leaves_headdress_build__. Wearing Quorry on the head is Rafael, __rtb_masc_wearer_m__, with Rafael's own face showing.

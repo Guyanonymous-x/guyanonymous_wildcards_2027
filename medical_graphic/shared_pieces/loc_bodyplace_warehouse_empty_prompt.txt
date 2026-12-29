@@ -1,0 +1,1 @@
+The location is a warehouse after hours, __loc_bodyplace_warehouse_layout__. The floor is __loc_bodyplace_warehouse_surface__. Details include __loc_bodyplace_warehouse_detail__. __loc_bodyplace_warehouse_light__

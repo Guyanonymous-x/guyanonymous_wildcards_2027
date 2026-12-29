@@ -155,3 +155,4 @@ __vx_clockwork_carriage_frame_prompt__
 __vx_hover_train_frame_prompt__
 __vx_submarine_city_frame_prompt__
 __vx_balloon_house_frame_prompt__
+__vx_horse_tram_frame_prompt__

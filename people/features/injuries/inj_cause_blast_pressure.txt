@@ -1,0 +1,2 @@
+__inj_ruptured_eardrum_name__ from the pressure wave of an explosion nearby; __inj_ruptured_eardrum_course__
+__inj_ruptured_eardrum_name__ from the blast wave of a gas explosion indoors; __inj_ruptured_eardrum_course__

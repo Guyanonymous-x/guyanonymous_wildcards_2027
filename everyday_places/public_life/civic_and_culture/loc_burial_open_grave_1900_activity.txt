@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_1800s__, climbing out of the grave by the ladder, looking up at the edge.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_sexton_1800s_women__, laying the straps across the grave, looking at the straps.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_pallbearer_1900_1945__, carrying the coffin with the other bearers, looking at the path.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_pallbearer_1900_1945_women__, steadying the bier, looking at the coffin.
+__m_create_random_man_short_20up__ The person wears a dark three-piece suit, a stiff white collar, a black armband and a bowler hat, standing at the graveside, looking down into the grave.
+__f_create_random_woman_short_20up__ The person wears a high-necked black mourning dress with full sleeves and a wide black hat with a veil, holding a black umbrella at the graveside, looking at the coffin.

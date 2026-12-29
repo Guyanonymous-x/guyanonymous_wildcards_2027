@@ -1,0 +1,3 @@
+from a course of radiation therapy for cancer, an unintended effect of the treatment
+from daily radiation treatments for a tumor, an unintended effect of the treatment
+from a radiation therapy dose set too high by mistake, an accident

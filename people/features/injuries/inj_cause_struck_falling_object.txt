@@ -1,0 +1,10 @@
+__inj_contusion_body_name_struck_falling_object__ from a heavy box falling from a high shelf; __inj_contusion_body_course__
+__inj_contusion_body_name_struck_falling_object__ from a falling tree branch; __inj_contusion_body_course__
+__inj_forehead_hematoma_name__ from a heavy box falling from a high shelf; __inj_forehead_hematoma_course__
+__inj_forehead_hematoma_name__ from a tool falling from a shelf above; __inj_forehead_hematoma_course__
+__inj_subungual_hematoma_name__ from a heavy object dropped on it; __inj_subungual_hematoma_course__
+__inj_subungual_hematoma_name__ from being struck by a falling object; __inj_subungual_hematoma_course__
+__inj_laceration_scalp_name_struck_falling_object__ from a heavy box falling from a high shelf; __inj_laceration_scalp_course__
+__inj_laceration_scalp_name_struck_falling_object__ from a tool dropped from a scaffold above; __inj_laceration_scalp_course__
+__inj_foot_crush_name__ from a heavy steel beam falling onto the foot; __inj_foot_crush_course__
+__inj_foot_crush_name__ from a dropped engine block landing on the foot; __inj_foot_crush_course__

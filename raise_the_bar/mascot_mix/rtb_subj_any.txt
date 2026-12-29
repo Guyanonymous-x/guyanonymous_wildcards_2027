@@ -1,0 +1,9 @@
+__rtb_subj_animal__
+__rtb_subj_food__
+__rtb_subj_object__
+__rtb_subj_plant__
+__rtb_subj_vehicle__
+__rtb_subj_instrument__
+__rtb_subj_building__
+__rtb_subj_sky_name__
+__mascot_kind__

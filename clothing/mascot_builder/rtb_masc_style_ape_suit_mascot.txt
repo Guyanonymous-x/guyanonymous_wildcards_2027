@@ -1,0 +1,5 @@
+a mascot of __rtb_masc_1900_1945_apes__, __rtb_style_ape_suit_wholeskin_build__, with __rtb_style_ape_suit_face__
+a mascot of __rtb_masc_1945_1970_apes__, __rtb_style_ape_suit_wholeskin_build__, with __rtb_style_ape_suit_face__
+a mascot of __rtb_masc_1970s_80s_apes__, __rtb_style_ape_suit_wholeskin_build__, with __rtb_style_ape_suit_face__
+a mascot of __rtb_masc_1990s_2000s_apes__, __rtb_style_ape_suit_wholeskin_build__, with __rtb_style_ape_suit_face__
+a mascot of __rtb_masc_today_apes__, __rtb_style_ape_suit_wholeskin_build__, with __rtb_style_ape_suit_face__

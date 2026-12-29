@@ -1,0 +1,5 @@
+__rtb_meme_dab_2015_group_prompt__
+__rtb_meme_dab_2015_pair_prompt__
+__rtb_meme_dab_2015_caption_prompt__
+__rtb_meme_dab_2015_one_prompt__
+__rtb_meme_dab_2015_crowd_prompt__

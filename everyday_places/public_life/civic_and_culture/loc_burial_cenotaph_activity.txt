@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a veteran's blazer with medals and a beret, laying a wreath at the base, looking at the names.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, making a pencil rubbing of a name on paper, looking at the paper.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, reading the names on the memorial, looking up at the stone.
+__f_create_random_woman_short_20up__ The person wears a dark coat with a red poppy pin, standing in silence before the cenotaph, looking at the wreaths.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, clearing old wreaths from the steps, looking down at the steps.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, a red poppy pin, photographing the memorial, looking through the viewfinder.

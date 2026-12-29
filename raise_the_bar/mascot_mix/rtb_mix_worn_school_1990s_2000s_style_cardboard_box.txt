@@ -1,0 +1,4 @@
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_wholeskin_build__, with __rtb_style_cardboard_box_face__. Inside Quorry is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_bighead_build__, with __rtb_style_cardboard_box_face__. Inside Quorry is Teodor, __rtb_masc_wearer_m__, hidden from view.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_helmet_build__. Wearing Quorry is Teodor, __rtb_masc_wearer_m__.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_cardboard_box_riding_build__, with __rtb_style_cardboard_box_face__. Riding as Quorry is Teodor, __rtb_masc_wearer_m__, with Teodor's own face showing.

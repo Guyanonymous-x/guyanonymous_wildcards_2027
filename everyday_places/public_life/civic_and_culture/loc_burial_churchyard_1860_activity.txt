@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a full-skirted black crape mourning dress, black gloves and a black bonnet with a long crape veil, standing at the railing, looking in at a headstone.
+__m_create_random_man_short_20up__ The person wears a black frock coat, a black waistcoat, dark trousers, black gloves and a tall silk hat with a crape band, walking behind the hearse to the gate, looking down at the cobbles.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_1800s__, leaning on a spade by the wall, looking at the crowded rows.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_sexton_1800s_women__, locking the churchyard gate with a large key, looking at the lock.
+__m_create_random_man_short_20up__ The person wears a clergyman's black frock coat and white collar, reading the notice on the gate, looking at the print.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_funeral_director_1800s__, giving orders to the bearers at the gate, looking at the hearse.

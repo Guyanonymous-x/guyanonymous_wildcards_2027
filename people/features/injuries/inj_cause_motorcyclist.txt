@@ -1,0 +1,12 @@
+__inj_contusion_body_name__ from a motorcycle crash; __inj_contusion_body_course__
+__inj_contusion_body_name__ from being thrown from a motorcycle; __inj_contusion_body_course__
+__inj_leg_amputation_name__ from a motorcycle crash into a guardrail; __inj_leg_amputation_course__
+__inj_leg_amputation_name__ from a motorcycle crash under the side of a truck; __inj_leg_amputation_course__
+__inj_road_rash_name__ from a motorcycle crash and a slide along the highway; __inj_road_rash_course__
+__inj_road_rash_name__ from a motorcycle that slid out on a wet road; __inj_road_rash_course__
+__inj_leg_fracture_external_fixator_name__ from a motorcycle crash, the lower leg trapped under the bike; __inj_leg_fracture_external_fixator_course__
+__inj_leg_fracture_external_fixator_name__ from a motorcycle striking a car, the lower leg crushed between them; __inj_leg_fracture_external_fixator_course__
+__inj_clavicle_fracture_name__ from a motorcycle crash; __inj_clavicle_fracture_course__
+__inj_clavicle_fracture_name__ from being thrown onto the shoulder from a motorcycle; __inj_clavicle_fracture_course__
+__inj_skin_graft_limb_name__ from a slide along the road in a motorcycle crash; __inj_skin_graft_limb_course_motorcyclist__
+__inj_skin_graft_limb_name__ from being dragged along the asphalt in a motorcycle crash; __inj_skin_graft_limb_course_motorcyclist__

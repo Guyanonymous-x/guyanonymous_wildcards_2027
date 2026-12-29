@@ -1,0 +1,4 @@
+__inj_hand_laceration_tendon_repair_name__ from a table saw, the hand slipping into the blade; __inj_hand_laceration_tendon_repair_course_table_saw__
+__inj_hand_laceration_tendon_repair_name__ from a table saw, the board kicking back and pulling the hand into the blade; __inj_hand_laceration_tendon_repair_course_table_saw__
+__inj_finger_amputation_name__ from a table saw blade; __inj_finger_amputation_course__
+__inj_finger_amputation_name__ from a hand slipping into a table saw; __inj_finger_amputation_course__

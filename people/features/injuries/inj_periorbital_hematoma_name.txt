@@ -1,0 +1,8 @@
+a periorbital hematoma, a bruise of the eyelids and the soft skin around the eye, around the left eye
+a periorbital hematoma, a bruise of the eyelids and the soft skin around the eye, around the right eye
+a periorbital hematoma, a bruise around the eye, on the left upper and lower lids
+a periorbital hematoma, a bruise around the eye, on the right upper and lower lids
+a periorbital hematoma, a bruise around the eye, around the left eye and onto the left cheekbone
+a periorbital hematoma, a bruise around the eye, around the right eye and onto the right cheekbone
+a periorbital hematoma, a bruise around the eye, around the left eye, heaviest at the outer corner
+a periorbital hematoma, a bruise around the eye, around the right eye, heaviest under the lower lid

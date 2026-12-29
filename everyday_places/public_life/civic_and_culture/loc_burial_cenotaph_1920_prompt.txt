@@ -1,0 +1,1 @@
+The location is a cenotaph at its unveiling about 1920. The layout is __loc_burial_cenotaph_1920_layout__. The ground is __loc_burial_cenotaph_1920_surface__. Details include __loc_burial_cenotaph_1920_detail__. __loc_burial_cenotaph_1920_activity__ __loc_burial_cenotaph_1920_light__

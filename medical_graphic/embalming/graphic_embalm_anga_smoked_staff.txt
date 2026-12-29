@@ -1,0 +1,4 @@
+__rtb_fig_png_person_m__ The person is an Anga elder in a bark-cloth wrap and a woven armband, carrying a bundle of green leaves.
+__rtb_fig_png_person_m__ The person is an Anga man in a bark-cloth wrap, lashing a cane frame with vine.
+__rtb_fig_png_person_w__ The person is an Anga woman in a grass skirt, brushing red ochre onto a cane frame.
+__rtb_fig_png_person_m__ The person is an Anga man in a bark-cloth wrap, carrying a cane ladder on one shoulder.

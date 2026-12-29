@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a cap, a work shirt and jeans, driving a tractor along the edge, looking at the furrow.
+__f_create_random_woman_short_20up__ The person wears a quilted vest, jeans and rubber boots, walking the fence line, looking at the wire.
+__m_create_random_man_short_20up__ The person wears a canvas jacket, jeans and work boots, mending the fence with pliers, looking at the wire.
+__f_create_random_woman_short_20up__ The person wears a sun hat, a long-sleeve shirt and jeans, picking up stones, looking down at the soil.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, walking across the field, looking at the tree line.
+__f_create_random_woman_short_20up__ The person wears a fleece jacket, jeans and boots, picking wildflowers at the edge, looking at the flowers.

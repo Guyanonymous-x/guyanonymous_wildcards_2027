@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a worn dark Sunday suit, a collarless shirt and a wide-brimmed hat of felted wool, digging the grave with a spade, looking down into the earth.
+__f_create_random_woman_short_20up__ The person wears a plain black calico dress, a black apron and a sunbonnet, reading aloud from the Bible at the grave, looking at the page.
+__m_create_random_man_short_20up__ The person wears a worn dark Sunday suit, a collarless shirt and a wide-brimmed hat of felted wool, nailing a marker to its post, looking at the hammer.
+__f_create_random_woman_short_20up__ The person wears a plain black calico dress, a black apron and a sunbonnet, setting a jar of flowers on a grave, looking down at the flowers.
+__m_create_random_man_short_20up__ The person wears a worn dark Sunday suit, a collarless shirt and a wide-brimmed hat of felted wool, holding hat in hand by the coffin, looking at the lid.
+__m_create_random_man_short_20up__ The person wears a worn dark Sunday suit, a collarless shirt and a wide-brimmed hat of felted wool, driving the wagon up to the gate, looking at the horses.

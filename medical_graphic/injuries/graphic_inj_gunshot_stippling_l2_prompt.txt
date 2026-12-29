@@ -1,0 +1,1 @@
+__graphic_inj_view_l2__ __inj_gunshot_stippling_name__, __graphic_inj_gunshot_stippling_intent_assault__; __inj_gunshot_stippling_course__

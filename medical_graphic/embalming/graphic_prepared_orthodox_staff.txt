@@ -1,0 +1,4 @@
+__m_create_random_man_short_20up__ The person is an Orthodox priest in a black cassock, a gold-embroidered stole and a tall black hat, swinging a censer.
+__f_create_random_woman_short_20up__ The person is a mourner in a black dress and a black headscarf, lighting a thin candle.
+__f_create_random_woman_short_20up__ The person is a mourner in a black dress and a black headscarf, holding a small icon.
+__m_create_random_man_short_20up__ The person is a chanter in a black cassock, reading from a book at the lectern.

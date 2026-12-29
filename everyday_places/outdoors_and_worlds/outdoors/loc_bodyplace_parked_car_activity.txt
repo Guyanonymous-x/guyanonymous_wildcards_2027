@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, walking past the car, looking at the windshield.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, peering through the driver's window with a hand cupped to the glass, looking into the car.
+__m_create_random_man_short_20up__ The person wears a parking enforcement officer's uniform shirt and cap, writing a ticket beside the car, looking at the license plate.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, carrying shopping bags past the car, looking at the dusty hood.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, unlocking the car parked alongside, looking at the key fob.
+__f_create_random_woman_short_20up__ The person wears a police officer's navy uniform and a duty belt, knocking on the driver's window, looking through the glass.

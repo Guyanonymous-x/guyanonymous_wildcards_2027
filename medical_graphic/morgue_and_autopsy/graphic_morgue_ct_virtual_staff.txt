@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person is a forensic radiographer in __wear_deathcare_autopsy_technician_today__, setting the scan on the control room screen.
+__m_create_random_man_short_20up__ The person is a forensic pathologist in __wear_deathcare_forensic_pathologist_today__, turning a 3D scan of a skull on the large screen.
+__f_create_random_woman_short_20up__ The person is a forensic pathologist in __wear_deathcare_forensic_pathologist_today_women__, pointing to a fracture line on a monitor.
+__m_create_random_man_short_20up__ The person is a morgue attendant in __wear_deathcare_morgue_attendant_today__, sliding the table into the scanner ring.
+__m_create_random_man_short_20up__ The person is a forensic radiographer in __wear_deathcare_autopsy_technician_today__, sticking reference markers onto a calibration board.
+__f_create_random_woman_short_20up__ The person is a forensic imaging engineer in __wear_deathcare_autopsy_technician_today__, checking the robot arm's path on a tablet.

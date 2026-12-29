@@ -1,0 +1,2 @@
+a mascot of __rtb_masc_today_character__, __rtb_style_roadkill_pelt_cape_build__
+a mascot of __rtb_masc_today_animals__, __rtb_style_roadkill_pelt_headdress_build__

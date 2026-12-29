@@ -1,0 +1,5 @@
+a woman of the Norse, __f_age20_24_age_years__, with __ctry_viking_norse_eye__, __ctry_viking_norse_hair_y__ and __ctry_viking_norse_skin__, and a build described as __f_bt_athl_y_body_build__.
+a woman of the Norse, __f_age25_34_age_years__, with __ctry_viking_norse_eye__, __ctry_viking_norse_hair_y__ and __ctry_viking_norse_skin__, and a build described as __f_bt_athl_y_body_build__.
+a woman of the Norse, __f_age35_44_age_years__, with __ctry_viking_norse_eye__, __ctry_viking_norse_hair_m__ and __ctry_viking_norse_skin__, and a build described as __f_bt_athl_m_body_build__.
+a woman of the Norse, __f_age45_54_age_years__, with __ctry_viking_norse_eye__, __ctry_viking_norse_hair_m__ and __ctry_viking_norse_skin__, and a build described as __f_bt_athl_m_body_build__.
+a woman of the Norse, __f_age55_64_age_years__, with __ctry_viking_norse_eye__, __ctry_viking_norse_hair_o__ and __ctry_viking_norse_skin__, and a build described as __f_bt_athl_o_body_build__.

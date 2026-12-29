@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a fishing vest over a flannel shirt, a cap and waders, waterproof boots joined to waterproof trousers, casting a line, looking at the water.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, walking along the bank, looking at the current.
+__m_create_random_man_short_20up__ The person wears a park worker's green jacket and work boots, pulling litter from the water with a long pole, looking at the litter.
+__f_create_random_woman_short_20up__ The person wears a running jacket and leggings, stopping on the bank, looking down at the river.
+__m_create_random_man_short_20up__ The person wears a police officer's navy uniform, standing on the bank with binoculars, looking downstream.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, skipping a stone across the water, looking at the ripples.

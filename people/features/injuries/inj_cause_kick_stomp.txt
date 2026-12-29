@@ -1,0 +1,6 @@
+__inj_contusion_body_name__ from a kick; __inj_contusion_body_course__
+__inj_contusion_body_name__ from being stamped on; __inj_contusion_body_course__
+__inj_patterned_contusion_shoe_name__ from a kick; __inj_patterned_contusion_shoe_course__
+__inj_patterned_contusion_shoe_name__ from being stamped on; __inj_patterned_contusion_shoe_course__
+__inj_rib_fracture_name_kick_stomp__ from being kicked in the ribs; __inj_rib_fracture_course__
+__inj_rib_fracture_name_kick_stomp__ from being stamped on while lying on the ground; __inj_rib_fracture_course__

@@ -1,0 +1,4 @@
+__rtb_fund_scrapdrive_1940s_group_prompt__
+__rtb_fund_scrapdrive_1940s_pair_prompt__
+__rtb_fund_scrapdrive_1940s_one_prompt__
+__rtb_fund_scrapdrive_1940s_crowd_prompt__

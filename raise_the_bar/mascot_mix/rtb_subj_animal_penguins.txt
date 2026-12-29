@@ -1,0 +1,15 @@
+an Adélie Penguin
+an African Penguin
+a Chinstrap Penguin
+a Crested Penguin
+an Emperor Penguin
+a Galapagos Penguin
+a Gentoo Penguin
+a Humboldt Penguin
+a King Penguin
+a Little Penguin
+a Macaroni Penguin
+a Magellanic Penguin
+a Penguin
+a Rockhopper Penguin
+a Royal Penguin

@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a hiking jacket, cargo pants and hiking boots, walking the trail with a stick, looking at the path.
+__f_create_random_woman_short_20up__ The person wears a fleece jacket, leggings and trail shoes, picking mushrooms into a basket, looking at the ground.
+__m_create_random_man_short_20up__ The person wears a forestry worker's orange hard hat, a high-visibility vest and work pants, marking a tree with spray paint, looking at the trunk.
+__f_create_random_woman_short_20up__ The person wears a rain jacket, jeans and rubber boots, collecting litter into a bag, looking at the leaves.
+__m_create_random_man_short_20up__ The person wears a camouflage jacket, an orange cap and boots, stepping over a log, looking ahead into the trees.
+__f_create_random_woman_short_20up__ The person wears a running jacket and leggings, running along the trail, looking at the path ahead.

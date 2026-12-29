@@ -1,0 +1,1 @@
+The location is a town in ruins after shelling. The layout is __loc_odd_bodyplace_war_ruins_layout__. The ground is __loc_odd_bodyplace_war_ruins_surface__. Details include __loc_odd_bodyplace_war_ruins_detail__. __loc_odd_bodyplace_war_ruins_activity__ __loc_odd_bodyplace_war_ruins_light__

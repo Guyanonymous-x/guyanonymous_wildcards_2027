@@ -1,0 +1,1 @@
+The location is a potter's field, a city burial ground for the unclaimed, __loc_burial_potters_field_layout__. The ground is __loc_burial_potters_field_surface__. Details include __loc_burial_potters_field_detail__. __loc_burial_potters_field_light__

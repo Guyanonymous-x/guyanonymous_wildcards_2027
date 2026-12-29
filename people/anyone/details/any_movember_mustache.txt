@@ -1,0 +1,6 @@
+__any_facial_hair_movember__
+__any_mustache_fake_stickon__
+__any_mustache_fake_drawn__
+__any_mustache_fake_held__
+__any_mustache_style_serious__
+__any_mustache_style_silly__

@@ -1,0 +1,60 @@
+an Angelshark
+a Bamboo Shark
+a Basking Shark
+a Blacknose Shark
+a Blacktip Reef Shark
+a Blacktip Shark
+a Blue Shark
+a Bonnethead Shark
+a Bronze Whaler Shark
+a Bull Shark
+a Caribbean Reef Shark
+a Chimaera
+a Clearnose Skate
+a Cookiecutter Shark
+a Crocodile Shark
+a Dusky Shark
+an Eagle Ray
+a Frilled Shark
+a Galapagos Shark
+a Goblin Shark
+a Great Hammerhead Shark
+a Great White Shark
+a Greenland Shark
+a Grey Reef Shark
+a Hammerhead Shark
+a Horn Shark
+a Kitefin Shark
+a Lemon Shark
+a Leopard Shark
+a Longfin Mako Shark
+a Manta Ray
+a Megamouth Shark
+a Nurse Shark
+an Oceanic Whitetip Shark
+a Pacific Sleeper Shark
+a Polka Dot Stingray
+a Porbeagle Shark
+a Pygmy Shark
+a Pyjama Shark
+a Rainbow Shark
+a Reef Shark
+a Salmon Shark
+a Sand Tiger Shark
+a Sawfish
+a Shark
+a Shortfin Mako Shark
+a Silky Shark
+a Sixgill shark
+a Sleeper Shark
+a Smooth Hammerhead Shark
+a Spinner Shark
+a Spiny Dogfish
+a Stingray
+a Thornback Ray
+a Thresher Shark
+a Tiger Shark
+a Viper Shark (dogfish)
+a Whale Shark
+a White Shark
+a Zebra Shark

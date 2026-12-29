@@ -1,0 +1,4 @@
+__inj_electrical_burn_small_name_taser__ from a police stun weapon pressed against the body; __inj_electrical_burn_small_course_taser__
+__inj_electrical_burn_small_name_taser__ from the electrodes of a stun gun held to the skin by police; __inj_electrical_burn_small_course_taser__
+__inj_taser_probe_marks_name__ from the two darts of a police stun gun; __inj_taser_probe_marks_course__
+__inj_taser_probe_marks_name__ from a stun weapon fired by police, its two barbed darts striking the skin; __inj_taser_probe_marks_course__

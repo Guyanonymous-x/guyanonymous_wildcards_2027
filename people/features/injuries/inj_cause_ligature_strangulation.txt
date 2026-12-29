@@ -1,0 +1,5 @@
+__inj_petechiae_face_name__ from ligature strangulation in an assault; __inj_petechiae_face_course__
+__inj_petechiae_face_name__ from being strangled with a cord in an assault; __inj_petechiae_face_course__
+__inj_petechiae_face_name__ from ligature strangulation, survived; __inj_petechiae_face_course__
+__inj_ligature_mark_horizontal_name__ from ligature strangulation in an assault; __inj_ligature_mark_horizontal_course__
+__inj_ligature_mark_horizontal_name__ from a ligature strangulation, survived; __inj_ligature_mark_horizontal_course__

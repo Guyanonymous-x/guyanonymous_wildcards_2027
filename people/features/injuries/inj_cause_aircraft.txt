@@ -1,0 +1,6 @@
+__inj_leg_fracture_external_fixator_name__ from the crash landing of a small plane; __inj_leg_fracture_external_fixator_course__
+__inj_leg_fracture_external_fixator_name__ from a light aircraft crash, the leg trapped in the wreckage; __inj_leg_fracture_external_fixator_course__
+__inj_spine_fracture_name__ from the crash landing of a small plane, as a survivor; __inj_spine_fracture_course__
+__inj_spine_fracture_name__ from a helicopter crash, landing hard on its belly; __inj_spine_fracture_course__
+__inj_full_thickness_burn_grafted_name__ from the fuel fire after a light plane crash; __inj_full_thickness_burn_grafted_course__
+__inj_full_thickness_burn_grafted_name__ from burning jet fuel after an aircraft crash landing; __inj_full_thickness_burn_grafted_course__

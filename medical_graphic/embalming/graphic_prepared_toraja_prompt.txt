@@ -1,0 +1,4 @@
+__graphic_prepared_toraja_l1_prompt__
+__graphic_prepared_toraja_l2_prompt__
+__graphic_prepared_toraja_l3_prompt__
+__graphic_prepared_toraja_l6_prompt__

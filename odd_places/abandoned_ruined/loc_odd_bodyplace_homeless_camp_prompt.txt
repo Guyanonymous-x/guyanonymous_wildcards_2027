@@ -1,0 +1,1 @@
+The location is a homeless camp. The layout is __loc_odd_bodyplace_homeless_camp_layout__. The ground is __loc_odd_bodyplace_homeless_camp_surface__. Details include __loc_odd_bodyplace_homeless_camp_detail__. __loc_odd_bodyplace_homeless_camp_activity__ __loc_odd_bodyplace_homeless_camp_light__

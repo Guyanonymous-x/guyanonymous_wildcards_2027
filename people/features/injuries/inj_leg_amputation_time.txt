@@ -1,0 +1,2 @@
+__inj_leg_amputation_time_untreated__
+__inj_leg_amputation_time_treated__

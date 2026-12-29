@@ -1,0 +1,3 @@
+__inj_incised_wound_face_hour1_treated_lighter__
+__inj_incised_wound_face_hour1_treated_medium__
+__inj_incised_wound_face_hour1_treated_darker__

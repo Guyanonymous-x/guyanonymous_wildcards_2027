@@ -1,0 +1,1 @@
+__graphic_inj_view_l1__ __inj_pepper_spray_face_name__, __graphic_inj_pepper_spray_face_intent_police_action__; __inj_pepper_spray_face_course__

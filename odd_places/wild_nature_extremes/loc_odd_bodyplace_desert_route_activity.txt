@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a volunteer's sun hat, a long-sleeve shirt and hiking boots, setting water jugs under a bush, looking at the jugs.
+__m_create_random_man_short_20up__ The person wears a border patrol agent's green uniform and a cap, walking the wash, looking at footprints.
+__f_create_random_woman_short_20up__ The person wears a search volunteer's orange vest, a sun hat and boots, walking a line with a stick, looking at the ground.
+__m_create_random_man_short_20up__ The person wears a sheriff's deputy's tan uniform and a cowboy hat, standing by a truck, looking out over the plain.
+__f_create_random_woman_short_20up__ The person wears a forensic anthropologist's sun hat, khaki trousers and gloves, kneeling in the sand, looking at the ground.
+__m_create_random_man_short_20up__ The person wears a rancher's cowboy hat, a work shirt and jeans, walking the fence line, looking at the brush.

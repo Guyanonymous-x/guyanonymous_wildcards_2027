@@ -1,0 +1,4 @@
+holds the exact pose and face of the person in __rtb_meme_artremake_2020_painting__, the costume made of bath towels, scarves and a pillowcase
+copies the pose of the person in __rtb_meme_artremake_2020_painting__, the clothes a bedsheet and a shower curtain held with clothes pins
+stands against the bare wall in the pose of the person in __rtb_meme_artremake_2020_painting__, the hat a lampshade and the jewelry made of kitchen foil
+__rtb_pose_meme_artremake__

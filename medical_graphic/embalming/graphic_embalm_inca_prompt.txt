@@ -1,0 +1,3 @@
+__graphic_embalm_inca_l1_prompt__
+__graphic_embalm_inca_l2_prompt__
+__graphic_embalm_inca_l6_prompt__

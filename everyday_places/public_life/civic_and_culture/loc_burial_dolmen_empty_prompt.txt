@@ -1,0 +1,1 @@
+The location is a megalithic tomb, a dolmen or passage tomb, __loc_burial_dolmen_layout__. The ground is __loc_burial_dolmen_surface__. Details include __loc_burial_dolmen_detail__. __loc_burial_dolmen_light__

@@ -1,0 +1,3 @@
+Brontolo is a costume of __rtb_subj_any__, made as __rtb_style_carved_polystyrene_bighead_build__, with __rtb_style_carved_polystyrene_face__. Inside Brontolo is Marcus, __rtb_masc_wearer_m__, hidden from view.
+Brontolo is a costume of __rtb_subj_any__, made as __rtb_style_carved_polystyrene_giant_build__, with __rtb_style_carved_polystyrene_face__. Inside Brontolo is Marcus, __rtb_masc_wearer_m__, hidden from view.
+Brontolo is a figure of __rtb_subj_any__, made as __rtb_style_carved_polystyrene_carried_build__, with __rtb_style_carved_polystyrene_face__. Carrying Brontolo is Marcus, __rtb_masc_wearer_m__.

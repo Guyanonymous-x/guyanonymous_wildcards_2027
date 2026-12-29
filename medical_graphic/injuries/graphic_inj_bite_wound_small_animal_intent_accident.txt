@@ -1,0 +1,4 @@
+from a dog bite, an accident
+from a bite by a dog running loose, an accident
+from a raccoon bite, an accident
+from a fox bite, an accident

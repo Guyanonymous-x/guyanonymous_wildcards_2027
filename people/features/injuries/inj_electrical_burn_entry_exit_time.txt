@@ -1,0 +1,2 @@
+__inj_electrical_burn_entry_exit_time_untreated__
+__inj_electrical_burn_entry_exit_time_treated__

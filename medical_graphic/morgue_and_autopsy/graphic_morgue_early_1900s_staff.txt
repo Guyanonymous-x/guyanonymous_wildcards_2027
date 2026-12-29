@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person is a pathologist in __wear_deathcare_forensic_pathologist_1900_1945_women__, writing on a printed autopsy form at the desk.
+__m_create_random_man_short_20up__ The person is a pathologist in __wear_deathcare_forensic_pathologist_1900_1945__, lifting a knife from the glass cabinet.
+__f_create_random_woman_short_20up__ The person is a morgue attendant in __wear_deathcare_morgue_attendant_1900_1945_women__, filling in the ledger at the door.
+__m_create_random_man_short_20up__ The person is an autopsy assistant in __wear_deathcare_autopsy_technician_1900_1945__, hosing down the porcelain table.
+__f_create_random_woman_short_20up__ The person is a police photographer in __wear_deathcare_police_photographer_1900_1945_women__, sliding a glass plate into the camera.
+__m_create_random_man_short_20up__ The person is a coroner's investigator in __wear_deathcare_death_investigator_1900_1945__, reading a report beside the refrigerator doors.

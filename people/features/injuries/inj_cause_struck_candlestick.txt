@@ -1,0 +1,8 @@
+__inj_contusion_face_name__ from a blow with a heavy candlestick; __inj_contusion_face_course__
+__inj_contusion_face_name__ from being struck with a metal candlestick; __inj_contusion_face_course__
+__inj_contusion_body_name__ from a blow with a heavy candlestick; __inj_contusion_body_course__
+__inj_contusion_body_name__ from being struck with a metal candlestick; __inj_contusion_body_course__
+__inj_forehead_hematoma_name__ from a blow with a heavy candlestick; __inj_forehead_hematoma_course__
+__inj_forehead_hematoma_name__ from a swing of a heavy brass candlestick; __inj_forehead_hematoma_course__
+__inj_laceration_scalp_name__ from a blow with a heavy candlestick; __inj_laceration_scalp_course__
+__inj_laceration_scalp_name__ from being struck with a metal candlestick; __inj_laceration_scalp_course__

@@ -1,0 +1,3 @@
+__rtb_fig_catalhoyuk_figure_prompt__
+__rtb_fig_catalhoyuk_group_prompt__
+__rtb_fig_catalhoyuk_art_prompt__

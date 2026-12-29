@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a black calf-length coat, black gloves and a cloche hat, watering flowers at a headstone, looking at the flowers.
+__m_create_random_man_short_20up__ The person wears a dark overcoat over a suit, a black armband and a trilby hat, walking behind the hearse, looking at the ground.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_1900_1945__, squaring the sides of a grave with a spade, looking into the grave.
+__f_create_random_woman_short_20up__ The person wears a black calf-length coat, black gloves and a cloche hat, buying a wreath at the stall, looking at the flowers.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_funeral_director_1900_1945_women__, opening the door of the hearse, looking at the bearers.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_1900_1945__, pushing a wheelbarrow of earth along the lane, looking ahead.

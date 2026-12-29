@@ -1,0 +1,1 @@
+The location is the space under a bridge. The layout is __loc_bodyplace_under_bridge_layout__. The ground is __loc_bodyplace_under_bridge_surface__. Details include __loc_bodyplace_under_bridge_detail__. __loc_bodyplace_under_bridge_activity__ __loc_bodyplace_under_bridge_light__

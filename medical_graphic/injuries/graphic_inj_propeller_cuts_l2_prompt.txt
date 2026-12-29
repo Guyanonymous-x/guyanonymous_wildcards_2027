@@ -1,0 +1,1 @@
+__graphic_inj_view_l2__ __inj_propeller_cuts_name__, __graphic_inj_propeller_cuts_intent_accident__; __inj_propeller_cuts_course__

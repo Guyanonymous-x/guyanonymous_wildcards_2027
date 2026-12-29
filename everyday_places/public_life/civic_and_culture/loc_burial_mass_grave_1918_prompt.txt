@@ -1,0 +1,1 @@
+The location is a burial trench in the influenza outbreak of 1918. The layout is __loc_burial_mass_grave_1918_layout__. The ground is __loc_burial_mass_grave_1918_surface__. Details include __loc_burial_mass_grave_1918_detail__. __loc_burial_mass_grave_1918_activity__ __loc_burial_mass_grave_1918_light__

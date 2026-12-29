@@ -1,0 +1,3 @@
+__graphic_embalm_new_ways_l1_prompt__
+__graphic_embalm_new_ways_l2_prompt__
+__graphic_embalm_new_ways_l3_prompt__

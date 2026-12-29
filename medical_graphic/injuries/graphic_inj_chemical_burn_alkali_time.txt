@@ -1,0 +1,2 @@
+__graphic_inj_chemical_burn_alkali_time_untreated__
+__graphic_inj_chemical_burn_alkali_time_treated__

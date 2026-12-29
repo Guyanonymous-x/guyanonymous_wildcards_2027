@@ -1,0 +1,5 @@
+a man of the Dogon, __m_age20_24_age_years__, with __ctry_dogon_eye__, __ctry_dogon_hair_y__ and __ctry_dogon_skin__, and a build described as __m_bt_athl_y_body_build__.
+a man of the Dogon, __m_age25_34_age_years__, with __ctry_dogon_eye__, __ctry_dogon_hair_y__ and __ctry_dogon_skin__, and a build described as __m_bt_athl_y_body_build__.
+a man of the Dogon, __m_age35_44_age_years__, with __ctry_dogon_eye__, __ctry_dogon_hair_m__ and __ctry_dogon_skin__, and a build described as __m_bt_athl_m_body_build__.
+a man of the Dogon, __m_age45_54_age_years__, with __ctry_dogon_eye__, __ctry_dogon_hair_m__ and __ctry_dogon_skin__, and a build described as __m_bt_athl_m_body_build__.
+a man of the Dogon, __m_age55_64_age_years__, with __ctry_dogon_eye__, __ctry_dogon_hair_o__ and __ctry_dogon_skin__, and a build described as __m_bt_athl_o_body_build__.

@@ -1,0 +1,2 @@
+__inj_facial_reconstruction_scars_name_handgun_contact__ after a contact-range handgun wound of the face; __inj_facial_reconstruction_scars_course_handgun_contact__
+__inj_facial_reconstruction_scars_name_handgun_contact__ after a handgun wound to the face at contact range; __inj_facial_reconstruction_scars_course_handgun_contact__

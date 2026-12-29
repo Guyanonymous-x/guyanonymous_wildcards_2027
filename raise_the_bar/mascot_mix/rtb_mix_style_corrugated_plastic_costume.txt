@@ -1,0 +1,3 @@
+a costume of __rtb_subj_any__, made as __rtb_style_corrugated_plastic_wholeskin_build__, with __rtb_style_corrugated_plastic_face__
+a costume of __rtb_subj_any__, made as __rtb_style_corrugated_plastic_bighead_build__, with __rtb_style_corrugated_plastic_face__
+a costume of __rtb_subj_any__, made as __rtb_style_corrugated_plastic_helmet_build__

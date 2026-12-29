@@ -1,0 +1,3 @@
+__rtb_fig_aztec_figure_prompt__
+__rtb_fig_aztec_group_prompt__
+__rtb_fig_aztec_art_prompt__

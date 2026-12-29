@@ -1,0 +1,8 @@
+__inj_superficial_burn_name_blast_burns_crush__ from the heat flash of a gas explosion; __inj_superficial_burn_course__
+__inj_superficial_burn_name_blast_burns_crush__ from the flash of a blast at a distance; __inj_superficial_burn_course__
+__inj_partial_thickness_burn_name_blast_burns_crush__ from the heat flash of a gas explosion; __inj_partial_thickness_burn_course__
+__inj_partial_thickness_burn_name_blast_burns_crush__ from the fireball of a blast; __inj_partial_thickness_burn_course__
+__inj_full_thickness_burn_grafted_name__ from the fireball of a gas explosion; __inj_full_thickness_burn_grafted_course__
+__inj_full_thickness_burn_grafted_name__ from burning debris after a blast; __inj_full_thickness_burn_grafted_course__
+__inj_face_burn_singed_name__ from the flash of a small gas explosion in a kitchen; __inj_face_burn_singed_course__
+__inj_face_burn_singed_name__ from the heat flash of a blast in a workshop; __inj_face_burn_singed_course__

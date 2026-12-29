@@ -1,0 +1,3 @@
+__graphic_embalm_chinchorro_l1_prompt__
+__graphic_embalm_chinchorro_l5_prompt__
+__graphic_embalm_chinchorro_l6_prompt__

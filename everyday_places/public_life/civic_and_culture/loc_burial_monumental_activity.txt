@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, photographing a weeping marble figure with a phone, looking up at its face.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, reading a guidebook in the shade of a tomb, looking up at the dome above.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, sweeping the steps of a tomb, looking down at the broom.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, leading a small tour between the tombs, looking back at the group following.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, sketching a bronze door, looking from the door to the sketchbook.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, polishing the glass of a tomb door with a cloth, looking at the reflection in it.

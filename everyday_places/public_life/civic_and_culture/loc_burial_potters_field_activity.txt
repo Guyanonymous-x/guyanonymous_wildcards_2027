@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, tying flowers to the fence, looking through it at the field.
+__m_create_random_man_short_20up__ The person wears a city work crew's orange vest over a sweatshirt, levelling ground with a rake, looking down at the soil.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, reading a list of names on a clipboard, looking up at the numbered markers.
+__f_create_random_woman_short_20up__ The person wears a chaplain's dark coat and clerical collar, standing at the memorial stone with folded hands, looking at the field.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_today__, checking the markers against a map, looking along the row.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, photographing the memorial stone for a records project, looking at the screen.

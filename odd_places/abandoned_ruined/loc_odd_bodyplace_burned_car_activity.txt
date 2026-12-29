@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a fire investigator's dark coveralls and boots, crouching by the front wheel, looking at the ash.
+__f_create_random_woman_short_20up__ The person wears a police officer's navy uniform, stringing police tape, looking at the car.
+__m_create_random_man_short_20up__ The person wears a firefighter's turnout coat and helmet, rolling up a hose, looking at the hose.
+__f_create_random_woman_short_20up__ The person wears white coveralls, a hood and blue gloves, placing a numbered marker by the door, looking at the marker.
+__m_create_random_man_short_20up__ The person wears a tow truck driver's high-visibility jacket, hooking a chain to the frame, looking at the hook.
+__f_create_random_woman_short_20up__ The person wears a forensic examiner's white coveralls and a face mask, bagging a sample, looking at the bag.

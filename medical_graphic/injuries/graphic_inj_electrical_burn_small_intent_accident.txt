@@ -1,0 +1,3 @@
+from a shock from a faulty household appliance, an accident
+from contact with a live household wire, an accident
+from an electric shock while working on household wiring, an accident

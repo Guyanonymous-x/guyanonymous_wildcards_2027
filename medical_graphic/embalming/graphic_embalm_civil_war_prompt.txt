@@ -1,0 +1,5 @@
+__graphic_embalm_civil_war_l1_prompt__
+__graphic_embalm_civil_war_l2_prompt__
+__graphic_embalm_civil_war_l3_prompt__
+__graphic_embalm_civil_war_l4_prompt__
+__graphic_embalm_civil_war_l5_prompt__

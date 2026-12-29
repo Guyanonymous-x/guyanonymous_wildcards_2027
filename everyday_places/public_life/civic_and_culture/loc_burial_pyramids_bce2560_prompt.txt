@@ -1,0 +1,1 @@
+The location is a pyramid being built about 2560 BCE. The layout is __loc_burial_pyramids_bce2560_layout__. The ground is __loc_burial_pyramids_bce2560_surface__. Details include __loc_burial_pyramids_bce2560_detail__. __loc_burial_pyramids_bce2560_activity__ __loc_burial_pyramids_bce2560_light__

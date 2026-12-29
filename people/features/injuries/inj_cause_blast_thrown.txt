@@ -1,0 +1,8 @@
+__inj_contusion_body_name__ from being thrown to the ground by a blast; __inj_contusion_body_course__
+__inj_contusion_body_name__ from striking a wall when thrown by a blast; __inj_contusion_body_course__
+__inj_abrasion_name__ from being thrown to the ground by a blast; __inj_abrasion_course__
+__inj_abrasion_name__ from being knocked flat onto gravel by an explosion; __inj_abrasion_course__
+__inj_forearm_fracture_name__ from being thrown against a wall by a blast; __inj_forearm_fracture_course__
+__inj_forearm_fracture_name__ from being knocked down onto rubble by an explosion; __inj_forearm_fracture_course__
+__inj_leg_fracture_external_fixator_name__ from being thrown against a wall by a blast; __inj_leg_fracture_external_fixator_course__
+__inj_leg_fracture_external_fixator_name__ from being thrown through the air by an explosion and landing on the leg; __inj_leg_fracture_external_fixator_course__

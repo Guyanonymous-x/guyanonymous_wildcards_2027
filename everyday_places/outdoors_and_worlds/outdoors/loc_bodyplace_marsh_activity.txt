@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears waders, a camouflage jacket and a cap, wading through the reeds, looking at the water ahead.
+__f_create_random_woman_short_20up__ The person wears a park ranger's tan shirt, green trousers and rubber boots, walking the edge with a clipboard, looking at the reeds.
+__m_create_random_man_short_20up__ The person wears a rain jacket and rubber boots, binoculars raised, looking up at a flight of birds.
+__f_create_random_woman_short_20up__ The person wears a rain jacket, jeans and rubber boots, counting birds with a hand tally counter, looking out over the pools.
+__m_create_random_man_short_20up__ The person wears waders and a padded jacket, checking a water gauge post, looking at the numbers on the post.
+__f_create_random_woman_short_20up__ The person wears a field biologist's vest, quick-dry trousers and rubber boots, filling a sample jar, looking at the jar.

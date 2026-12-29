@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a herder's padded coat and fur hat, riding a horse past the kurgan, looking at the stone figure.
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, climbing the mound, looking at the stone figure.
+__m_create_random_man_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, taking notes at the old trench, looking at the soil layers.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, photographing the line of mounds, looking through the viewfinder.
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, tying a ribbon to a stick, looking at the ribbon.
+__f_create_random_woman_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, walking the mound with a GPS pole, looking at the screen.

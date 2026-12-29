@@ -1,0 +1,14 @@
+__inj_contusion_body_name__ from a blow with a club; __inj_contusion_body_course__
+__inj_contusion_body_name__ from being struck with a wooden bat; __inj_contusion_body_course__
+__inj_periorbital_hematoma_name__ from a blow with a club; __inj_periorbital_hematoma_course__
+__inj_periorbital_hematoma_name__ from being struck in the face with a wooden bat; __inj_periorbital_hematoma_course__
+__inj_tramline_contusion_name__ from a blow with a wooden rod; __inj_tramline_contusion_course__
+__inj_tramline_contusion_name__ from being struck with a metal pipe; __inj_tramline_contusion_course__
+__inj_laceration_scalp_name__ from a blow with a baseball bat; __inj_laceration_scalp_course__
+__inj_laceration_scalp_name__ from being struck with a metal pipe; __inj_laceration_scalp_course__
+__inj_forearm_fracture_name_struck_club__ from a blow with a baseball bat, the forearm raised to shield the head; __inj_forearm_fracture_course__
+__inj_forearm_fracture_name_struck_club__ from being struck across the forearm with a metal pipe; __inj_forearm_fracture_course__
+__inj_zygomatic_fracture_name__ from a blow with a club; __inj_zygomatic_fracture_course__
+__inj_zygomatic_fracture_name__ from being struck on the cheek with a wooden bat; __inj_zygomatic_fracture_course__
+__inj_mandible_fracture_name__ from a blow with a club; __inj_mandible_fracture_course__
+__inj_mandible_fracture_name__ from being struck on the jaw with a wooden bat; __inj_mandible_fracture_course__

@@ -1,0 +1,2 @@
+__graphic_burial_l2_mass_grave_prompt__
+__graphic_burial_l2_sea_burial_prompt__

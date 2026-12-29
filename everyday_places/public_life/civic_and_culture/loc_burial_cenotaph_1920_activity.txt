@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a black calf-length coat, black gloves and a cloche hat, laying a wreath at the base, looking at the names.
+__m_create_random_man_short_20up__ The person wears a dark overcoat over a suit, a black armband and a trilby hat, hat held to the chest, standing in the crowd, looking at the memorial.
+__m_create_random_man_short_20up__ The person wears a khaki army uniform with puttees and a peaked cap, standing with head bowed at the corner of the memorial, looking down at the step.
+__m_create_random_man_short_20up__ The person wears a bandsman's uniform and peaked cap, playing a bugle, looking ahead.
+__f_create_random_woman_short_20up__ The person wears a black calf-length coat, black gloves and a cloche hat, running a finger along a name, looking at the letters.
+__m_create_random_man_short_20up__ The person wears a clergyman's black cassock and surplice, reading at the platform, looking at the crowd.

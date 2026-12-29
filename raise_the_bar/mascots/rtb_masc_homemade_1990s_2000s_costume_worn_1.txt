@@ -1,0 +1,7 @@
+Zibby is a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_cardboard_box_wholeskin_build__, with __rtb_style_cardboard_box_face__. Inside Zibby is Bram, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_cardboard_box_bighead_build__, with __rtb_style_cardboard_box_face__. Inside Zibby is Bram, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a mascot of __rtb_masc_1990s_2000s_animals__, __rtb_style_cardboard_box_helmet_build__. Wearing Zibby is Bram, __rtb_masc_wearer_m__.
+Zibby is a mascot of __rtb_masc_1990s_2000s_mounts__, __rtb_style_cardboard_box_riding_build__, with __rtb_style_cardboard_box_face__. Riding as Zibby is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Zibby is a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_painted_burlap_wholeskin_build__, with __rtb_style_painted_burlap_face__. Inside Zibby is Bram, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_painted_burlap_bighead_build__, with __rtb_style_painted_burlap_face__. Inside Zibby is Bram, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a mascot of __rtb_masc_1990s_2000s_animals__, __rtb_style_felt_fleece_wholeskin_build__, with __rtb_style_felt_fleece_face__. Inside Zibby is Bram, __rtb_masc_wearer_m__, hidden from view.

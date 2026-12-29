@@ -1,0 +1,4 @@
+a mascot of __rtb_masc_1900_1945_iberia_giants__, __rtb_style_carton_pierre_giant_build__
+a mascot of __rtb_masc_1900_1945_iberia_character__, __rtb_style_carton_pierre_bighead_build__
+a mascot of __rtb_masc_1900_1945_iberia_giants__, __rtb_style_wood_cloth_frame_giant_build__
+a mascot of __rtb_masc_1900_1945_iberia_character__, __rtb_style_wood_cloth_frame_carried_build__

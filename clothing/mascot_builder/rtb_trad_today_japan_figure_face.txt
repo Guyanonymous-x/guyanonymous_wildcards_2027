@@ -1,0 +1,2 @@
+a figure of __rtb_trad_today_japan_lanternparade__, __rtb_style_paper_lantern_headdress_build__
+a figure of __rtb_trad_today_japan_lanternparade__, __rtb_style_paper_lantern_carried_build__, with __rtb_style_paper_lantern_face__

@@ -1,0 +1,2 @@
+a figure of __rtb_subj_any__, made as __rtb_style_ice_glass_notworn_build__
+a figure of __rtb_subj_any__, made as __rtb_style_ice_glass_carried_build__, with __rtb_style_ice_glass_face__

@@ -1,0 +1,6 @@
+__inj_frostbite_fingers_name__ from a long climb at high altitude in severe cold, with wet gloves; __inj_frostbite_fingers_course__
+__inj_frostbite_fingers_name__ from a winter night spent outdoors in the freezing cold; __inj_frostbite_fingers_course__
+__inj_frostbite_toes_name__ from walking a long way through deep snow in wet boots; __inj_frostbite_toes_course__
+__inj_frostbite_toes_name__ from a winter night spent outdoors in the freezing cold; __inj_frostbite_toes_course__
+__inj_frostbite_face_name__ from a long snowmobile ride into a freezing wind with the face uncovered; __inj_frostbite_face_course__
+__inj_frostbite_face_name__ from a winter night spent outdoors in the freezing cold; __inj_frostbite_face_course__

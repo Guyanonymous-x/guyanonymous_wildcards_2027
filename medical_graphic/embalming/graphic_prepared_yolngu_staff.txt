@@ -1,0 +1,4 @@
+__rtb_fig_aboriginal_person_m__ The person is a Yolngu elder painted with white clay on the chest and the arms, holding clapsticks.
+__rtb_fig_aboriginal_person_m__ The person is a Yolngu painter in a T-shirt and shorts, painting fine lines on a hollow log with a hair brush.
+__rtb_fig_aboriginal_person_w__ The person is a Yolngu woman in a cotton dress, grinding ochre on a stone.
+__rtb_fig_aboriginal_person_m__ The person is a Yolngu man painted with white clay, playing a yidaki, a didgeridoo.

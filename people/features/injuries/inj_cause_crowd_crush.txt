@@ -1,0 +1,11 @@
+__inj_contusion_body_name_crowd_crush__ from being pressed against a barrier in a crowd crush; __inj_contusion_body_course__
+__inj_contusion_body_name_crowd_crush__ from being squeezed in a crowd crush; __inj_contusion_body_course__
+__inj_patterned_contusion_shoe_name__ from being trodden on after a fall in a crowd crush; __inj_patterned_contusion_shoe_course__
+__inj_patterned_contusion_shoe_name__ from being stepped on in a surging crowd; __inj_patterned_contusion_shoe_course__
+__inj_petechiae_face_name__ from being squeezed in a crowd crush; __inj_petechiae_face_course__
+__inj_petechiae_face_name__ from traumatic asphyxia, the chest compressed in a crowd crush; __inj_petechiae_face_course__
+__inj_petechiae_face_name__ from compression of the chest in a crowd surge, survived; __inj_petechiae_face_course__
+__inj_abrasion_name__ from being pushed down onto the pavement in a surging crowd; __inj_abrasion_course__
+__inj_abrasion_name__ from a fall in a crowd crush at a stadium gate; __inj_abrasion_course__
+__inj_rib_fracture_name__ from being crushed in a packed crowd; __inj_rib_fracture_course__
+__inj_rib_fracture_name__ from a crowd surge pressing against a barrier; __inj_rib_fracture_course__

@@ -1,0 +1,3 @@
+Dona Pilar is a costume of __rtb_subj_any__, made as __rtb_style_feather_showgirl_headdress_build__. Wearing Dona Pilar on the head is Dmitri, __rtb_masc_wearer_m__, with Dmitri's own face showing.
+Dona Pilar is a costume of __rtb_subj_any__, made as __rtb_style_feather_showgirl_backpiece_build__. Carrying Dona Pilar strapped to the back is Dmitri, __rtb_masc_wearer_m__, with Dmitri's own face showing.
+Dona Pilar is a costume of __rtb_subj_any__, made as __rtb_style_feather_showgirl_stilts_build__. Walking on stilts as Dona Pilar is Dmitri, __rtb_masc_wearer_m__, with Dmitri's own face showing.

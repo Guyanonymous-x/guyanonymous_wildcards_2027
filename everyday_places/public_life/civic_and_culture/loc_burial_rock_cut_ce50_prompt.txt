@@ -1,0 +1,1 @@
+The location is a tomb facade being carved in a cliff about 50 CE. The layout is __loc_burial_rock_cut_ce50_layout__. The ground is __loc_burial_rock_cut_ce50_surface__. Details include __loc_burial_rock_cut_ce50_detail__. __loc_burial_rock_cut_ce50_activity__ __loc_burial_rock_cut_ce50_light__

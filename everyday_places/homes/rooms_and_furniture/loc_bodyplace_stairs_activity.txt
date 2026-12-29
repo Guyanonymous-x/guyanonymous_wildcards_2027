@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, carrying a laundry basket up the stairs, looking at the step above.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, climbing the stairs with one hand on the handrail, looking up at the landing.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, cleaning the steps with a hand vacuum, looking down at the tread.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, changing the bulb at the top of the stairs from a small ladder, looking up at the fitting.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, coming down the stairs with a coat over one arm, looking at the door at the foot.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, tightening a handrail bracket with a screwdriver, looking at the screw.

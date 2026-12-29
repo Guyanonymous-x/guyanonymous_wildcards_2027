@@ -1,0 +1,7 @@
+Morvo is a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_cardboard_box_wholeskin_build__, with __rtb_style_cardboard_box_face__. Inside Morvo is Mei-Ling, __rtb_masc_wearer_w__, hidden from view.
+Morvo is a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_cardboard_box_bighead_build__, with __rtb_style_cardboard_box_face__. Inside Morvo is Mei-Ling, __rtb_masc_wearer_w__, hidden from view.
+Morvo is a mascot of __rtb_masc_1990s_2000s_animals__, __rtb_style_cardboard_box_helmet_build__. Wearing Morvo is Mei-Ling, __rtb_masc_wearer_w__.
+Morvo is a mascot of __rtb_masc_1990s_2000s_mounts__, __rtb_style_cardboard_box_riding_build__, with __rtb_style_cardboard_box_face__. Riding as Morvo is Mei-Ling, __rtb_masc_wearer_w__, with Mei-Ling's own face showing.
+Morvo is a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_painted_burlap_wholeskin_build__, with __rtb_style_painted_burlap_face__. Inside Morvo is Mei-Ling, __rtb_masc_wearer_w__, hidden from view.
+Morvo is a mascot of __rtb_masc_1990s_2000s_character__, __rtb_style_painted_burlap_bighead_build__, with __rtb_style_painted_burlap_face__. Inside Morvo is Mei-Ling, __rtb_masc_wearer_w__, hidden from view.
+Morvo is a mascot of __rtb_masc_1990s_2000s_animals__, __rtb_style_felt_fleece_wholeskin_build__, with __rtb_style_felt_fleece_face__. Inside Morvo is Mei-Ling, __rtb_masc_wearer_w__, hidden from view.

@@ -1,0 +1,2 @@
+__inj_partial_thickness_burn_time_untreated__
+__inj_partial_thickness_burn_time_treated__

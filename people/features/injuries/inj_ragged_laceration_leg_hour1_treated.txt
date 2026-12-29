@@ -1,0 +1,3 @@
+__inj_ragged_laceration_leg_hour1_treated_lighter__
+__inj_ragged_laceration_leg_hour1_treated_medium__
+__inj_ragged_laceration_leg_hour1_treated_darker__

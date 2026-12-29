@@ -1,0 +1,7 @@
+__rtb_crawl_prompt__
+__rtb_fund_prompt__
+__rtb_meme_prompt__
+__rtb_masc_prompt__
+__rtb_trad_prompt__
+__rtb_fig_prompt__
+__rtb_mix_prompt__

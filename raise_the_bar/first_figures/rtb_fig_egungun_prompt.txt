@@ -1,0 +1,3 @@
+__rtb_fig_egungun_figure_prompt__
+__rtb_fig_egungun_group_prompt__
+__rtb_fig_egungun_art_prompt__

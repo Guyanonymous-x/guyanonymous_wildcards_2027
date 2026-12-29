@@ -1,0 +1,2 @@
+__inj_ragged_laceration_leg_name_chainsaw__ from a chainsaw that kicked back while cutting a log; __inj_ragged_laceration_leg_course_chainsaw__
+__inj_ragged_laceration_leg_name_chainsaw__ from a chainsaw that slipped off a branch during tree work; __inj_ragged_laceration_leg_course_chainsaw__

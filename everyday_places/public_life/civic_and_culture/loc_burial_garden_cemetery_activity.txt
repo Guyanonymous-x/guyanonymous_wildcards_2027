@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, photographing a marble angel on a tripod, looking at the screen.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, walking a winding path with a printed cemetery map, looking up at a tall obelisk.
+__f_create_random_woman_short_20up__ The person wears a volunteer's green fleece over __f_outfit_casual_mixed__, pulling ivy off an old headstone, looking at the lettering coming into view.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, leading a small walking tour, pointing at a stone vault, looking back at the group.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, raking leaves off a path between the monuments, looking down at the rake.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, sketching a carved urn in a sketchbook on a camp stool, looking up at the urn.

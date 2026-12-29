@@ -1,0 +1,5 @@
+__rtb_style_tp_mummy_cost_1__
+__rtb_style_tp_mummy_cost_2__
+__rtb_style_tp_mummy_cost_3__
+__rtb_style_tp_mummy_cost_4__
+__rtb_style_tp_mummy_cost_5__

@@ -1,0 +1,1 @@
+The location is a canal towpath, __loc_bodyplace_canal_layout__. The towpath is __loc_bodyplace_canal_surface__. Details include __loc_bodyplace_canal_detail__. __loc_bodyplace_canal_light__

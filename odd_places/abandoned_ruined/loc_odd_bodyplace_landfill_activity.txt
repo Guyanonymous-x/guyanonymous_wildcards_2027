@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears white coveralls, a hard hat and heavy gloves, raking through the trash, looking at the rake.
+__f_create_random_woman_short_20up__ The person wears white coveralls, a respirator mask and boots, sorting trash on a table, looking at a bag.
+__m_create_random_man_short_20up__ The person wears a landfill worker's high-visibility vest, driving the compactor, looking at the slope.
+__f_create_random_woman_short_20up__ The person wears a police officer's navy uniform and a high-visibility vest, standing at the tape, looking at the trash.
+__m_create_random_man_short_20up__ The person wears white coveralls and a face mask, pushing a wheelbarrow of trash, looking at the path.
+__f_create_random_woman_short_20up__ The person wears a search coordinator's high-visibility vest, writing on a clipboard, looking at the clipboard.

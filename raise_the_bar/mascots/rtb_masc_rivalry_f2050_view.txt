@@ -1,0 +1,2 @@
+Eye-level view from the edge of the floor, a camera with a 50mm lens.
+Low view from the floor, a camera with a 24mm wide-angle lens tilted slightly upward.

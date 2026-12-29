@@ -1,0 +1,8 @@
+__inj_superficial_burn_name__ from a brief flare of flame from a barbecue; __inj_superficial_burn_course__
+__inj_superficial_burn_name__ from a flash of flame as a gas oven was lit; __inj_superficial_burn_course__
+__inj_partial_thickness_burn_name__ from clothing that caught fire at a stove; __inj_partial_thickness_burn_course__
+__inj_partial_thickness_burn_name__ from a flare of flame from a fuel-soaked fire; __inj_partial_thickness_burn_course__
+__inj_full_thickness_burn_grafted_name__ from clothing set alight by a bonfire; __inj_full_thickness_burn_grafted_course__
+__inj_full_thickness_burn_grafted_name__ from a house fire, trapped in a burning room; __inj_full_thickness_burn_grafted_course__
+__inj_face_burn_singed_name__ from a flash of flame from a gas barbecue as it was lit; __inj_face_burn_singed_course__
+__inj_face_burn_singed_name__ from a fireball when gasoline was thrown on a bonfire; __inj_face_burn_singed_course__

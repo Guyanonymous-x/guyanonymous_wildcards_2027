@@ -1,0 +1,3 @@
+__rtb_fig_aboriginal_figure_prompt__
+__rtb_fig_aboriginal_group_prompt__
+__rtb_fig_aboriginal_art_prompt__

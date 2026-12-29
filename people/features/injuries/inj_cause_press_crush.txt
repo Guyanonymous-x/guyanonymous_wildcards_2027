@@ -1,0 +1,6 @@
+__inj_subungual_hematoma_name_press_crush__ from being caught in a press at work; __inj_subungual_hematoma_course__
+__inj_subungual_hematoma_name_press_crush__ from a press that closed on the tip at work; __inj_subungual_hematoma_course__
+__inj_finger_amputation_name__ from a hand caught in a metal press; __inj_finger_amputation_course_press_crush__
+__inj_finger_amputation_name__ from a power press closing on the hand; __inj_finger_amputation_course_press_crush__
+__inj_hand_crush_name__ from a hand caught in a power press; __inj_hand_crush_course__
+__inj_hand_crush_name__ from a hand trapped under the ram of a hydraulic press; __inj_hand_crush_course__

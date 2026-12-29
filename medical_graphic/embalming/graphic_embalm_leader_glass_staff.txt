@@ -1,0 +1,4 @@
+__m_create_random_man_short_20up__ The person is a mausoleum scientist in a white laboratory coat over a dark suit, reading the dials on the panel.
+__f_create_random_woman_short_20up__ The person is a mausoleum scientist in a white laboratory coat and white cotton gloves, laying out brushes on a tray.
+__m_create_random_man_short_20up__ The person is an honor guard in a dress uniform with white gloves, standing at attention by the glass case.
+__f_create_random_woman_short_20up__ The person is a mausoleum attendant in a dark uniform, guiding visitors along the rope line.

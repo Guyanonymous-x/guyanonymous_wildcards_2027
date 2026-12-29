@@ -1,0 +1,1 @@
+The location is an open grave made ready for a burial, __loc_burial_open_grave_layout__. The ground is __loc_burial_open_grave_surface__. Details include __loc_burial_open_grave_detail__. __loc_burial_open_grave_light__

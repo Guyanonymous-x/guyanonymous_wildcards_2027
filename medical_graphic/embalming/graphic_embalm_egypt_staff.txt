@@ -1,0 +1,4 @@
+__rtb_fig_egypt_person_m__ The person is an embalmer priest in a white linen kilt and a shaved head, reading from a papyrus roll.
+__rtb_fig_egypt_person_m__ The person is an embalmer priest wearing a clay mask of Anubis, the jackal-headed god of embalming, over a white linen kilt.
+__rtb_fig_egypt_person_m__ The person is an embalmer in a white linen kilt, packing natron salt into a basket.
+__rtb_fig_egypt_person_m__ The person is an embalmer's helper in a white linen kilt, carrying a jar of resin on one shoulder.

@@ -1,0 +1,1 @@
+The location is a harbor, __loc_bodyplace_harbor_layout__. The ground is __loc_bodyplace_harbor_surface__. Details include __loc_bodyplace_harbor_detail__. __loc_bodyplace_harbor_light__

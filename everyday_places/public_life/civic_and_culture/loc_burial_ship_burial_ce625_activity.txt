@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a knee-length wool tunic, trousers with leg wraps, a cloak with a round brooch and leather shoes, hauling the ship on a rope, looking at the bow.
+__f_create_random_woman_short_20up__ The person wears a long wool dress with a pair of brooches at the shoulders, strings of glass beads and a cloak, hanging the round shield on the chamber, looking at the shield.
+__m_create_random_man_short_20up__ The person wears a knee-length wool tunic, trousers with leg wraps, a cloak with a round brooch and leather shoes, shoveling sand over the hull with a wooden spade, looking at the sand.
+__f_create_random_woman_short_20up__ The person wears a long wool dress with a pair of brooches at the shoulders, strings of glass beads and a cloak, carrying the bronze cauldron, looking at the trench.
+__m_create_random_man_short_20up__ The person wears a knee-length wool tunic, trousers with leg wraps, a cloak with a round brooch and leather shoes, laying a timber roller ahead of the ship, looking at the roller.
+__f_create_random_woman_short_20up__ The person wears a long wool dress with a pair of brooches at the shoulders, strings of glass beads and a cloak, standing at the trench edge, looking down at the ship.

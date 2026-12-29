@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a black wetsuit, mask and scuba tank, hovering by a plaque, looking at the name.
+__m_create_random_man_short_20up__ The person wears a wetsuit, mask and tank, filming the reef with an underwater camera, looking at the screen.
+__f_create_random_woman_short_20up__ The person wears a wetsuit, mask and tank, placing a small shell beside a plaque, looking at the plaque.
+__m_create_random_man_short_20up__ The person wears a dive instructor's wetsuit and tank, signaling to a diver, looking back over the shoulder.
+__m_create_random_man_short_20up__ The person wears a wetsuit, mask and tank, cleaning algae from a plaque with a brush, looking at the lettering.
+__f_create_random_woman_short_20up__ The person wears a wetsuit, mask and fins, swimming slowly along the row of reef balls, looking ahead.

@@ -1,0 +1,12 @@
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_nonhuman_suit_wholeskin_build__, with __rtb_style_nonhuman_suit_face__. Inside Quorry is Ikenna, __rtb_masc_wearer_m__, hidden from view.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_living_plant_wholeskin_build__, with __rtb_style_living_plant_face__. Inside Quorry is Ikenna, __rtb_masc_wearer_m__, hidden from view.
+Quorry is a figure of __rtb_subj_any__, made as __rtb_style_ice_glass_carried_build__, with __rtb_style_ice_glass_face__. Carrying Quorry is Ikenna, __rtb_masc_wearer_m__.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_hide_bone_wholeskin_build__, with __rtb_style_hide_bone_face__. Inside Quorry is Ikenna, __rtb_masc_wearer_m__, hidden from view.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_hide_bone_headdress_build__. Wearing Quorry on the head is Ikenna, __rtb_masc_wearer_m__, with Ikenna's own face showing.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_hide_bone_cape_build__. Wearing Quorry over the shoulders is Ikenna, __rtb_masc_wearer_m__, with Ikenna's own face showing.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_leaves_wholeskin_build__, with __rtb_style_leaves_face__. Inside Quorry is Ikenna, __rtb_masc_wearer_m__, hidden from view.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_leaves_cape_build__. Wearing Quorry over the shoulders is Ikenna, __rtb_masc_wearer_m__, with Ikenna's own face showing.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_leaves_headdress_build__. Wearing Quorry on the head is Ikenna, __rtb_masc_wearer_m__, with Ikenna's own face showing.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_woven_grass_wholeskin_build__, with __rtb_style_woven_grass_face__. Inside Quorry is Ikenna, __rtb_masc_wearer_m__, hidden from view.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_woven_grass_cape_build__. Wearing Quorry over the shoulders is Ikenna, __rtb_masc_wearer_m__, with Ikenna's own face showing.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_woven_grass_headdress_build__. Wearing Quorry on the head is Ikenna, __rtb_masc_wearer_m__, with Ikenna's own face showing.

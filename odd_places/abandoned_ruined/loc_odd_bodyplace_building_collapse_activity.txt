@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a search-and-rescue team's orange coveralls, a helmet with a lamp and gloves, crawling into a gap, looking into the dark.
+__f_create_random_woman_short_20up__ The person wears a rescue team's orange jacket and helmet, holding a dog on a lead, looking at the dog.
+__m_create_random_man_short_20up__ The person wears a hooded sweatshirt, jeans and a dust mask, lifting bricks by hand, looking at the rubble.
+__f_create_random_woman_short_20up__ The person wears a medic's red vest over a jacket, setting up a stretcher, looking at the rubble.
+__m_create_random_man_short_20up__ The person wears a firefighter's turnout coat and helmet, guiding a crane with hand signals, looking up at the slab.
+__f_create_random_woman_short_20up__ The person wears a rescue engineer's high-visibility vest and hard hat, checking a crack with a flashlight, looking at the wall.

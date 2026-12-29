@@ -1,0 +1,6 @@
+__graphic_embalm_today_l1_prompt__
+__graphic_embalm_today_l2_prompt__
+__graphic_embalm_today_l3_prompt__
+__graphic_embalm_today_l4_prompt__
+__graphic_embalm_today_l5_prompt__
+__graphic_embalm_today_l6_prompt__

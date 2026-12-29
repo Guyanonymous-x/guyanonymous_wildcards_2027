@@ -1,0 +1,5 @@
+__graphic_embalm_mid_1900s_l1_prompt__
+__graphic_embalm_mid_1900s_l2_prompt__
+__graphic_embalm_mid_1900s_l3_prompt__
+__graphic_embalm_mid_1900s_l4_prompt__
+__graphic_embalm_mid_1900s_l5_prompt__

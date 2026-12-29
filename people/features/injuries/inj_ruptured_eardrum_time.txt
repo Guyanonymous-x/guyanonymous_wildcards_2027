@@ -1,0 +1,2 @@
+__inj_ruptured_eardrum_time_untreated__
+__inj_ruptured_eardrum_time_treated__

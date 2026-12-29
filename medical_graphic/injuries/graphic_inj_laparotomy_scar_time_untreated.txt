@@ -1,0 +1,2 @@
+__inj_laparotomy_scar_extent__; __graphic_inj_laparotomy_scar_week1_untreated__
+__inj_laparotomy_scar_extent__; __graphic_inj_laparotomy_scar_week2_untreated__

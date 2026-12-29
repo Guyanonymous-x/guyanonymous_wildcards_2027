@@ -1,0 +1,4 @@
+Dorrit is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_wholeskin_build__, with __rtb_style_el_wire_face__. Inside Dorrit is Curtis, __rtb_masc_wearer_m__, hidden from view.
+Dorrit is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_headdress_build__. Wearing Dorrit on the head is Curtis, __rtb_masc_wearer_m__, with Curtis's own face showing.
+Dorrit is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_backpiece_build__. Carrying Dorrit strapped to the back is Curtis, __rtb_masc_wearer_m__, with Curtis's own face showing.
+Dorrit is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_stilts_build__. Walking on stilts as Dorrit is Curtis, __rtb_masc_wearer_m__, with Curtis's own face showing.

@@ -1,0 +1,2 @@
+__inj_skin_graft_limb_name__ from a shotgun blast at close range; __inj_skin_graft_limb_course_shotgun_near__
+__inj_skin_graft_limb_name__ from a close-range shotgun wound; __inj_skin_graft_limb_course_shotgun_near__

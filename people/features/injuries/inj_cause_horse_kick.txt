@@ -1,0 +1,12 @@
+__inj_patterned_contusion_hoof_name__ from a kick by a horse; __inj_patterned_contusion_hoof_course_horse_kick__
+__inj_patterned_contusion_hoof_name__ from a horse lashing out with a hind leg; __inj_patterned_contusion_hoof_course_horse_kick__
+__inj_tibia_fracture_name__ from a kick by a horse to the shin; __inj_tibia_fracture_course__
+__inj_tibia_fracture_name__ from a horse's hind hoof striking the lower leg; __inj_tibia_fracture_course__
+__inj_rib_fracture_name_horse_kick__ from a kick by a horse in a stable; __inj_rib_fracture_course__
+__inj_rib_fracture_name_horse_kick__ from being kicked by a horse while handling it; __inj_rib_fracture_course__
+__inj_zygomatic_fracture_name__ from a kick from a horse; __inj_zygomatic_fracture_course__
+__inj_zygomatic_fracture_name__ from a horse's kick to the side of the face; __inj_zygomatic_fracture_course__
+__inj_mandible_fracture_name__ from a kick from a horse; __inj_mandible_fracture_course__
+__inj_mandible_fracture_name__ from a horse's kick to the jaw; __inj_mandible_fracture_course__
+__inj_facial_reconstruction_scars_name__ after a kick in the face from a horse; __inj_facial_reconstruction_scars_course_horse_kick__
+__inj_facial_reconstruction_scars_name__ after a horse's hoof struck the face; __inj_facial_reconstruction_scars_course_horse_kick__

@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, launching a kayak from the shore, looking out over the water.
+__m_create_random_man_short_20up__ The person wears a fishing vest over a T-shirt, shorts and a cap, casting from the shore, looking at the line.
+__f_create_random_woman_short_20up__ The person wears a park ranger's tan shirt and green trousers, checking a sign post, looking at the post.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, walking along the water line, looking down at the stones.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, sitting on a rock with a thermos, looking across the lake.
+__m_create_random_man_short_20up__ The person wears a lifeguard's red shirt and shorts, standing at the water's edge, looking out at the floats.

@@ -1,0 +1,2 @@
+__inj_bite_wound_large_predator_course_crocodile_untreated__
+__inj_bite_wound_large_predator_course_crocodile_treated__

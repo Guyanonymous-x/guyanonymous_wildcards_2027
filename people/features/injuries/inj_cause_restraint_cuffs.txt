@@ -1,0 +1,4 @@
+__inj_restraint_abrasion_wrists_name__ from metal handcuffs; __inj_restraint_abrasion_wrists_course__
+__inj_restraint_abrasion_wrists_name__ from a pair of handcuffs; __inj_restraint_abrasion_wrists_course__
+__inj_zip_tie_grooves_name__ from plastic restraint ties; __inj_zip_tie_grooves_course__
+__inj_zip_tie_grooves_name__ from flexible plastic cuffs; __inj_zip_tie_grooves_course__

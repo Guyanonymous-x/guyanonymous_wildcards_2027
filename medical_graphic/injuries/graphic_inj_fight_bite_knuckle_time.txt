@@ -1,0 +1,2 @@
+__graphic_inj_fight_bite_knuckle_time_untreated__
+__graphic_inj_fight_bite_knuckle_time_treated__

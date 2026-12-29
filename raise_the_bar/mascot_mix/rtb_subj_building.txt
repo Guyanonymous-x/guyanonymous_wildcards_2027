@@ -1,0 +1,3 @@
+__rtb_subj_arch_name__
+__rtb_subj_bld_type__
+__rtb_subj_building_name__

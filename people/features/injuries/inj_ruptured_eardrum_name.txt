@@ -1,0 +1,8 @@
+a ruptured eardrum, a tear in the thin membrane deep in the ear canal, in the left ear
+a ruptured eardrum, a tear in the thin membrane deep in the ear canal, in the right ear
+a tympanic membrane perforation, a hole torn in the eardrum, in the left ear
+a tympanic membrane perforation, a hole torn in the eardrum, in the right ear
+a traumatic eardrum perforation, the membrane torn by a sudden pressure wave, in the left ear
+a traumatic eardrum perforation, the membrane torn by a sudden pressure wave, in the right ear
+a perforated eardrum, the thin membrane at the inner end of the ear canal torn through, in the left ear
+a perforated eardrum, the thin membrane at the inner end of the ear canal torn through, in the right ear

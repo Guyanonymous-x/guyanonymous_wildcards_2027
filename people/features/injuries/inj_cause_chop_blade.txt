@@ -1,0 +1,4 @@
+__inj_hand_laceration_tendon_repair_name__ from a cleaver that slipped in a kitchen; __inj_hand_laceration_tendon_repair_course_chop_blade__
+__inj_hand_laceration_tendon_repair_name__ from a machete that glanced off a branch; __inj_hand_laceration_tendon_repair_course_chop_blade__
+__inj_finger_amputation_name__ from a slip of a meat cleaver; __inj_finger_amputation_course_chop_blade__
+__inj_finger_amputation_name__ from an axe blow while splitting wood; __inj_finger_amputation_course_chop_blade__

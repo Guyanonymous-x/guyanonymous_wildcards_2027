@@ -1,0 +1,3 @@
+Dorrit is a costume of __rtb_subj_any__, made as __rtb_style_bad_taxidermy_headdress_build__. Wearing Dorrit on the head is Ikenna, __rtb_masc_wearer_m__, with Ikenna's own face showing.
+Dorrit is a costume of __rtb_subj_any__, made as __rtb_style_bad_taxidermy_bighead_build__, with __rtb_style_bad_taxidermy_face__. Inside Dorrit is Ikenna, __rtb_masc_wearer_m__, hidden from view.
+Dorrit is a costume of __rtb_subj_any__, made as __rtb_style_bad_taxidermy_wholeskin_build__, with __rtb_style_bad_taxidermy_face__. Inside Dorrit is Ikenna, __rtb_masc_wearer_m__, hidden from view.

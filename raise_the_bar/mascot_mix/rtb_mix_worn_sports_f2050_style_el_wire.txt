@@ -1,0 +1,4 @@
+Bixby is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_wholeskin_build__, with __rtb_style_el_wire_face__. Inside Bixby is Dmitri, __rtb_masc_wearer_m__, hidden from view.
+Bixby is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_headdress_build__. Wearing Bixby on the head is Dmitri, __rtb_masc_wearer_m__, with Dmitri's own face showing.
+Bixby is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_backpiece_build__. Carrying Bixby strapped to the back is Dmitri, __rtb_masc_wearer_m__, with Dmitri's own face showing.
+Bixby is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_stilts_build__. Walking on stilts as Bixby is Dmitri, __rtb_masc_wearer_m__, with Dmitri's own face showing.

@@ -1,0 +1,82 @@
+a mascot of __rtb_subj_animal__ dressed as a nurse, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_nurse_1800s__
+a mascot of __rtb_subj_animal__ dressed as a surgeon, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_surgeon_1800s__
+a mascot of __rtb_subj_animal__ dressed as a general practitioner, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_general_practitioner_1800s__
+a mascot of __rtb_subj_animal__ dressed as a dentist, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_dentist_1800s__
+a mascot of __rtb_subj_animal__ dressed as a pharmacist, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_pharmacist_1800s__
+a mascot of __rtb_subj_animal__ dressed as a physiotherapist, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_physiotherapist_1800s__
+a mascot of __rtb_subj_animal__ dressed as a veterinarian, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_veterinarian_1800s__
+a mascot of __rtb_subj_animal__ dressed as a midwife, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_midwife_1800s__
+a mascot of __rtb_subj_animal__ dressed as an electrician, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_electrician_1800s__
+a mascot of __rtb_subj_animal__ dressed as a plumber, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_plumber_1800s__
+a mascot of __rtb_subj_animal__ dressed as a carpenter, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_carpenter_1800s__
+a mascot of __rtb_subj_animal__ dressed as a bricklayer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_bricklayer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a painter and decorator, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_painter_and_decorator_1800s__
+a mascot of __rtb_subj_animal__ dressed as a mechanic, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_mechanic_1800s__
+a mascot of __rtb_subj_animal__ dressed as a roofer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_roofer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a mason, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_mason_1800s__
+a mascot of __rtb_subj_animal__ dressed as a glazier, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_glazier_1800s__
+a mascot of __rtb_subj_animal__ dressed as a miner, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_miner_1800s__
+a mascot of __rtb_subj_animal__ dressed as a farmer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_farmer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a fisher, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_fisher_1800s__
+a mascot of __rtb_subj_animal__ dressed as a forester, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_forester_1800s__
+a mascot of __rtb_subj_animal__ dressed as a chef, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_chef_1800s__
+a mascot of __rtb_subj_animal__ dressed as a baker, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_baker_1800s__
+a mascot of __rtb_subj_animal__ dressed as a butcher, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_butcher_1800s__
+a mascot of __rtb_subj_animal__ dressed as a barber, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_barber_1800s__
+a mascot of __rtb_subj_animal__ dressed as a hairdresser, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_hairdresser_1800s__
+a mascot of __rtb_subj_animal__ dressed as a tailor, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_tailor_1800s__
+a mascot of __rtb_subj_animal__ dressed as a cobbler, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_cobbler_1800s__
+a mascot of __rtb_subj_animal__ dressed as a police officer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_police_officer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a firefighter, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_firefighter_1800s__
+a mascot of __rtb_subj_animal__ dressed as a soldier, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_soldier_1800s__
+a mascot of __rtb_subj_animal__ dressed as a lifeguard, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_lifeguard_1800s__
+a mascot of __rtb_subj_animal__ dressed as a postal worker, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_postal_worker_1800s__
+a mascot of __rtb_subj_animal__ dressed as a bus driver, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_bus_driver_1800s__
+a mascot of __rtb_subj_animal__ dressed as a train conductor, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_train_conductor_1800s__
+a mascot of __rtb_subj_animal__ dressed as a judge, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_judge_1800s__
+a mascot of __rtb_subj_animal__ dressed as a lawyer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_lawyer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a politician, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_politician_1800s__
+a mascot of __rtb_subj_animal__ dressed as a librarian, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_librarian_1800s__
+a mascot of __rtb_subj_animal__ dressed as a teacher, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_teacher_1800s__
+a mascot of __rtb_subj_animal__ dressed as a professor, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_professor_1800s__
+a mascot of __rtb_subj_animal__ dressed as a social worker, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_social_worker_1800s__
+a mascot of __rtb_subj_animal__ dressed as a coach, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_coach_1800s__
+a mascot of __rtb_subj_animal__ dressed as an accountant, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_accountant_1800s__
+a mascot of __rtb_subj_animal__ dressed as an architect, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_architect_1800s__
+a mascot of __rtb_subj_animal__ dressed as an engineer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_engineer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a scientist, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_scientist_1800s__
+a mascot of __rtb_subj_animal__ dressed as a journalist, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_journalist_1800s__
+a mascot of __rtb_subj_animal__ dressed as a photographer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_photographer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a bank teller, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_bank_teller_1800s__
+a mascot of __rtb_subj_animal__ dressed as a secretary, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_secretary_1800s__
+a mascot of __rtb_subj_animal__ dressed as a travel agent, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_travel_agent_1800s__
+a mascot of __rtb_subj_animal__ dressed as a real estate agent, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_real_estate_agent_1800s__
+a mascot of __rtb_subj_animal__ dressed as an interpreter, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_interpreter_1800s__
+a mascot of __rtb_subj_animal__ dressed as a painter, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_painter_1800s__
+a mascot of __rtb_subj_animal__ dressed as a sculptor, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_sculptor_1800s__
+a mascot of __rtb_subj_animal__ dressed as a potter, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_potter_1800s__
+a mascot of __rtb_subj_animal__ dressed as a musician, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_musician_1800s__
+a mascot of __rtb_subj_animal__ dressed as a singer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_singer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a dancer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_dancer_1800s__
+a mascot of __rtb_subj_animal__ dressed as an actor, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_actor_1800s__
+a mascot of __rtb_subj_animal__ dressed as a magician, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_magician_1800s__
+a mascot of __rtb_subj_animal__ dressed as a circus performer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_circus_performer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a writer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_writer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a fashion designer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_fashion_designer_1800s__
+a mascot of __rtb_subj_animal__ dressed as a jeweller, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_jeweller_1800s__
+a mascot of __rtb_subj_animal__ dressed as a florist, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_florist_1800s__
+a mascot of __rtb_subj_animal__ dressed as a tattoo artist, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_tattoo_artist_1800s__
+a mascot of __rtb_subj_animal__ dressed as a chocolatier, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_chocolatier_1800s__
+a mascot of __rtb_subj_animal__ dressed as a taxi driver, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_taxi_driver_1800s__
+a mascot of __rtb_subj_animal__ dressed as a waiter, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_waiter_1800s__
+a mascot of __rtb_subj_animal__ dressed as a hotel concierge, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_hotel_concierge_1800s__
+a mascot of __rtb_subj_animal__ dressed as a cleaner, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_cleaner_1800s__
+a mascot of __rtb_subj_animal__ dressed as a security guard, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_security_guard_1800s__
+a mascot of __rtb_subj_animal__ dressed as a shop assistant, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_shop_assistant_1800s__
+a mascot of __rtb_subj_animal__ dressed as a market trader, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_market_trader_1800s__
+a mascot of __rtb_subj_animal__ dressed as a street musician, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_street_musician_1800s__
+a mascot of __rtb_subj_animal__ dressed as a delivery rider, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_delivery_rider_1800s__
+a mascot of __rtb_subj_animal__ dressed as a tour guide, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_tour_guide_1800s__
+a mascot of __rtb_subj_animal__ dressed as a gardener, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_gardener_1800s__
+a mascot of __rtb_subj_animal__ dressed as a childminder, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_childminder_1800s__
+a mascot of __rtb_subj_animal__ dressed as a carer, __rtb_masc_1800s_britain_build_suit__, wearing __rtb_jobwear_carer_1800s__

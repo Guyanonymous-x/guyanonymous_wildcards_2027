@@ -1,0 +1,1 @@
+__graphic_inj_view_l2__ __inj_bite_wound_small_animal_name__, __graphic_inj_bite_wound_small_animal_intent_accident__; __inj_bite_wound_small_animal_course__

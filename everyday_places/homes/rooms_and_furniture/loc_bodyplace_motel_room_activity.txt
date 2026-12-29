@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a gray housekeeping tunic and black trousers, making the bed with fresh sheets, looking down at the corner of the sheet.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, carrying a suitcase through the door, looking at the bed.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, unpacking a suitcase onto the bed, looking at a folded shirt.
+__m_create_random_man_short_20up__ The person wears a gray housekeeping tunic and black trousers, emptying the wastebasket into a trash bag, looking into the bag.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, opening the curtains, looking out of the window.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, sitting on the bed with a phone, looking at the screen.

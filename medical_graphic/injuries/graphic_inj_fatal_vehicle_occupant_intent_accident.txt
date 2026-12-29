@@ -1,0 +1,3 @@
+from a head-on car crash, an accident
+from a car striking a tree, an accident
+from a car crash at an intersection, an accident

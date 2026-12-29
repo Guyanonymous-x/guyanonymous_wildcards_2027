@@ -1,0 +1,2 @@
+__graphic_inj_laceration_scalp_time_untreated__
+__graphic_inj_laceration_scalp_time_treated__

@@ -1,0 +1,10 @@
+__inj_partial_thickness_burn_name_burn_contact__ from touching the hot plate of a stove; __inj_partial_thickness_burn_course__
+__inj_partial_thickness_burn_name_burn_contact__ from brushing against a hot oven rack; __inj_partial_thickness_burn_course__
+__inj_full_thickness_burn_grafted_name_burn_contact__ from a hand pressed onto the hot plate of an industrial press; __inj_full_thickness_burn_grafted_course_burn_contact__
+__inj_full_thickness_burn_grafted_name_burn_contact__ from lying with a hand pressed against a hot radiator after a fall; __inj_full_thickness_burn_grafted_course_burn_contact__
+__inj_contact_burn_shaped_name__ from pressing against a hot household object; __inj_contact_burn_shaped_course__
+__inj_contact_burn_shaped_name__ from a moment's touch of hot metal at home; __inj_contact_burn_shaped_course__
+__inj_contact_burn_inflicted_name__ inflicted in an assault; __inj_contact_burn_inflicted_course__
+__inj_contact_burn_inflicted_name__ deliberately inflicted, how unclear; __inj_contact_burn_inflicted_course__
+__inj_exhaust_burn_calf_name__ from the hot exhaust pipe of a motorcycle, touched as the rider got off; __inj_exhaust_burn_calf_course__
+__inj_exhaust_burn_calf_name__ from a bare leg touching a scooter's exhaust as a passenger; __inj_exhaust_burn_calf_course__

@@ -1,0 +1,4 @@
+a mascot of __rtb_masc_1970s_80s_animals__, __rtb_style_mirror_tile_helmet_build__
+a mascot of __rtb_masc_1970s_80s_character__, __rtb_style_mirror_tile_wholeskin_build__, with __rtb_style_mirror_tile_face__
+a mascot of __rtb_masc_today_animals__, __rtb_style_mirror_tile_helmet_build__
+a mascot of __rtb_masc_today_character__, __rtb_style_mirror_tile_wholeskin_build__, with __rtb_style_mirror_tile_face__

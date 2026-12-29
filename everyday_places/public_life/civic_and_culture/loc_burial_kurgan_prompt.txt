@@ -1,0 +1,1 @@
+The location is a steppe kurgan, an ancient burial mound. The layout is __loc_burial_kurgan_layout__. The ground is __loc_burial_kurgan_surface__. Details include __loc_burial_kurgan_detail__. __loc_burial_kurgan_activity__ __loc_burial_kurgan_light__

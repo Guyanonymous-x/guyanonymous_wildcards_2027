@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a rescue team's orange drysuit and a helmet, wading through the water, looking at a doorway.
+__f_create_random_woman_short_20up__ The person wears rubber boots, jeans and a rain jacket, carrying soaked furniture, looking at the curb.
+__m_create_random_man_short_20up__ The person wears a firefighter's turnout coat and helmet, steering a rescue boat, looking ahead.
+__f_create_random_woman_short_20up__ The person wears a rescue team's orange vest, spray-painting a mark on a door, looking at the door.
+__m_create_random_man_short_20up__ The person wears a soldier's camouflage uniform and boots, shoveling mud, looking at the shovel.
+__f_create_random_woman_short_20up__ The person wears an aid worker's vest and a cap, handing out cleaning kits, looking at a list.

@@ -1,0 +1,3 @@
+__graphic_inj_road_rash_l3_wound__; __graphic_inj_road_rash_hour1_treated__
+__inj_road_rash_extent__; __graphic_inj_road_rash_day1_treated__
+__inj_road_rash_extent__; __graphic_inj_road_rash_day3_treated__

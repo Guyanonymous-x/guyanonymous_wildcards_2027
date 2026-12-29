@@ -1,0 +1,4 @@
+__inj_stab_wound_torso_name__ from a sharpened screwdriver, in a stabbing; __inj_stab_wound_torso_course_stab_improvised__
+__inj_stab_wound_torso_name__ from a sharpened tool, in a stabbing; __inj_stab_wound_torso_course_stab_improvised__
+__inj_puncture_wound_small_name__ from a sharpened screwdriver, in a stabbing; __inj_puncture_wound_small_course_stab_improvised__
+__inj_puncture_wound_small_name__ from a sharpened tool, in a stabbing; __inj_puncture_wound_small_course_stab_improvised__

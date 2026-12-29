@@ -1,0 +1,32 @@
+__inj_contusion_face_name__ from a head clash with another player in a game; __inj_contusion_face_course__
+__inj_contusion_face_name__ from an elbow to the face in a game; __inj_contusion_face_course__
+__inj_contusion_body_name__ from a collision with another player in a game; __inj_contusion_body_course__
+__inj_contusion_body_name__ from a hard tackle in a game; __inj_contusion_body_course__
+__inj_periorbital_hematoma_name__ from an elbow to the eye in a game; __inj_periorbital_hematoma_course__
+__inj_periorbital_hematoma_name__ from a head clash with another player in a game; __inj_periorbital_hematoma_course__
+__inj_forehead_hematoma_name__ from a head clash with another player in a game; __inj_forehead_hematoma_course__
+__inj_forehead_hematoma_name__ from a collision with the goalpost in a game; __inj_forehead_hematoma_course__
+__inj_laceration_face_name_sports_collision__ from a head clash with another player in a game; __inj_laceration_face_course__
+__inj_laceration_face_name_sports_collision__ from an elbow to the face in a game; __inj_laceration_face_course__
+__inj_split_lip_name__ from a head clash with another player in a game; __inj_split_lip_course__
+__inj_split_lip_name__ from an elbow to the mouth in a game; __inj_split_lip_course__
+__inj_abrasion_name__ from a tackle onto artificial turf; __inj_abrasion_course_sports_collision__
+__inj_abrasion_name__ from a collision on a basketball court, landing on the hardwood; __inj_abrasion_course_sports_collision__
+__inj_wrist_fracture_name__ from a tackle, landing on an outstretched hand; __inj_wrist_fracture_course__
+__inj_wrist_fracture_name__ from a collision in a game, falling onto the hand; __inj_wrist_fracture_course__
+__inj_forearm_fracture_name_sports_collision__ from a slash across the forearm with a hockey stick in a game; __inj_forearm_fracture_course__
+__inj_forearm_fracture_name_sports_collision__ from a blow across the forearm from a lacrosse stick in a game; __inj_forearm_fracture_course__
+__inj_ankle_fracture_name__ from a tackle that caught the planted foot in a game; __inj_ankle_fracture_course__
+__inj_ankle_fracture_name__ from another player landing on the ankle in a game; __inj_ankle_fracture_course__
+__inj_tibia_fracture_name__ from a tackle across the shin in a soccer game; __inj_tibia_fracture_course__
+__inj_tibia_fracture_name__ from a collision with another player's knee in a game; __inj_tibia_fracture_course__
+__inj_clavicle_fracture_name__ from a hard tackle in a game; __inj_clavicle_fracture_course__
+__inj_clavicle_fracture_name__ from landing on the shoulder after a collision in a game; __inj_clavicle_fracture_course__
+__inj_nasal_fracture_name__ from a head clash in a game; __inj_nasal_fracture_course__
+__inj_nasal_fracture_name__ from an elbow to the face in a game; __inj_nasal_fracture_course__
+__inj_ankle_sprain_name__ from landing on another player's foot in a game; __inj_ankle_sprain_course__
+__inj_ankle_sprain_name__ from twisting the ankle in a tackle in a game; __inj_ankle_sprain_course__
+__inj_shoulder_dislocation_name__ from a tackle with the arm raised and pulled back in a game; __inj_shoulder_dislocation_course__
+__inj_shoulder_dislocation_name__ from the arm being wrenched back in a collision in a game; __inj_shoulder_dislocation_course__
+__inj_eye_injury_patched_name__ from a clash of heads with another player in a soccer match; __inj_eye_injury_patched_course__
+__inj_eye_injury_patched_name__ from an elbow to the eye under the basket in a basketball game; __inj_eye_injury_patched_course__

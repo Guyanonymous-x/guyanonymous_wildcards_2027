@@ -1,0 +1,5 @@
+__graphic_embalm_egypt_l1_prompt__
+__graphic_embalm_egypt_l2_prompt__
+__graphic_embalm_egypt_l4_prompt__
+__graphic_embalm_egypt_l5_prompt__
+__graphic_embalm_egypt_l6_prompt__

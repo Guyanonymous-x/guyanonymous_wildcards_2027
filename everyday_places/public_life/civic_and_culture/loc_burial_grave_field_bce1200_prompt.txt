@@ -1,0 +1,1 @@
+The location is an urnfield in use about 1200 BCE. The layout is __loc_burial_grave_field_bce1200_layout__. The ground is __loc_burial_grave_field_bce1200_surface__. Details include __loc_burial_grave_field_bce1200_detail__. __loc_burial_grave_field_bce1200_activity__ __loc_burial_grave_field_bce1200_light__

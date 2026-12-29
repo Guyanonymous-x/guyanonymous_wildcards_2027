@@ -1,0 +1,1 @@
+The location is a new garden cemetery about 1850, __loc_burial_garden_cemetery_1850_layout__. The ground is __loc_burial_garden_cemetery_1850_surface__. Details include __loc_burial_garden_cemetery_1850_detail__. __loc_burial_garden_cemetery_1850_light__

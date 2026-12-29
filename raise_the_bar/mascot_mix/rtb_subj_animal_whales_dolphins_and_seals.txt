@@ -1,0 +1,31 @@
+an Amazon River Dolphin (Pink Dolphin)
+a Baleen Whale
+a Blue Whale
+a Bottlenose Dolphin
+a Bowhead Whale
+a Crabeater Seal
+a Dolphin
+a Dugong
+a Dusky Dolphin
+an Elephant Seal
+a False Killer Whale
+a Fin Whale
+a Fur Seal
+a Grey Seal
+a Harbor Porpoise
+a Harbor Seal
+a Harp Seal
+a Hawaiian Monk Seal
+a Hooded Seal
+a Humpback Whale
+a Killer Whale
+a Leopard Seal
+a Manatee
+a Minke Whale
+a Narwhal
+a Northern Fur Seal
+a Seal
+a Sei Whale
+a Sperm Whale
+a Vaquita
+a Walrus

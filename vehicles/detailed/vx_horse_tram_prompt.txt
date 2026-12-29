@@ -1,0 +1,1 @@
+A horse-drawn streetcar, which is a small rail car pulled along street tracks by horses. Its shape is __vx_horse_tram_form__, with __vx_horse_tram_feature__. The paintwork is __vpaint_prompt__. The location is __vx_horse_tram_setting__.

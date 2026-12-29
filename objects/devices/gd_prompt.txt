@@ -40,3 +40,4 @@ __gd_monitor_prompt__
 __gd_printer_prompt__
 __gd_router_prompt__
 __gd_mouse_prompt__
+__gd_tvconsole_prompt__

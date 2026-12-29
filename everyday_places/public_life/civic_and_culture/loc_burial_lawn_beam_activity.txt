@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, putting flowers in a holder on the beam, looking at the headstone.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, edging the grass along a beam with a spade, looking down at the edge.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, walking along a beam row reading the names, looking at each headstone in turn.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, kneeling on a folded coat in front of a headstone, looking at the photograph on it.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, setting a new headstone onto the beam with a stone fixer's lever, looking at the level on top of the stone.
+__m_create_random_man_short_20up__ The person wears a dark suit and a black tie under __occasion_funeral_mourning_layer_dressed__, standing at the end of a beam row, looking along the line of headstones.

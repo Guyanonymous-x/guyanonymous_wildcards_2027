@@ -1,0 +1,2 @@
+__graphic_inj_stab_wound_torso_time_untreated__
+__graphic_inj_stab_wound_torso_time_treated__

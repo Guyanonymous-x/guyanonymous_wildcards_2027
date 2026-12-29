@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a hiking jacket, cargo pants, hiking boots and a backpack, climbing the trail, looking up the slope.
+__f_create_random_woman_short_20up__ The person wears a fleece, hiking shorts, boots and a sun hat, resting on a rock, looking at a trail map.
+__m_create_random_man_short_20up__ The person wears a search-and-rescue team's red jacket, a helmet and boots, scanning with binoculars, looking down the slope.
+__f_create_random_woman_short_20up__ The person wears a park ranger's tan shirt, green trousers and boots, fixing a trail sign, looking at the sign.
+__m_create_random_man_short_20up__ The person wears a running vest, shorts and trail shoes, running down the trail, looking at the stones ahead.
+__f_create_random_woman_short_20up__ The person wears a rain jacket, hiking pants and boots, drinking from a water bottle, looking out over the valley.

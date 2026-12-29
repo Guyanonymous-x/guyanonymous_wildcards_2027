@@ -1,0 +1,12 @@
+an aeroplane
+a bicycle
+a boat
+a bus
+a car
+a cart
+a crane
+an excavator
+a motorbike
+a sled
+a tractor
+a train

@@ -1,0 +1,2 @@
+__inj_restraint_abrasion_wrists_course_untreated__
+__inj_restraint_abrasion_wrists_course_treated__

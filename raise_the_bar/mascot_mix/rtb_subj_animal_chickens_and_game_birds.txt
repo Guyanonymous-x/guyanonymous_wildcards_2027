@@ -1,0 +1,43 @@
+an Australorp Chicken
+an Ayam Cemani
+a Barnevelder
+a Blue Andalusian
+a Booted Bantam
+a Brahma Chicken
+a Buff Orpington Chicken
+a Campine Chicken
+a Chicken
+a Cochin Chicken
+a Dorking Chicken
+an Eastern Turkey (Wild Turkey)
+a Frizzle Chicken
+a Grouse
+a Guinea Fowl
+a Hamburg Chicken
+a Houdan Chicken
+a Japanese Bantam Chicken
+a Junglefowl
+a Leghorn Chicken
+a Marans Chicken
+a Modern Game Chicken
+a New Hampshire Red Chicken
+a Northern Bobwhite
+an Ocellated Turkey
+an Onagadori Chicken
+a Partridge
+a Peacock
+a Pheasant
+a Phoenix Chicken
+a Plymouth Rock Chicken
+a Polish Chicken
+a Prairie Chicken
+a Quail
+a Red Star Chicken
+a Redcap Chicken
+a Rhode Island Red Chicken
+a Rooster
+a Silkie Chicken
+a Sultan Chicken
+a Sussex Chicken
+a Turkey
+a Wyandotte Chicken

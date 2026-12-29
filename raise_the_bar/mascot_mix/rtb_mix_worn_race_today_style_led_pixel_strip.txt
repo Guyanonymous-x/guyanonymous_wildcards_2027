@@ -1,0 +1,4 @@
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_wholeskin_build__, with __rtb_style_led_pixel_strip_face__. Inside Tullo is Ikenna, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_headdress_build__. Wearing Tullo on the head is Ikenna, __rtb_masc_wearer_m__, with Ikenna's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_backpiece_build__. Carrying Tullo strapped to the back is Ikenna, __rtb_masc_wearer_m__, with Ikenna's own face showing.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_stilts_build__. Walking on stilts as Tullo is Ikenna, __rtb_masc_wearer_m__, with Ikenna's own face showing.

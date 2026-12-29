@@ -1,25 +1,27 @@
-Guyanonymous' Wildcards 2027: Everyday Places v5.0
+Guyanonymous' Wildcards 2027: Everyday Places v6.0
 ==================================================
 
-File: Guyanonymous_Wildcards_2027_Everyday_Places_v5.0.zip (version v5.0)
-An add-on. Needs: People v5.0, Clothing v5.0 and Helpers v5.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Everyday_Places_v6.0.zip (version v6.0)
+An add-on. Needs: People v6.0, Clothing v6.0 and Helpers v6.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: everyday places: homes, work, shops, food, public life, travel and the outdoors, with the venue families.
 
-41,549 lists in 27 folders. 1,881 of them end in _prompt: each of those builds a whole prompt.
+42,222 lists in 27 folders. 2,127 of them end in _prompt: each of those builds a whole prompt.
 
 Top folders (lists in each):
   food_drink_night (3,360)
   helpers (1,525)
-  homes (9,060)
-  outdoors_and_worlds (3,427)
-  pickers (13)
-  public_life (5,105)
+  homes (9,124)
+  outdoors_and_worlds (3,579)
+  pickers (22)
+  public_life (5,497)
   rich_and_poor (4,377)
-  shared_pieces (214)
+  shared_pieces (246)
   travel (6,355)
   venues (1,812)
-  work (6,301)
+  work (6,325)
+
+New in v6.0: the ordinary places where the dead are found, 30 places shown empty, each with its prompt, layout, surfaces, details, light and activity (673 lists in all); start with __loc_bodyplace_prompt__. Also new: burial sites shown bare, 27 kinds of site today and 22 past eras, each with its layout, surface, detail, light and activity, in public_life\civic_and_culture; start with __loc_burial_prompt__ or __loc_burial_era_prompt__.
 
 Good first ones:
   __bbq_prompt__
@@ -33,7 +35,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __bbq_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_everyday_places_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __bbq_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_everyday_places_v6.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

@@ -1,0 +1,1 @@
+The location is a road crash scene. The layout is __loc_bodyplace_road_crash_layout__. The road is __loc_bodyplace_road_crash_surface__. Details include __loc_bodyplace_road_crash_detail__. __loc_bodyplace_road_crash_activity__ __loc_bodyplace_road_crash_light__

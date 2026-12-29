@@ -1,0 +1,2 @@
+__graphic_inj_fragment_peppering_l3_wound__; __graphic_inj_fragment_peppering_hour1_treated__
+__inj_fragment_peppering_extent__; __graphic_inj_fragment_peppering_day1_treated__

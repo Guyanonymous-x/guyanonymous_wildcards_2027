@@ -1,0 +1,4 @@
+__inj_gunshot_wound_limb_name__ from a handgun fired from a few centimeters to about an arm's length away; __inj_gunshot_wound_limb_course_handgun_near__
+__inj_gunshot_wound_limb_name__ from a handgun bullet fired from a few centimeters to about an arm's length away; __inj_gunshot_wound_limb_course_handgun_near__
+__inj_gunshot_stippling_name__ from a handgun fired from a few centimeters to about an arm's length away; __inj_gunshot_stippling_course__
+__inj_gunshot_stippling_name__ from the powder grains of a handgun fired at intermediate range, from a few centimeters to about an arm's length away; __inj_gunshot_stippling_course__

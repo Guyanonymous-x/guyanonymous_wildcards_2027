@@ -1,0 +1,7 @@
+Pemberly is a mascot of __rtb_masc_today_character__, __rtb_style_cardboard_box_wholeskin_build__, with __rtb_style_cardboard_box_face__. Inside Pemberly is Tamsin, __rtb_masc_wearer_w__, hidden from view.
+Pemberly is a mascot of __rtb_masc_today_character__, __rtb_style_cardboard_box_bighead_build__, with __rtb_style_cardboard_box_face__. Inside Pemberly is Tamsin, __rtb_masc_wearer_w__, hidden from view.
+Pemberly is a mascot of __rtb_masc_today_animals__, __rtb_style_cardboard_box_helmet_build__. Wearing Pemberly is Tamsin, __rtb_masc_wearer_w__.
+Pemberly is a mascot of __rtb_masc_today_mounts__, __rtb_style_cardboard_box_riding_build__, with __rtb_style_cardboard_box_face__. Riding as Pemberly is Tamsin, __rtb_masc_wearer_w__, with Tamsin's own face showing.
+Pemberly is a mascot of __rtb_masc_today_character__, __rtb_style_painted_burlap_wholeskin_build__, with __rtb_style_painted_burlap_face__. Inside Pemberly is Tamsin, __rtb_masc_wearer_w__, hidden from view.
+Pemberly is a mascot of __rtb_masc_today_character__, __rtb_style_painted_burlap_bighead_build__, with __rtb_style_painted_burlap_face__. Inside Pemberly is Tamsin, __rtb_masc_wearer_w__, hidden from view.
+Pemberly is a mascot of __rtb_masc_today_animals__, __rtb_style_felt_fleece_wholeskin_build__, with __rtb_style_felt_fleece_face__. Inside Pemberly is Tamsin, __rtb_masc_wearer_w__, hidden from view.

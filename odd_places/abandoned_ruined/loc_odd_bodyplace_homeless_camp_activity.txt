@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a city outreach worker's blue jacket and a lanyard, handing out water bottles, looking at a tent flap.
+__m_create_random_man_short_20up__ The person wears a worn parka, jeans and work boots, cooking on the camp stove, looking at the pot.
+__f_create_random_woman_short_20up__ The person wears a street nurse's navy scrubs under a rain jacket, carrying a medical bag, looking along the row of tents.
+__m_create_random_man_short_20up__ The person wears a police officer's navy uniform, standing at the edge of the camp, looking at the tents.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, sitting on a bucket beside a tent, looking along the path.
+__m_create_random_man_short_20up__ The person wears a sanitation worker's high-visibility vest and gloves, filling a trash bag, looking at the litter.

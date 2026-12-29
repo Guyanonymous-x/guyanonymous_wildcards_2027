@@ -1,0 +1,1 @@
+The location is a cenotaph, a war memorial with no grave. The layout is __loc_burial_cenotaph_layout__. The ground is __loc_burial_cenotaph_surface__. Details include __loc_burial_cenotaph_detail__. __loc_burial_cenotaph_activity__ __loc_burial_cenotaph_light__

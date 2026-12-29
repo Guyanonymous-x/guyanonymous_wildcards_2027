@@ -1,0 +1,4 @@
+Eye-level view, a 50mm camera lens.
+Slightly low view, a 28mm camera lens.
+Slightly high view, a 35mm camera lens.
+Eye-level view from a few steps back, an 85mm camera lens.

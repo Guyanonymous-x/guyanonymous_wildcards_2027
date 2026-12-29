@@ -1,8 +1,8 @@
-Guyanonymous' Wildcards 2027: Wrestling v5.0
+Guyanonymous' Wildcards 2027: Wrestling v6.0
 ============================================
 
-File: Guyanonymous_Wildcards_2027_Wrestling_v5.0.zip (version v5.0)
-An add-on. Needs: People v5.0, Clothing v5.0 and Helpers v5.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Wrestling_v6.0.zip (version v6.0)
+An add-on. Needs: People v6.0, Clothing v6.0 and Helpers v6.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: wrestling of every kind, from ancient Egypt and Greece to today: professional wrestling in North America, Mexico and Japan, Olympic freestyle and Greco-Roman, sumo and other folk styles, old European Ringen and Lancashire catch, and mud and jello bouts. Every kind comes in its eras (by decade, century or period), with its own places, rings, light, crowds, referees and judges, and outfits for women, men and any gender. Before 1900 each era also has a picture in the art of its own time, such as a vase painting or a woodblock print.
 
@@ -23,7 +23,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __wrest_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_wrestling_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __wrest_prompt__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_wrestling_v6.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

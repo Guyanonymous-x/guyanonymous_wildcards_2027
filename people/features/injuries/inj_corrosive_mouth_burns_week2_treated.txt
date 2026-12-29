@@ -1,0 +1,3 @@
+__inj_corrosive_mouth_burns_week2_treated_lighter__
+__inj_corrosive_mouth_burns_week2_treated_medium__
+__inj_corrosive_mouth_burns_week2_treated_darker__

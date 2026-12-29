@@ -1,0 +1,4 @@
+Yuzuhime is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_wholeskin_build__, with __rtb_style_el_wire_face__. Inside Yuzuhime is Marcus, __rtb_masc_wearer_m__, hidden from view.
+Yuzuhime is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_headdress_build__. Wearing Yuzuhime on the head is Marcus, __rtb_masc_wearer_m__, with Marcus's own face showing.
+Yuzuhime is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_backpiece_build__. Carrying Yuzuhime strapped to the back is Marcus, __rtb_masc_wearer_m__, with Marcus's own face showing.
+Yuzuhime is a costume of __rtb_subj_any__, made as __rtb_style_el_wire_stilts_build__. Walking on stilts as Yuzuhime is Marcus, __rtb_masc_wearer_m__, with Marcus's own face showing.

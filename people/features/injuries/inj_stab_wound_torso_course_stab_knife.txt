@@ -1,0 +1,2 @@
+__inj_stab_wound_torso_course_stab_knife_untreated__
+__inj_stab_wound_torso_course_stab_knife_treated__

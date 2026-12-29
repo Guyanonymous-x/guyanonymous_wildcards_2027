@@ -1,0 +1,2 @@
+__inj_shotgun_pellet_wounds_name__ from birdshot at long range in a hunting accident; __inj_shotgun_pellet_wounds_course__
+__inj_shotgun_pellet_wounds_name__ from shotgun pellets at a distance; __inj_shotgun_pellet_wounds_course__

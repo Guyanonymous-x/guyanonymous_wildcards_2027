@@ -1,0 +1,14 @@
+__inj_forearm_fracture_name_fall_height__ from a fall from a roof onto the arm; __inj_forearm_fracture_course__
+__inj_forearm_fracture_name_fall_height__ from a fall from a balcony, landing on the arm; __inj_forearm_fracture_course__
+__inj_ankle_fracture_name__ from a fall from a wall, landing with the foot twisted; __inj_ankle_fracture_course__
+__inj_ankle_fracture_name__ from a fall from a low balcony, landing on a turned foot; __inj_ankle_fracture_course__
+__inj_heel_fracture_name__ from a fall from a roof, landing feet first; __inj_heel_fracture_course__
+__inj_heel_fracture_name__ from a fall from a balcony onto the feet; __inj_heel_fracture_course__
+__inj_tibia_fracture_name__ from a fall from a roof, the shin striking the edge of a step below; __inj_tibia_fracture_course__
+__inj_tibia_fracture_name__ from a fall from a high ledge, the shin striking a rock on landing; __inj_tibia_fracture_course__
+__inj_leg_fracture_external_fixator_name__ from a fall from a roof onto hard ground; __inj_leg_fracture_external_fixator_course__
+__inj_leg_fracture_external_fixator_name__ from a fall from scaffolding onto the legs; __inj_leg_fracture_external_fixator_course__
+__inj_pelvic_fracture_name__ from a fall from a roof onto hard ground; __inj_pelvic_fracture_course__
+__inj_pelvic_fracture_name__ from a fall from a balcony onto concrete; __inj_pelvic_fracture_course__
+__inj_spine_fracture_name_fall_height__ from a fall from a roof, landing on the feet and buttocks; __inj_spine_fracture_course__
+__inj_spine_fracture_name_fall_height__ from a fall from a cliff onto rocks; __inj_spine_fracture_course__

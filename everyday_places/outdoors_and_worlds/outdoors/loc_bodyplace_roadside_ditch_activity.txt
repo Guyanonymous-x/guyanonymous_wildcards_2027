@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a highway worker's orange vest and hard hat, cutting the ditch bank with a weed trimmer, looking down at the grass.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, walking along the road shoulder, looking down into the ditch.
+__m_create_random_man_short_20up__ The person wears a highway worker's orange vest and work gloves, picking litter out of the ditch with a grabber, looking at the litter.
+__f_create_random_woman_short_20up__ The person wears a running jacket and leggings, jogging along the shoulder, looking ahead along the road.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, standing beside a stopped car, looking down into the ditch.
+__f_create_random_woman_short_20up__ The person wears a sheriff's deputy's tan uniform shirt and dark trousers, walking the edge of the ditch, looking at the grass.

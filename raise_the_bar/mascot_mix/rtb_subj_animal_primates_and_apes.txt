@@ -1,0 +1,52 @@
+an Ape
+an Aye-aye
+a Baboon
+a Bonobo
+a Bornean Orangutan
+a Bush Baby
+a Capuchin
+a Chimpanzee
+a Cotton-top Tamarin
+a Crab-Eating Macaque
+a Cross River Gorilla
+a De Brazza's Monkey
+a Douc
+an Eastern Gorilla
+an Eastern Lowland Gorilla
+an Emperor Tamarin
+a Flying Lemur
+a Geoffroys Tamarin
+a Gibbon
+a Golden Lion Tamarin
+a Gorilla
+a Grey Mouse Lemur
+a Howler Monkey
+an Indri
+a Japanese Macaque
+a Lemur
+a Loris
+a Macaque
+a Mandrill
+a Marmoset
+a Monkey
+a Mountain Gorilla
+an Olive Baboon
+an Orangutan
+a Patas Monkey
+a Pied Tamarin
+a Proboscis Monkey
+a Pygmy Marmoset (Finger Monkey)
+a Red-handed Tamarin
+a Rhesus Macaque
+a Spider Monkey
+a Squirrel Monkey
+a Sumatran Orangutan
+a Tamarin
+a Tapanuli Orangutan
+a Tarsier
+a Uakari
+a Vervet Monkey
+a Western Gorilla
+a Western Lowland Gorilla
+a White-Faced Capuchin
+a Woolly Monkey

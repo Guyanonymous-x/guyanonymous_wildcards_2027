@@ -1,0 +1,5 @@
+__inj_fingertip_contusions_neck_name__ from manual strangulation in an assault; __inj_fingertip_contusions_neck_course__
+__inj_fingertip_contusions_neck_name__ from being strangled by hands in an assault; __inj_fingertip_contusions_neck_course__
+__inj_petechiae_face_name__ from manual strangulation in an assault; __inj_petechiae_face_course__
+__inj_petechiae_face_name__ from being strangled by hands in an assault; __inj_petechiae_face_course__
+__inj_petechiae_face_name__ from manual strangulation, survived; __inj_petechiae_face_course__

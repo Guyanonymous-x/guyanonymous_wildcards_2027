@@ -1,0 +1,2 @@
+__inj_radiation_dermatitis_name__ from a course of radiation therapy for cancer; __inj_radiation_dermatitis_course__
+__inj_radiation_dermatitis_name__ from daily radiation treatments for a tumor; __inj_radiation_dermatitis_course__

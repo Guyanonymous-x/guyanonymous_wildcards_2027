@@ -1,0 +1,4 @@
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_clay_bighead_build__, with __rtb_style_clay_face__. Inside Zibby is Marcus, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_clay_helmet_build__. Wearing Zibby is Marcus, __rtb_masc_wearer_m__.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_clay_headdress_build__. Wearing Zibby on the head is Marcus, __rtb_masc_wearer_m__, with Marcus's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_clay_onskin_build__. Dressed and painted as Zibby is Marcus, __rtb_masc_wearer_m__.

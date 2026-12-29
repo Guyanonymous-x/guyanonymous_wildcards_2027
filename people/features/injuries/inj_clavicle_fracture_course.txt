@@ -1,0 +1,2 @@
+__inj_clavicle_fracture_course_untreated__
+__inj_clavicle_fracture_course_treated__

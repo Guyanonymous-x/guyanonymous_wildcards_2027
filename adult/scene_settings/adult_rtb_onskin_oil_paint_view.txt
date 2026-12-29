@@ -1,0 +1,4 @@
+Eye-level view, a 50mm camera lens.
+Slightly low view, a 35mm camera lens.
+Slightly high view, a 24mm camera lens.
+Eye-level view from across the room, a 70mm camera lens.

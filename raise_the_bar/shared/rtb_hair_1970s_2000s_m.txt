@@ -1,0 +1,3 @@
+__culture_tr1980_hair_m__
+__culture_tr1990_hair_m__
+__culture_tr2000_hair_m__

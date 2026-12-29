@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, washing dishes at the sink, looking down at the suds.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, filling the kettle at the tap, looking at the water level.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, wiping down the counter, looking at the cloth.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, unpacking groceries onto the counter, looking into a paper bag.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, stirring a pot on the stove, looking into the pot.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, sweeping the floor with a broom, looking down at the dustpan.

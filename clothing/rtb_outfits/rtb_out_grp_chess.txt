@@ -1,0 +1,2 @@
+__rtb_out_grp_chess_white__
+__rtb_out_grp_chess_black__

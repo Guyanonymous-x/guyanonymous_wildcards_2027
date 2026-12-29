@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, climbing the rolling ladder with flowers, looking up at a high niche.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, steadying the ladder in the lane, looking up at the person on it.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, cleaning a marble niche front with a cloth, looking at the lettering.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, lighting a candle in a glass box on a niche, looking at the flame.
+__m_create_random_man_short_20up__ The person wears a dark suit and a black tie under __occasion_funeral_mourning_layer_dressed__, standing in the lane in front of a niche, looking up at the photograph.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, checking niche numbers in a ledger, looking along the row of fronts.

@@ -1,0 +1,72 @@
+an Agouti
+an Arctic Hare
+a Bamboo Rat
+a Beaver
+a Cactus Mouse
+a Cane Rat
+a Capybara
+a Chinchilla
+a Chipmunk
+a Deer Mouse
+a Diminutive Woodrat
+a Dormouse
+a Dutch Rabbit
+a Dwarf Hamster
+an Eastern Chipmunk
+an Eastern Cottontail
+an Eastern Gray Squirrel
+an Eastern Woodrat
+an English Angora Rabbit
+a Eurasian Beaver
+a Fancy Mouse
+a Florida Mouse
+a Flying Squirrel
+a Fox Squirrel
+a French Lop
+a Gerbil
+a Gopher
+a Grasshopper Mouse
+a Ground Squirrel
+a Groundhog (Woodchuck)
+a Hamster
+a Hare
+a Harlequin Rabbit
+an Indian Giant Squirrel
+an Indian Palm Squirrel
+a Jackrabbit
+a Japanese Squirrel
+a Jerboa
+a Kangaroo Mouse
+a Kangaroo Rat
+a Lemming
+a Marmot
+a Mini Lop
+a Mountain Beaver
+a Mouse
+a Mouse-Deer (Chevrotain)
+a Muskrat
+a Naked Mole Rat
+a Netherland Dwarf Rabbit
+a Norway Rat
+a Nutria
+an Olympic Marmot
+a Palm Rat
+a Patagonian Cavy
+a Patagonian Mara
+a Pika
+a Porcupine
+a Rabbit
+a Rat
+a Red Squirrel
+a Rex Rabbit
+Rodents
+a Snowshoe Hare
+a Spalax
+a Squirrel
+a Syrian Hamster
+a Teddy Bear Hamster
+a Uinta Ground Squirrel
+a Vole
+a Water Vole
+a Woodrat
+a Zokor

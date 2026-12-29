@@ -1,0 +1,265 @@
+an Aesculapian Snake
+an Agkistrodon Contortrix
+an Albino (Amelanistic) Corn Snake
+an Amazon Tree Boa
+an Amethystine Python (Scrub Python)
+an Anaconda
+an Antiguan Racer Snake
+an Arabian Cobra
+an Arafura File Snake
+an Arizona Black Rattlesnake
+an Arizona Coral Snake
+an Aruba Rattlesnake
+an Asian Vine Snake
+an Asp
+an Axanthic Ball Python
+a Baird's Rat Snake
+a Ball Python
+a Banana Ball Python
+a Banana Cinnamon Ball Python
+a Banded Krait
+a Banded Water Snake
+a Beauty rat snake
+a Bird Snake
+a Bismarck Ringed Python
+a Black Mamba
+a Black Pastel Ball Python
+a Black Rat Snake
+a Black-Tailed Rattlesnake
+a Black-headed python
+a Blind Snake
+a Blood Python
+a Blue Racer
+Boas
+a Boelen's python
+a Boiga
+a Bolivian Anaconda
+a Boomslang
+a Brahminy Blindsnake
+a Bredl's Python
+a Brown Snake
+a Brown Tree Snake
+a Brown Water Snake
+a Bullsnake
+a Burmese Python
+a Bush Viper
+a Bushmaster Snake
+a California Kingsnake
+a Cantil
+a Carpet Python
+a Carpet Viper
+a Cascabel
+a Cat Snake
+a Cat-Eyed Snake
+a Central Ranges Taipan
+a Checkered Garter Snake
+a Chicken Snake
+a Children's python
+a Chinese Cobra
+a Cinnamon Ball Python
+a Coachwhip Snake
+a Coastal Carpet Python
+a Coastal Taipan
+Cobras
+a Collett's Snake
+a Common European Adder
+a Congo Snake
+a Copperhead
+a Coral Snake
+a Corn Snake
+a Cottonmouth
+a Cow Reticulated Python
+a Cuban Boa
+a De Kay's Brown Snake
+a Death Adder
+a Desert Ghost Ball Python
+a Desert Kingsnake
+a Diamond Python
+a Dragon Snake (Javan Tubercle Snake, Javan Mudsnake)
+a Dumeril's Boa
+a Dwarf Boa
+an Eastern Brown Snake
+an Eastern Coral Snake
+an Eastern Diamondback Rattlesnake
+an Eastern Green Mamba
+an Eastern Hognose Snake
+an Eastern Indigo Snake
+an Eastern Racer
+an Eastern Rat Snake
+an Eastern Tiger Snake
+an Egyptian Cobra (Egyptian Asp)
+an Emerald Tree Boa
+an Enchi Ball Python
+an Equatorial Spitting Cobra
+an Eyelash Viper
+a False Cobra
+a False Water Cobra
+a False coral snake
+a Fer-de-lance Snake
+a Fierce Snake
+a Fire Ball Python
+a Firefly Ball Python
+a Flying Snake
+a Forest Cobra
+Fox Snakes
+a Freeway Ball Python
+a Gaboon Viper
+a Garter Snake
+a Golden Lancehead
+a Grass Snake
+a Great Plains Rat Snake
+a Green Anaconda
+a Green Mamba
+a Green Rat Snake
+a Green Snake
+a Green Tree Python
+a Ground Snake
+a Habu Snake
+a Harlequin Coral Snake
+a Hognose snake
+a Hook-Nosed Sea Snake
+a Horned Adder
+a Horned Viper
+an IMG Boa Constrictora
+an Indian Cobra
+an Indian python
+an Indigo Snake
+an Inland Taipan
+a Jamaican Boa
+a Japanese rat snake
+a Jungle Carpet Python
+a Keelback
+a Kenyan Sand Boa
+a Killer Clown Ball Python
+a King Cobra
+a King Rat Snake
+a King Snake
+a Kirtland's Snake
+a Krait
+a Lavender Albino Ball Python
+a Lemon Blast Ball Python
+a Lipstick Albino Boa
+a Madagascar Tree Boa
+a Malayan Krait
+a Mamba
+a Mamushi Snake
+a Mandarin Rat Snake
+a Mangrove Snake
+a Massasauga
+a Mexican Black Kingsnake
+a Midget Faded Rattlesnake
+a Milk Snake
+a Moccasin Snake
+a Mojave Ball Python
+a Mojave Rattlesnake
+a Mole Snake
+a Monocled Cobra
+a Moonglow Boa
+a Mozambique Spitting Cobra
+a Mud Snake
+a Mulga Snake
+a Mussurana Snake
+a Night Adder
+a Night Snake
+a Northern Water Snake
+a Nose-Horned Viper
+an Oenpelli python
+an Olive Sea Snake
+an Olive python
+an Orange Dream Ball Python
+an Ornate Black-Tailed Rattlesnake
+a Panda Pied Ball Python
+a Paradise Flying Snake
+a Parrot Snake
+a Peringuey's Adder
+a Philippine Cobra
+a Pied Ball Python
+a Pine Snake
+a Pipe Snake
+a Pit Viper
+a Plains Hognose Snake
+a Prairie Rattlesnake
+a Puff Adder
+a Pygmy Rattlesnake
+a Pygmy python
+a Python
+a Queen Snake
+a Racer Snake
+a Rainbow Boa
+Rat Snakes
+a Rattlesnake
+a Red Diamondback Rattlesnake
+a Red Racer Snake
+a Red Spitting Cobra
+a Red Tail Boa (common boa)
+a Red-Bellied Black Snake
+a Reticulated python
+a Rhino Viper
+a Rhombic Egg-Eater Snake
+a Ribbon Snake
+a Rim Rock Crowned Snake
+a Rinkhals Snake
+a Rock Python
+a Rosy Boa
+a Rough Earth Snake
+a Rough Green Snake
+a Rubber Boa
+a Russel's Viper
+a San Francisco Garter Snake
+a Sand Viper
+a Savu Python
+a Saw-scaled Viper
+a Scaleless Ball Python
+a Scarlet Kingsnake
+a Sea Snake
+a Sharp-Tailed Snake
+a Sidewinder
+a Smooth Earth Snake
+a Smooth Green Snake
+a Smooth Snake
+a Snake
+a Snouted Cobra
+a Southern Black Racer
+a Southern Hognose Snake
+a Southern Pacific Rattlesnake
+a Speckled Kingsnake
+a Spider Ball Python
+a Spider-Tailed Horned Viper
+a Spiny bush viper
+a Spitting Cobra
+a Spotted python
+a Stiletto Snake
+a Sunbeam Snake
+a Sunset Ball Python
+a Super Pastel Ball Python
+a Taipan
+a Tasmanian Tiger Snake
+a Tentacled Snake
+a Texas Blind Snake
+a Texas Coral Snake
+a Texas Garter Snake
+a Texas Indigo Snake
+a Texas Night Snake
+a Texas Rat Snake
+a Tiger Rattlesnake
+a Tiger snake
+a Timber Rattlesnake (Canebrake Rattlesnake)
+a Timor python
+a Tree Snake
+a Tree Viper (Bamboo Viper)
+a Twig Snake
+an Urutu Snake
+a Vine Snake
+a Viper
+a Viper Boa
+a Western Blind Snake
+a Western Diamondback Rattlesnake
+a Western Green Mamba
+a Western Hognose Snake
+a Western Rat Snake
+a Western Rattlesnake (Northern Pacific Rattlesnake)
+a Wolf Snake
+a Woma Python
+a Worm Snake
+a Zebra Snake
+a Zebra Spitting Cobra

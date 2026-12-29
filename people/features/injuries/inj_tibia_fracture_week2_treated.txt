@@ -1,0 +1,3 @@
+__inj_tibia_fracture_week2_treated_lighter__
+__inj_tibia_fracture_week2_treated_medium__
+__inj_tibia_fracture_week2_treated_darker__

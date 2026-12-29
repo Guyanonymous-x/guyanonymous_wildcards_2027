@@ -1,0 +1,7 @@
+__inj_contusion_body_name_chest_crush__ from being pinned under a heavy load; __inj_contusion_body_course__
+__inj_contusion_body_name_chest_crush__ from being trapped against a wall by a vehicle; __inj_contusion_body_course__
+__inj_petechiae_face_name__ from being pinned under a heavy load across the chest; __inj_petechiae_face_course__
+__inj_petechiae_face_name__ from traumatic asphyxia, the chest pinned under a fallen vehicle; __inj_petechiae_face_course__
+__inj_petechiae_face_name__ from traumatic asphyxia, the chest pinned under a collapsed wall; __inj_petechiae_face_course__
+__inj_rib_fracture_name__ from being pinned by the chest under a collapsed wall until freed; __inj_rib_fracture_course__
+__inj_rib_fracture_name__ from being pinned against a wall by a reversing truck; __inj_rib_fracture_course__

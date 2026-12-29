@@ -1,0 +1,86 @@
+an African Jacana
+an Albatross
+an Anhinga
+an Avocet
+a Belted Kingfisher
+a Black-Bellied Whistling Duck
+a Booby
+a Bronze-winged Jacana
+a Canvasback
+Chinese Geese
+a Clark's Grebe
+a Comb-crested Jacana
+a Common Goldeneye
+a Common Loon
+a Cormorant
+a Crane
+a Diving Duck
+a Duck
+an Eared Grebe
+an Egret
+an Egyptian Goose
+an Eider
+an Elegant Tern
+an Emperor Goose
+a Flamingo
+a Frigatebird
+a Fulvous Whistling Duck
+a Gadwall
+a Goose
+a Great Blue Heron
+a Great Egret
+a Grebe
+a Green Heron
+a Grey Heron
+a Hawaiian Goose (Nene)
+a Heron
+a Herring Gull
+a Horned Grebe
+an Ibis
+a Jabiru
+a Jacana
+a Kagu
+a Killdeer
+a King Eider
+a Kingfisher
+a Kori Bustard
+a Lesser Jacana
+a Lesser Scaup
+a Madagascar Jacana
+a Mallard
+a Marabou Stork
+a Merganser
+a Moorhen
+a Muscovy Duck
+a Night Heron
+a Northern Jacana
+a Northern Pintail
+a Northern Screamer
+an Oriental Dwarf Kingfisher
+a Pelican
+a Pheasant-tailed Jacana
+a Pied-Billed Grebe
+a Puffin
+a Purple Gallinule
+a Ring-billed Gull
+a Ringed Kingfisher
+a Roseate Spoonbill
+a Ruddy Duck
+a Ruddy Turnstone
+a Sandhill Crane
+a Sandpiper
+a Sarus Crane
+a Seagull
+a Shoebill Stork
+a Skua
+a Snow Goose
+a Stork
+a Swan
+a Tropicbird
+a Tundra Swan
+an Upland Sandpiper
+a Wandering Albatross
+a Wattled Jacana
+a Whimbrel
+a Whooping Crane
+a Wood Duck

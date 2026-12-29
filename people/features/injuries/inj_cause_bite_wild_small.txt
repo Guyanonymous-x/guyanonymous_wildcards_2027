@@ -1,0 +1,2 @@
+__inj_bite_wound_small_animal_name__ from a raccoon bite; __inj_bite_wound_small_animal_course__
+__inj_bite_wound_small_animal_name__ from a fox bite; __inj_bite_wound_small_animal_course__

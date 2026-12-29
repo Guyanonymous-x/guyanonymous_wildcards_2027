@@ -1,0 +1,6 @@
+a Cassowary
+an Emu
+a Kiwi
+an Ostrich
+a Rhea
+a Kakapo

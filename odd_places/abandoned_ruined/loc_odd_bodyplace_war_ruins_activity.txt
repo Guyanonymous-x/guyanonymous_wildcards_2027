@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a mine clearance worker's armored vest and a visor, sweeping a detector over the rubble, looking at the ground.
+__f_create_random_woman_short_20up__ The person wears a war crimes investigator's vest and a helmet, measuring the crater with a tape, looking at the tape.
+__m_create_random_man_short_20up__ The person wears a winter coat, a knitted hat and boots, picking a way through the rubble with a bag, looking at the ruined buildings.
+__f_create_random_woman_short_20up__ The person wears an aid worker's white vest and a helmet, handing out boxes, looking at a list.
+__m_create_random_man_short_20up__ The person wears a rescue worker's helmet and dusty coveralls, digging with a shovel, looking at the rubble.
+__f_create_random_woman_short_20up__ The person wears a heavy coat and boots, standing in the rubble, looking up at the broken walls.

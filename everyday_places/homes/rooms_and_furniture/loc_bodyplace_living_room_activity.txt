@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, sitting on the sofa with a newspaper, looking at the open page.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, watering the plants on the windowsill, looking at the leaves.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, plumping the cushions on the sofa, looking down at the cushions.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, reading a paperback on the sofa with feet tucked up, looking at the page.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, switching on a lamp, looking at the switch.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, folding a throw blanket, looking at the folded corner.

@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a high-visibility vest over a gray T-shirt, work trousers and steel-toe boots, driving a forklift down the aisle, looking ahead along the aisle.
+__f_create_random_woman_short_20up__ The person wears a high-visibility vest over a navy hoodie, work trousers and steel-toe boots, scanning a box with a handheld scanner, looking at the scanner screen.
+__m_create_random_man_short_20up__ The person wears a security guard's navy uniform shirt and black trousers, walking the aisle with a flashlight, looking along the shelves.
+__f_create_random_woman_short_20up__ The person wears a gray work jacket, cargo pants and work boots, pushing a pallet jack, looking ahead down the aisle.
+__m_create_random_man_short_20up__ The person wears a high-visibility vest over a flannel shirt, jeans and work boots, sweeping the floor with a wide push broom, looking down at the broom.
+__f_create_random_woman_short_20up__ The person wears a security guard's navy uniform shirt and black trousers, checking the padlock on a door, looking at the lock.

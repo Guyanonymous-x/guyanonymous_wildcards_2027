@@ -1,0 +1,1 @@
+__graphic_inj_view_l2__ __inj_radiation_dermatitis_name__, __graphic_inj_radiation_dermatitis_intent_accident__; __inj_radiation_dermatitis_course__

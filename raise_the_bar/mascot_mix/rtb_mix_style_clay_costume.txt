@@ -1,0 +1,4 @@
+a costume of __rtb_subj_any__, made as __rtb_style_clay_bighead_build__, with __rtb_style_clay_face__
+a costume of __rtb_subj_any__, made as __rtb_style_clay_helmet_build__
+a costume of __rtb_subj_any__, made as __rtb_style_clay_headdress_build__
+a costume of __rtb_subj_any__, made as __rtb_style_clay_onskin_build__

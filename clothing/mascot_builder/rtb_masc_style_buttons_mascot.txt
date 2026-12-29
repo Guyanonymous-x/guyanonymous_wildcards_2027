@@ -1,0 +1,3 @@
+a mascot of __rtb_masc_1800s_britain_buttoned__, __rtb_style_buttons_wholeskin_build__, with __rtb_style_buttons_face__
+a mascot of __rtb_masc_1900_1945_buttoned__, __rtb_style_buttons_wholeskin_build__, with __rtb_style_buttons_face__
+a mascot of __rtb_masc_today_buttoned__, __rtb_style_buttons_wholeskin_build__, with __rtb_style_buttons_face__

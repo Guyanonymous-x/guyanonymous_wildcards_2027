@@ -1,0 +1,172 @@
+an Albertonectes
+an Allosaurus
+an Amargasaurus
+an Amphicoelias Fragillimus
+an Andrewsarchus
+an Anomalocaris
+an Anteosaurus
+an Arambourgiania
+an Archaeoindris
+an Archaeopteryx
+an Archaeotherium
+an Arctodus
+an Arctotherium
+an Argentavis Magnificens
+an Argentinosaurus
+an Arsinoitherium
+an Arthropleura
+an Aurochs
+a Barinasuchus
+a Barosaurus
+a Barylambda
+a Basilosaurus
+a Brachiosaurus
+a Brontosaurus
+a Carolina Parakeet
+a Cephalaspis
+a Ceratopsian
+a Ceratosaurus
+a Cervalces latifrons (Broad-Fronted Moose)
+a Chilesaurus
+a Compsognathus
+a Coryphodon
+a Crocodylomorph
+a Cryolophosaurus
+a Daeodon
+a Deinocheirus
+a Deinosuchus
+a Desmostylus
+a Dickinsonia
+a Dilophosaurus
+a Dimetrodon
+a Dinocrocuta
+a Dinofelis
+a Dinopithecus
+a Dinosaur Shrimp
+Dinosaurs
+a Diplodocus
+a Diprotodon
+a Dodo
+a Doedicurus
+a Dreadnoughtus
+a Dunkleosteus
+an Elasmosaurus
+an Elasmotherium
+an Elephant Bird
+an Embolotherium
+an Epicyon haydeni
+an Epidexipteryx
+an Equus giganteus
+an Eryops
+a Euoplocephalus
+a Eurypterus
+a Gastornis
+a Giant Beaver
+a Gigantopithecus
+a Glechon
+a Gomphotherium
+a Gorgosaurus
+a Haikouichthys
+a Hainosaurus
+a Hallucigenia
+a Hatzegopteryx
+a Helicoprion
+a Herrerasaurus
+a Hovasaurus
+a Hyaenodon
+an Icadyptes
+an Ichthyosaurus
+an Ichthyostega
+an Iguanodon
+an Irish Elk
+a Josephoartigasia monesi
+a Leedsichthys
+a Liopleurodon
+a Livyatan
+a Lystrosaurus
+a Machaeroides
+a Macrauchenia
+a Magyarosaurus
+a Maiasaura
+a Masiakasaurus
+a Megalania
+a Megalochelys
+a Megalodon
+a Meganeura
+a Megatherium
+a Meiolania
+a Microraptor
+a Mosasaurus
+a Muttaburrasaurus
+a Nuralagus
+an Opabinia
+an Ornithocheirus
+an Ornithomimus
+an Oviraptor
+a Pachycephalosaurus
+a Palaeoloxodon namadicus
+a Palaeophis
+a Paleoparadoxia
+a Panthera atrox (American Lion)
+a Parasaurolophus
+a Patagotitan
+a Pelagornis
+a Pelagornithidae
+Pelycosaurs
+a Phorusrhacos
+Phytosaurs
+a Platybelodon
+a Plesiosaur
+a Pliosaur
+a Polacanthus
+a Procoptodon
+a Psittacosaurus
+a Pteranodon
+a Pterodactyl
+a Puertasaurus
+a Purussaurus
+a Quagga
+a Quetzalcoatlus northropi
+a Repenomamus
+a Rhamphosuchus
+a Sarcosuchus
+a Sarkastodon
+a Sauropoda
+a Scutosaurus
+a Seymouria
+a Shantungosaurus
+a Shastasaurus
+a Simbakubwa
+a Sinosauropteryx
+a Sivatherium
+a Smilosuchus
+a Spinosaurus
+a Steller's Sea Cow
+a Stupendemys
+a Styracosaurus
+a Suchomimus
+a Supersaurus
+a Tarbosaurus
+a Terror Bird
+a Thalassomedon
+a Thanatosdrakon
+a Therizinosaurus
+a Theropod
+a Thylacoleo
+a Thylacoleo carnifex
+a Thylacosmilus
+a Tiktaalik
+a Titanoboa
+a Titanosaur
+a Toxodon
+a Troodon
+a Tully Monster
+a Tusoteuthis
+a Tylosaurus
+a Tyrannosaurus Rex
+a Uintatherium
+a Vegavis
+a Velociraptor
+a Waimanu
+a Wiwaxia
+a Woolly Mammoth

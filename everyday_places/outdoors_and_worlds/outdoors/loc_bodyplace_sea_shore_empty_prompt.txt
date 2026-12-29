@@ -1,0 +1,1 @@
+The location is a seashore at low tide, __loc_bodyplace_sea_shore_layout__. The beach is __loc_bodyplace_sea_shore_surface__. Details include __loc_bodyplace_sea_shore_detail__. __loc_bodyplace_sea_shore_light__

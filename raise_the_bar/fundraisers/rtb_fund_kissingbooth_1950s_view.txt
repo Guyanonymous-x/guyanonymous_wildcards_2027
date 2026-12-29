@@ -1,0 +1,2 @@
+Eye-level view from a box camera held at the chest, a 105mm lens.
+Waist-level view from a twin-lens reflex camera, an 80mm lens.

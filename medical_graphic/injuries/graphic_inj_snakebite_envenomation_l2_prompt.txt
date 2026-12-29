@@ -1,0 +1,1 @@
+__graphic_inj_view_l2__ __inj_snakebite_envenomation_name__, __graphic_inj_snakebite_envenomation_intent_accident__; __inj_snakebite_envenomation_course__

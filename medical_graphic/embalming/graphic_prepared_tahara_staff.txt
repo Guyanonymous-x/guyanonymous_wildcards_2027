@@ -1,0 +1,4 @@
+__m_create_random_man_short_20up__ The person is a member of the burial society in __wear_deathcare_chevra_kadisha_member__, reading a prayer from a small book.
+__f_create_random_woman_short_20up__ The person is a member of the burial society in __wear_deathcare_chevra_kadisha_member_women__, filling a bucket at the sink.
+__f_create_random_woman_short_20up__ The person is a member of the burial society in __wear_deathcare_chevra_kadisha_member_women__, unfolding a linen shroud.
+__m_create_random_man_short_20up__ The person is a member of the burial society in __wear_deathcare_chevra_kadisha_member__, washing the hands at the basin by the door.

@@ -1,0 +1,2 @@
+__inj_lichtenberg_figure_hour1_treated__
+__inj_lichtenberg_figure_day1_treated__

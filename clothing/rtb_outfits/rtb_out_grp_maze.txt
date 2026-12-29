@@ -1,0 +1,2 @@
+__rtb_out_grp_maze_ghost__
+__rtb_out_grp_maze_eater__

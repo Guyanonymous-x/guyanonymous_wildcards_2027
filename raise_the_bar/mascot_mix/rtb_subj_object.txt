@@ -1,0 +1,117 @@
+a can
+a ticket
+a locker
+signage reading "__text_sign_english__" __text_look_print__
+a napkin
+a chart
+a newspaper with the masthead "__name_newspaper__" and the headline "__text_headline__" __text_look_headline__, the rest of the front page plain
+a trolley
+a radiator
+a logbook
+a fridge
+a jar
+a photograph
+a cooler
+a tank
+a menu reading "__text_price_line__" __text_look_print__
+a channel
+a tub
+a microphone
+a fireplace
+a cctv
+a receipt reading "__text_receipt__" __text_look_receipt__
+fencing
+a tissue
+a sack
+a pole
+a barrier
+a column
+a clipboard
+a charger
+a planter
+a generator
+a flyer reading "__text_flyer__" __text_look_print__, the rest of the sheet plain
+a sticker
+litter
+a hatch
+a handrail
+a noticeboard with a sheet reading "__text_bulletin__" __text_look_paper_notice__, __text_rest_plain__
+a shed
+a vent
+a packet
+a hanger
+a pallet
+a flashlight
+an offering
+netting
+a bracket
+a reader
+luggage
+a drape
+an outlet
+a freezer
+a kiosk
+a lectern
+an intercom
+pipework
+a toiletry
+a brochure headed "__name_town__" __text_look_print__
+a notepad
+a projector
+a printer
+a ramp
+a wristband
+an extractor
+an ashtray
+a cupboard
+a mug
+a flask
+a stove
+a curtain
+a key
+a pen
+a dispenser
+a jug
+a pump
+a piano
+a hose
+a padlock
+a handset
+a couch
+a tarpaulin
+a whiteboard
+a meter
+soap
+a dish
+a broom
+an urn
+a trough
+a dehumidifier
+a hairbrush
+a rucksack
+a shovel
+a mop
+a hairgrip
+an extinguisher
+a detector
+a barrel
+a bollard
+a shutter
+a hairband
+a comb
+a boiler
+headphones
+a parcel
+a brazier
+a pillow
+a decanter
+a sandwich
+a timer
+a scuttle
+a straw
+a tent
+an alarm
+a controller
+a carrier
+a trap
+a coil

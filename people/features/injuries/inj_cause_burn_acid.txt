@@ -1,0 +1,4 @@
+__inj_full_thickness_burn_grafted_name__ from a splash of strong sulfuric acid left on the skin; __inj_full_thickness_burn_grafted_course__
+__inj_full_thickness_burn_grafted_name__ from concentrated acid soaked through clothing in a factory spill; __inj_full_thickness_burn_grafted_course__
+__inj_chemical_burn_acid_name__ from a splash of battery acid; __inj_chemical_burn_acid_course__
+__inj_chemical_burn_acid_name__ from acid thrown in an attack; __inj_chemical_burn_acid_course__

@@ -1,0 +1,8 @@
+__inj_leg_fracture_external_fixator_name__ from an ATV rolling over onto the leg; __inj_leg_fracture_external_fixator_course__
+__inj_leg_fracture_external_fixator_name__ from being pinned under an overturned ATV on a slope; __inj_leg_fracture_external_fixator_course__
+__inj_pelvic_fracture_name__ from an all-terrain vehicle rolling over onto the rider; __inj_pelvic_fracture_course__
+__inj_pelvic_fracture_name__ from being pinned at the hips under an all-terrain vehicle that rolled over; __inj_pelvic_fracture_course__
+__inj_spine_fracture_name__ from an all-terrain vehicle rolling over and landing on the rider; __inj_spine_fracture_course__
+__inj_spine_fracture_name__ from being thrown from an ATV as it rolled over on a slope; __inj_spine_fracture_course__
+__inj_crush_injury_leg_fasciotomy_name__ from an ATV rolling over onto the leg; __inj_crush_injury_leg_fasciotomy_course__
+__inj_crush_injury_leg_fasciotomy_name__ from being pinned under an overturned ATV on a slope; __inj_crush_injury_leg_fasciotomy_course__

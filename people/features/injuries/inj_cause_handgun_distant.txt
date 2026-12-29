@@ -1,0 +1,4 @@
+__inj_gunshot_wound_limb_name__ from a handgun bullet at a distance; __inj_gunshot_wound_limb_course__
+__inj_gunshot_wound_limb_name__ from a stray handgun bullet; __inj_gunshot_wound_limb_course__
+__inj_laparotomy_scar_name__ for a handgun bullet wound to the belly; __inj_laparotomy_scar_course__
+__inj_laparotomy_scar_name__ for blood in the belly from a handgun bullet; __inj_laparotomy_scar_course__

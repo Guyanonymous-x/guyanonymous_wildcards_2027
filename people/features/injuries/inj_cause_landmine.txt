@@ -1,0 +1,4 @@
+__inj_leg_amputation_name__ from stepping on a buried landmine on a farm track; __inj_leg_amputation_course_landmine__
+__inj_leg_amputation_name__ from a landmine set off while crossing a field; __inj_leg_amputation_course_landmine__
+__inj_fragment_peppering_name_landmine__ from a landmine blast a few steps away; __inj_fragment_peppering_course__
+__inj_fragment_peppering_name_landmine__ from the fragments of a landmine on a path nearby; __inj_fragment_peppering_course__

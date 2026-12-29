@@ -1,0 +1,2 @@
+__inj_airbag_abrasion_time_untreated__
+__inj_airbag_abrasion_time_treated__

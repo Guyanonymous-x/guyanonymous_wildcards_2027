@@ -1,0 +1,4 @@
+__m_create_random_man_short_20up__ The person is a washer of the dead in __wear_deathcare_ghusl_washer__, pouring water from a jug.
+__f_create_random_woman_short_20up__ The person is a washer of the dead in __wear_deathcare_ghusl_washer_women__, cutting white cotton cloth to length.
+__f_create_random_woman_short_20up__ The person is a washer of the dead in __wear_deathcare_ghusl_washer_women__, pulling on washing mitts.
+__m_create_random_man_short_20up__ The person is a washer of the dead in __wear_deathcare_ghusl_washer__, folding towels on a shelf.

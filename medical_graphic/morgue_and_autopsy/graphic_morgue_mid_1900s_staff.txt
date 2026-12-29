@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person is a pathologist in __wear_deathcare_forensic_pathologist_1946_1980_women__, holding the microphone of the dictation recorder.
+__m_create_random_man_short_20up__ The person is a pathologist in __wear_deathcare_forensic_pathologist_1946_1980__, sharpening a long knife on a steel at the counter.
+__f_create_random_woman_short_20up__ The person is a morgue attendant in __wear_deathcare_morgue_attendant_1946_1980_women__, pulling out a steel drawer by its handle.
+__m_create_random_man_short_20up__ The person is an autopsy technician in __wear_deathcare_autopsy_technician_1946_1980__, plugging in the electric bone saw.
+__m_create_random_man_short_20up__ The person is a police photographer in __wear_deathcare_police_photographer_1946_1980__, loading film into a 35 mm camera.
+__f_create_random_woman_short_20up__ The person is a medical examiner's investigator in __wear_deathcare_death_investigator_1946_1980_women__, reading a case file at the desk.

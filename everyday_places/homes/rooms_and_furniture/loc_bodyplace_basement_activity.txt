@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, carrying a cardboard box down the stairs, looking at the bottom step.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, sorting a plastic storage bin, looking at the label on the lid.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, sweeping the concrete with a push broom, looking down at the floor.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, hanging wet laundry on a line, looking at the clothespins.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, changing the bulb in the ceiling, looking up at the fitting.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, kneeling beside a cardboard box of old papers, looking at a folder.

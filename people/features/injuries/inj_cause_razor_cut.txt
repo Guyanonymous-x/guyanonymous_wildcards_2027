@@ -1,0 +1,4 @@
+__inj_incised_wound_face_name__ from a razor blade in an assault; __inj_incised_wound_face_course__
+__inj_incised_wound_face_name__ from the edge of a razor blade in a fight; __inj_incised_wound_face_course__
+__inj_incised_wound_forearm_name__ from a razor blade in an assault; __inj_incised_wound_forearm_course__
+__inj_incised_wound_forearm_name__ from a slip of a utility razor blade while cutting carpet; __inj_incised_wound_forearm_course__

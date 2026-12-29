@@ -1,0 +1,2 @@
+__graphic_inj_stab_wound_torso_l4_wound__; __graphic_inj_stab_wound_torso_hour1_treated__
+__inj_stab_wound_torso_extent__; __graphic_inj_stab_wound_torso_day1_treated__

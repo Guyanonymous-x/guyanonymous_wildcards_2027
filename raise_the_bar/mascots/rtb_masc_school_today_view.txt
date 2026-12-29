@@ -1,0 +1,2 @@
+Eye-level view from the bricks, a camera with a 35mm lens.
+Low view from the bricks, a camera with a 24mm wide-angle lens tilted upward.

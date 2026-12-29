@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person is a morgue keeper in __wear_deathcare_morgue_attendant_1800s__, keeping the crowd moving past the glass.
+__m_create_random_man_short_20up__ The person is a morgue attendant in __wear_deathcare_morgue_attendant_1800s__, hanging a set of clothes on the pegs above a slab.
+__m_create_random_man_short_20up__ The person is a police photographer in __wear_deathcare_police_photographer_1800s__, focusing a plate camera on a slab from the back of the glass.
+__m_create_random_man_short_20up__ The person is a registry clerk in __wear_deathcare_morgue_attendant_1800s__, writing a new entry in the black register at the counter.
+__m_create_random_man_short_20up__ The person is a morgue attendant in __wear_deathcare_morgue_attendant_1800s__, opening the water tap above a marble slab.
+__m_create_random_man_short_20up__ The person is a police doctor in __wear_deathcare_forensic_pathologist_1800s__, waiting by the marble table in the back room.

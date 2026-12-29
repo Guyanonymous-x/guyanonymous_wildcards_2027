@@ -1,0 +1,1 @@
+The location is a doorway on a city street, __loc_bodyplace_doorway_layout__. The ground is __loc_bodyplace_doorway_surface__. Details include __loc_bodyplace_doorway_detail__. __loc_bodyplace_doorway_light__

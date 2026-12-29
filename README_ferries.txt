@@ -1,8 +1,8 @@
-Guyanonymous' Wildcards 2027: Ferries v5.0
+Guyanonymous' Wildcards 2027: Ferries v6.0
 ==========================================
 
-File: Guyanonymous_Wildcards_2027_Ferries_v5.0.zip (version v5.0)
-An add-on. Needs: People v5.0, Clothing v5.0 and Helpers v5.0 (the core), installed in the same wildcards folder. It needs no other add-on.
+File: Guyanonymous_Wildcards_2027_Ferries_v6.0.zip (version v6.0)
+An add-on. Needs: People v6.0, Clothing v6.0 and Helpers v6.0 (the core), installed in the same wildcards folder. It needs no other add-on.
 
 What it holds: getting from island to island on the British Columbia coast, era by era: canoes, steamers, the old steamship lines, the first car ferries, BC Ferries from 1960 to today, and floatplanes, helicopters, hovercraft and water taxis. It also has the docks, wharves and terminals where people board, the crews and passengers of each era, and dated scenes of what each era was known for.
 
@@ -29,7 +29,7 @@ Good first ones:
 
 How to use a name
 -----------------
-Type a list's name between double underscores in your prompt, for example __ferries_pick_people__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_ferries_v5.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
+Type a list's name between double underscores in your prompt, for example __ferries_pick_people__. Each time a picture is made, one line of the list is picked at random, and any names inside that line are filled in too. The catalog_ferries_v6.0.pdf in this zip lists every folder and every list name of this module; names in bold end in _prompt and are good places to start. The full guide is README_Guyanonymous_Wildcards_2027.txt (in the People zip and the release folder).
 
 Install
 -------

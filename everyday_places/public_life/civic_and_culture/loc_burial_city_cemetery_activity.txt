@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, watering the flowers on a grave from a watering can, looking down at the flowers.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, walking down a row reading the headstones, looking for a name.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, trimming grass around a headstone with a string trimmer, looking at the base of the stone.
+__m_create_random_man_short_20up__ The person wears a dark suit and a black tie under __occasion_funeral_mourning_layer_dressed__, standing in front of a headstone with hands clasped, looking at the name.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, showing a visitor the way on a printed map, looking at the map.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, placing a small stone lantern on a grave, looking down at the lantern.

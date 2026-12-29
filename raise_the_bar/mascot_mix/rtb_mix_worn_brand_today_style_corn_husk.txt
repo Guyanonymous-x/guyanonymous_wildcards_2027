@@ -1,0 +1,3 @@
+Dorrit is a costume of __rtb_subj_any__, made as __rtb_style_corn_husk_cape_build__. Wearing Dorrit over the shoulders is Curtis, __rtb_masc_wearer_m__, with Curtis's own face showing.
+Dorrit is a costume of __rtb_subj_any__, made as __rtb_style_corn_husk_headdress_build__. Wearing Dorrit on the head is Curtis, __rtb_masc_wearer_m__, with Curtis's own face showing.
+Dorrit is a costume of __rtb_subj_any__, made as __rtb_style_corn_husk_wholeskin_build__, with __rtb_style_corn_husk_face__. Inside Dorrit is Curtis, __rtb_masc_wearer_m__, hidden from view.

@@ -1,0 +1,2 @@
+with its clock display showing "12:00" in glowing digits
+with its display showing "PLAY" in glowing letters

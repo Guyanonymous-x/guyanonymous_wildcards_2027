@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, painting a plain wooden cross white, looking at the brush.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, comparing a list of case numbers with the markers, looking down at a marker.
+__f_create_random_woman_short_20up__ The person wears a chaplain's dark coat and clerical collar, praying at a row of crosses, looking down at the markers.
+__m_create_random_man_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, photographing each marker for an identification project, looking at the screen.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, placing a candle at the wall of numbers, looking at the flame.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, clearing weeds around the markers, looking at the ground.

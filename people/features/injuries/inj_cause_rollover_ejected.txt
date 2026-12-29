@@ -1,0 +1,10 @@
+__inj_contusion_body_name__ from being thrown from a vehicle as it rolled; __inj_contusion_body_course__
+__inj_contusion_body_name__ from a vehicle rollover; __inj_contusion_body_course__
+__inj_road_rash_name__ from being thrown from a rolling car into a slide along the road; __inj_road_rash_course__
+__inj_road_rash_name__ from being thrown out in a rollover, skidding across the pavement; __inj_road_rash_course__
+__inj_leg_fracture_external_fixator_name__ from being thrown out of a vehicle as it rolled over; __inj_leg_fracture_external_fixator_course__
+__inj_leg_fracture_external_fixator_name__ from ejection from a rolling pickup truck; __inj_leg_fracture_external_fixator_course__
+__inj_pelvic_fracture_name__ from being thrown from a car as it rolled over; __inj_pelvic_fracture_course__
+__inj_pelvic_fracture_name__ from being thrown out of a rolling pickup truck onto the road; __inj_pelvic_fracture_course__
+__inj_spine_fracture_name__ from being thrown from a car as it rolled over; __inj_spine_fracture_course__
+__inj_spine_fracture_name__ from being thrown out of a rolling pickup truck onto the road; __inj_spine_fracture_course__

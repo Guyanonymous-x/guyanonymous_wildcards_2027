@@ -1,0 +1,3 @@
+from a road crash while riding, an accident
+from a collision with a truck while riding on the road, an accident
+from a crash into a car door opened in the path of the ride, an accident

@@ -1,0 +1,1 @@
+__graphic_inj_view_l2__ __inj_heat_stroke_cooling_name__, __graphic_inj_heat_stroke_cooling_intent_accident__; __inj_heat_stroke_cooling_course__

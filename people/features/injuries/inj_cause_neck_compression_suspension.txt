@@ -1,0 +1,4 @@
+__inj_petechiae_face_name__ from compression of the neck, survived; __inj_petechiae_face_course__
+__inj_petechiae_face_name__ from pressure on the neck, rescued in time; __inj_petechiae_face_course__
+__inj_ligature_mark_slanted_name__ from compression of the neck with the band pulled upward, survived; __inj_ligature_mark_slanted_course__
+__inj_ligature_mark_slanted_name__ from upward compression of the neck under the jaw, rescued in time; __inj_ligature_mark_slanted_course__

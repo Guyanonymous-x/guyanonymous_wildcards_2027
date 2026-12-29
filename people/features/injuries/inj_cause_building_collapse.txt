@@ -1,0 +1,12 @@
+__inj_contusion_body_name__ from falling rubble in a building collapse; __inj_contusion_body_course__
+__inj_contusion_body_name__ from being pinned under debris in a building collapse; __inj_contusion_body_course__
+__inj_leg_amputation_name__ from a leg pinned under a fallen concrete beam in an earthquake; __inj_leg_amputation_course__
+__inj_leg_amputation_name__ from a leg crushed beyond repair under a collapsed building; __inj_leg_amputation_course__
+__inj_leg_fracture_external_fixator_name__ from being pinned under a fallen beam in a collapsed building; __inj_leg_fracture_external_fixator_course__
+__inj_leg_fracture_external_fixator_name__ from being trapped under the rubble of a collapsed house; __inj_leg_fracture_external_fixator_course__
+__inj_foot_crush_name__ from falling rubble in a building collapse; __inj_foot_crush_course__
+__inj_foot_crush_name__ from being pinned by the foot under a fallen slab in a building collapse; __inj_foot_crush_course__
+__inj_crush_injury_leg_fasciotomy_name__ from being pinned by the legs under rubble in a building collapse; __inj_crush_injury_leg_fasciotomy_course__
+__inj_crush_injury_leg_fasciotomy_name__ from a fallen beam lying across the leg in a building collapse; __inj_crush_injury_leg_fasciotomy_course__
+__inj_skin_graft_limb_name__ from being pinned under a fallen concrete beam in a building collapse; __inj_skin_graft_limb_course__
+__inj_skin_graft_limb_name__ from the crush of rubble in a collapsed building; __inj_skin_graft_limb_course__

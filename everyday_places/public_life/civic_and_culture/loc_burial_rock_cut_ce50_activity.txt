@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a long linen tunic, a wool mantle, a wrapped head cloth and sandals, chiseling a column on a high ledge, looking at the stone.
+__m_create_random_man_short_20up__ The person wears a long linen tunic, a wool mantle, a wrapped head cloth and sandals, hauling a basket of rubble down by rope, looking at the basket.
+__f_create_random_woman_short_20up__ The person wears a long dyed wool robe, a head veil and sandals, climbing the cut steps to a tomb door, looking up at the facade.
+__m_create_random_man_short_20up__ The person wears a master mason's fine robe and head cloth, checking the line with a plumb, looking at the string.
+__f_create_random_woman_short_20up__ The person wears a long dyed wool robe, a head veil and sandals, setting oil lamps in a niche by the door, looking at the lamps.
+__m_create_random_man_short_20up__ The person wears a long linen tunic, a wool mantle, a wrapped head cloth and sandals, leading a camel past the tombs, looking at the carving.

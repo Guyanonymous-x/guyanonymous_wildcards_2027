@@ -1,0 +1,6 @@
+two people, Alex and Sam. Alex is __adult_w_short_named_20up__ Sam is __adult_m_short_named_20up__
+two people, Alex and Sam. Alex is __adult_w_short_named_20up__ Sam is __adult_x_short_named_20up__
+two people, Alex and Sam. Alex is __adult_m_short_named_20up__ Sam is __adult_w_short_named_20up__
+three people, Alex, Sam and Jules. Alex is __adult_w_short_named_20up__ Sam is __adult_m_short_named_20up__ Jules is __adult_w_short_named_20up__
+three people, Alex, Sam and Jules. Alex is __adult_w_short_named_20up__ Sam is __adult_w_short_named_20up__ Jules is __adult_x_short_named_20up__
+three people, Alex, Sam and Jules. Alex is __adult_w_short_named_20up__ Sam is __adult_m_short_named_20up__ Jules is __adult_x_short_named_20up__

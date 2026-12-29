@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a track worker's orange high-visibility jacket and hard hat, checking the rails, looking down at a joint.
+__f_create_random_woman_short_20up__ The person wears a railway inspector's orange vest and a cap, walking the track with a clipboard, looking along the rails.
+__m_create_random_man_short_20up__ The person wears a railway police officer's dark uniform, standing at the fence, looking along the track.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, standing at the fence, looking at the track.
+__m_create_random_man_short_20up__ The person wears an orange vest and work gloves, cutting brush beside the line, looking at the brush.
+__f_create_random_woman_short_20up__ The person wears a rain jacket and boots, walking the footpath beside the fence, looking at the rails.

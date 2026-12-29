@@ -1,0 +1,2 @@
+__inj_snakebite_envenomation_name__ from the bite of a rattlesnake; __inj_snakebite_envenomation_course__
+__inj_snakebite_envenomation_name__ from the bite of a venomous viper while reaching or walking through tall grass; __inj_snakebite_envenomation_course__

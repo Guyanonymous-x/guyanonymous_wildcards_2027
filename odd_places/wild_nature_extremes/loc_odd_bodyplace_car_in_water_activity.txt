@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a police diver's black drysuit and a mask pushed up, climbing out of the water, looking at the car.
+__f_create_random_woman_short_20up__ The person wears a dive team's black drysuit, handing up a line, looking at the line.
+__m_create_random_man_short_20up__ The person wears a tow truck driver's high-visibility jacket, working the winch, looking at the cable.
+__f_create_random_woman_short_20up__ The person wears a police officer's navy uniform, writing down the plate, looking at the plate.
+__m_create_random_man_short_20up__ The person wears white coveralls and blue gloves, leaning in at the open door, looking at the seat.
+__f_create_random_woman_short_20up__ The person wears a sheriff's tan uniform, standing at the tape, looking out over the water.

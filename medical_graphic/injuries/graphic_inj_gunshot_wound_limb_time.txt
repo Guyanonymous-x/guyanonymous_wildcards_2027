@@ -1,0 +1,2 @@
+__graphic_inj_gunshot_wound_limb_time_untreated__
+__graphic_inj_gunshot_wound_limb_time_treated__

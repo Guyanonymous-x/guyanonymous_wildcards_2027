@@ -1,0 +1,2 @@
+__rtb_subj_vehicle_type__
+__rtb_subj_vehicle_name__

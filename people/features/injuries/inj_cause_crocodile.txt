@@ -1,0 +1,2 @@
+__inj_bite_wound_large_predator_name__ from a crocodile bite at a river's edge; __inj_bite_wound_large_predator_course_crocodile__
+__inj_bite_wound_large_predator_name__ from an alligator bite at the edge of a lake; __inj_bite_wound_large_predator_course_crocodile__

@@ -1,0 +1,3 @@
+__graphic_inj_rope_burn_l3_wound__; __graphic_inj_rope_burn_hour1_treated__
+__inj_rope_burn_extent__; __graphic_inj_rope_burn_day1_treated__
+__inj_rope_burn_extent__; __graphic_inj_rope_burn_day3_treated__

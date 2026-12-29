@@ -1,0 +1,2 @@
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_pantomime_skin_twoperson_build__, with __rtb_style_pantomime_skin_face__. Inside Tullo are Teodor at the front, __rtb_masc_wearer_m__, and Ikenna at the back, __rtb_masc_wearer_m__, both hidden from view.
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_pantomime_skin_wholeskin_build__, with __rtb_style_pantomime_skin_face__. Inside Tullo is Teodor, __rtb_masc_wearer_m__, hidden from view.

@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, loading grocery bags into the trunk, looking down into the trunk.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, lifting a suitcase out of the trunk, looking at the handle.
+__m_create_random_man_short_20up__ The person wears a tow truck driver's reflective jacket and work gloves, holding a flashlight, looking into the open trunk.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, taking the spare tire out of the trunk, looking at the tire.
+__m_create_random_man_short_20up__ The person wears a police officer's navy uniform and a duty belt, shining a flashlight into the trunk, looking at the trunk floor.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, closing the trunk lid with one hand, looking at the lock.

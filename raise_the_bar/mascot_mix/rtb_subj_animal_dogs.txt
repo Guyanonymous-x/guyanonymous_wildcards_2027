@@ -1,0 +1,527 @@
+an Affenpinscher
+an Afghan Hound
+an African Wild Dog
+an Aidi
+an Ainu
+an Airedale Terrier
+an Airedoodle
+an Akbash
+an Akita
+an Akita Shepherd
+an Alabai (Central Asian Shepherd)
+an Alaskan Husky
+an Alaskan Klee Kai
+an Alaskan Malamute
+an Alaskan Shepherd
+an Alpine Dachsbracke
+an Alusky
+an American Alsatian
+an American Bulldog
+an American Bully
+an American Cocker Spaniel
+an American Coonhound
+an American Dog Tick
+an American Eskimo Dog
+an American Foxhound
+an American Hairless Terrier
+an American Leopard Hound
+an American Pit Bull Terrier
+an American Pugabull
+an American Staffordshire Terrier
+an American Water Spaniel
+an Anatolian Shepherd Dog
+an Appenzeller Dog
+an Apple Head Chihuahua
+an Armenian Gampr
+an Aussiedoodle
+an Aussiedor
+an Aussiepom
+an Australian Bulldog
+an Australian Cattle Dog
+an Australian Kelpie Dog
+an Australian Labradoodle
+an Australian Retriever
+an Australian Shepherd
+an Australian Shepherd Mix
+an Australian Terrier
+an Azawakh
+a Bagle - Basset Hound Mix
+a Basenji Dog
+a Basenji Mix
+a Bassador
+a Basset Hound
+a Bavarian Mountain Hound
+a Bea-Tzu
+a Beabull
+a Beagador
+a Beagle
+a Beagle Mix
+a Beagle Shepherd
+a Beaglier
+a Beago
+a Bearded Collie
+a Bearded Dragon
+a Bearded Fireworm
+a Beaski
+a Beauceron
+a Bedlington Terrier
+a Belgian Laekenois
+a Belgian Malinois
+a Belgian Malinois Mix
+a Belgian Sheepdog
+a Belgian Shepherd
+a Belgian Tervuren
+a Bergamasco
+a Berger Blanc Suisse
+a Berger Picard
+a Bernedoodle
+a Bernese Mountain Dog
+a Bernese Mountain Dog Mix
+a Bernese Shepherd
+a Bichon Frise
+a Bichpoo
+a Biewer Terrier
+a Black And Tan Coonhound
+a Black German Shepherd
+a Black Mouth Cur
+a Black Russian Terrier
+a Bloodhound
+a Blue German Shepherd
+a Blue Lacy Dog
+a Blue Nose Pit Bull
+a Blue Picardy Spaniel
+a Bluetick Coonhound
+a Boerboel
+a Boggle
+a Boglen Terrier
+a Bolognese Dog
+a Borador
+a Border Collie
+a Border Collie Mix
+a Border Terrier
+a Bordoodle
+a Borkie
+a Boskimo
+a Boston Terrier
+a Bouvier Des Flandres
+a Boxachi
+a Boxador
+a Boxer Dog
+a Boxer Mix
+a Boxerdoodle
+a Boxsky
+a Boxweiler
+a Bracco Italiano
+a Braque Francais
+a Braque du Bourbonnais
+a Brazilian Terrier
+a Briard
+a Brittany
+a Brown Dog Tick
+a Brug
+a Brussels Griffon
+a Bull Terrier
+a Bull and Terrier
+a Bullboxer
+a Bulldog
+a Bulldog Mix
+a Bullmastiff
+a Bush Dog
+a Cairn Terrier
+a Canaan Dog
+a Canadian Eskimo Dog
+a Cane Corso
+a Carolina Dog
+a Catahoula Bulldog
+a Catalan Sheepdog
+a Caucasian Mountain Dog (Shepherd)
+a Caucasian Shepherd
+a Cava Tzu
+a Cavador
+a Cavalier King Charles Spaniel
+a Cavapoo
+a Cesky Fousek
+a Cesky Terrier
+a Cheagle
+a Chesapeake Bay Retriever
+a Chi Chi
+a Chihuahua
+a Chihuahua Mix
+a Chinese Crested Dog
+a Chinese Shar-Pei
+a Chinook
+a Chipit
+a Chipoo
+a Chiweenie
+a Chorkie
+a Chow Chow
+a Chow Pom
+a Chow Shepherd
+a Chusky
+a Clumber Spaniel
+a Cockalier
+a Cockapoo
+a Cocker Spaniel
+a Collie
+a Collie Mix
+a Comfort Retriever
+a Corgidor
+a Corgipoo
+a Corkie
+a Corman Shepherd
+a Coton de Tulear
+a Croatian Sheepdog
+a Curly Coated Retriever
+a Czechoslovakian Wolfdog
+a Dachsador
+a Dachshund
+a Dachshund Mix
+a Dalmadoodle
+a Dalmador
+a Dalmatian
+a Dandie Dinmont Terrier
+a Daniff
+a Danish Swedish Farmdog
+a Dapple Dachshund
+a Daug
+a Deer Head Chihuahua
+a Deutsche Bracke
+a Dingo
+a Doberman Pinscher
+a Dog
+a Dog Tick
+a Dogo Argentino
+a Dogue De Bordeaux
+a Dorgi
+a Dorkie
+a Double Doodle
+a Doxiepoo
+a Doxle
+a Drever
+a Dunker
+a Dutch Shepherd
+an East Siberian Laika
+an English Bulldog
+an English Cocker Spaniel
+an English Cream Golden Retriever
+an English Foxhound
+an English Pointer
+an English Setter
+an English Shepherd
+an English Springer Spaniel
+an English Toy Terrier
+an Entlebucher Mountain Dog
+an Epagneul Pont Audemer
+an Eskimo Dog
+an Eskipoo
+an Estrela Mountain Dog
+a Eurasier
+a Feist
+a Field Spaniel
+a Fila Brasileiro
+a Finnish Lapphund
+a Finnish Spitz
+a Flat-Coated Retriever
+a Formosan Mountain Dog
+a Fox Terrier
+a French Bulldog
+a French Bulldog Mix
+a Frenchton
+a Frengle
+a Frug
+a Gerberian Shepsky
+a German Longhaired Pointer
+a German Pinscher
+a German Shepherd Guide
+a German Shepherd Mix
+a German Sheppit
+a German Sheprador
+a German Shorthaired Pointer
+a German Spitz
+a German Wirehaired Pointer
+a Giant Schnauzer
+a Giant Schnoodle
+a Glen Of Imaal Terrier
+a Goberian
+a Goldador
+a Golden Dox
+a Golden Irish
+a Golden Newfie
+a Golden Pyrenees
+a Golden Retriever
+a Golden Retriever Mix
+a Golden Saint
+a Golden Shepherd
+a Goldendoodle
+a Gollie
+a Gordon Setter
+a Great Dane
+a Great Dane Mix
+a Great Danoodle
+a Great Pyrenees
+a Great Pyrenees Mix
+a Greater Swiss Mountain Dog
+a Greenland Dog
+a Greyhound
+a Griffonshire
+a Groenendael
+a Havamalt
+a Havanese
+a Havapoo
+a Havashire
+a Havashu
+a Hokkaido
+a Horgi
+a Hovawart
+a Huntaway
+a Huskador
+a Huskita
+a Husky
+a Husky Jack
+a Huskydoodle
+an Ibizan Hound
+an Icelandic Sheepdog
+an Irish Doodle
+an Irish Setter
+an Irish Terrier
+an Irish Water Spaniel
+an Irish WolfHound
+an Italian Greyhound
+a Jack-Chi
+a Jackabee
+a Jagdterrier
+a Japanese Chin
+a Japanese Spitz
+a Japanese Terrier
+a Kai Ken
+a Kangal Shepherd Dog
+a Kaua'i
+a Keagle
+a Keeshond
+a Kerry Blue Terrier
+a King Shepherd
+a Kishu
+a Komondor
+a Kooikerhondje
+a Koolie
+a Korean Jindo
+a Kuvasz
+a Labahoula
+a Labmaraner
+a Labrabull
+a Labradane
+a Labradoodle
+a Labrador Retriever
+a Labraheeler
+a Labrottie
+a Lagotto Romagnolo
+a Lakeland Terrier
+a Lancashire Heeler
+a Landseer Newfoundland
+a Lapponian Herder
+a Large Munsterlander
+a Leonberger
+a Lhasa Apso
+a Lhasapoo
+a Long-Haired Rottweiler
+a Lowchen
+a Lurcher
+a Mal Shi
+a Malchi
+a Malteagle
+a Maltese
+a Maltese Mix
+a Maltese Shih Tzu
+a Maltipom
+a Maltipoo
+a Manchester Terrier
+a Maremma Sheepdog
+a Mastador
+a Mastiff
+a Mastiff Mix
+a Mauzer
+a Meagle
+a Miki
+a Mini Labradoodle
+a Miniature Bull Terrier
+a Miniature Husky
+a Miniature Pinscher
+a Mongrel
+a Morkie
+a Moscow Watchdog
+a Mountain Cur
+a Mountain Feist
+a Mudi
+a Neapolitan Mastiff
+a Newfoundland
+a Newfypoo
+a Norfolk Terrier
+a Norrbottenspets
+a Northern Inuit Dog
+a Norwegian Buhund
+a Norwegian Elkhound
+a Norwegian Lundehund
+a Norwich Terrier
+a Nova Scotia Duck Tolling Retriever
+an Old English Sheepdog
+an Ori-Pei
+an Otterhound
+a Papillon
+a Papillon Mix
+a Parson Russell Terrier
+a Parti Schnauzer
+a Patterdale Terrier
+a Peagle
+a Peekapoo
+a Pekingese
+a Pembroke Welsh Corgi
+a Perro De Presa Canario
+a Petit Basset Griffon Vendéen
+a Petite Goldendoodle
+a Pharaoh Hound
+a Picardy Spaniel
+a Piebald Dachshund
+a Pit Bull
+a Pitador
+a Pitsky
+a Plott Hound Mix
+Plott Hounds
+a Pocket Beagle
+a Pocket Pitbull
+a Podenco Canario
+a Pointer
+a Pointer Mix
+a Polish Lowland Sheepdog
+a Polish Tatra Sheepdog
+a Pomapoo
+a Pomchi
+a Pomeagle
+a Pomeranian
+a Pomeranian Mix
+a Pomsky
+a Poochon
+a Poodle
+a Poogle
+a Portuguese Podengo
+a Prairie Dog
+a Pudelpointer
+a Pug
+a Pug Mix
+a Pugapoo
+a Puggle
+a Pugshire
+a Puli
+a Pumi
+a Pyrador
+a Pyredoodle
+a Pyrenean Mastiff
+a Pyrenean Shepherd
+a Raccoon Dog
+a Raggle
+a Rat Terrier
+a Red Nose Pit Bull
+a Redbone Coonhound
+a Rhodesian Ridgeback
+a Rotterman
+a Rottle
+a Rottsky
+a Rottweiler
+a Rottweiler Mix
+a Russell Terrier
+a Russian Bear Dog
+a Saarloos Wolfdog
+a Sable Black German Shepherd
+a Sable German Shepherd
+a Saint Berdoodle
+a Saint Bernard
+a Saint Shepherd
+a Saluki
+a Samoyed
+a Sapsali
+a Sarplaninac
+a Schapendoes
+a Schipperke
+a Schneagle
+a Schnoodle
+a Scotch Collie
+a Scottish Deerhound
+a Scottish Terrier
+a Sealyham Terrier
+a Sheepadoodle
+a Shepadoodle
+a Shepkita
+a Shepweiler
+a Shetland Sheepdog
+a Shiba Inu
+a Shiba Inu Mix
+a Shichi
+a Shih Poo
+a Shih Tzu
+a Shih Tzu Mix
+a Shikoku
+a Shiloh Shepherd
+a Shiranian
+a Shollie
+a Siberian Husky
+a Siberian Retriever
+a Siberpoo
+a Silken Windhound
+a Silky Terrier
+a Silver Labrador
+a Skye Terrier
+a Slovak Cuvac
+a Smooth Fox Terrier
+a Snorkie
+a Spanador
+a Spanish Mastiff
+a Spanish Water Dog
+a Spinone Italiano
+a Springador
+a Springerdoodle
+a Stabyhoun
+a Staffordshire Bull Terrier
+a Standard Schnauzer
+a Swedish Elkhound
+a Swedish Lapphund
+a Swedish Vallhund
+a Taco Terrier
+a Tamaskan
+a Teacup Chihuahua
+a Teacup Maltese
+a Teacup Poodle
+a Teddy Roosevelt Terrier
+a Tenterfield Terrier
+a Terrier
+a Texas Heeler
+a Thai Ridgeback
+a Tibetan Mastiff
+a Tibetan Spaniel
+a Tibetan Terrier
+a Torkie
+a Tornjak
+a Tosa
+a Toy Fox Terrier
+a Toy Poodle
+a Transylvanian Hound
+a Treeing Tennessee Brindle
+a Treeing Walker Coonhound
+a Turnspit
+a Utonagan
+a Valley Bulldog
+a Vizsla
+a Volpino Italiano
+a Weimaraner
+a Weimardoodle
+a Welsh Corgi
+a Welsh Springer Spaniel
+a Welsh Terrier
+a West Highland Terrier
+a West Siberian Laika
+a Westiepoo
+a Wheaten Terrier
+a Whippet
+a White German Shepherd
+a Whoodle
+a Wire Fox Terrier
+a Wirehaired Pointing Griffon
+a Wirehaired Vizsla

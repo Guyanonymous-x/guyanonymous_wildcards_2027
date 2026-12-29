@@ -1,0 +1,4 @@
+__rtb_mix_costume_prompt__
+__rtb_mix_style_prompt__
+__rtb_mix_animal_job_prompt__
+__rtb_mix_human_job_prompt__

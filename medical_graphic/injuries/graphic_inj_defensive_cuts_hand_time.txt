@@ -1,0 +1,2 @@
+__graphic_inj_defensive_cuts_hand_time_untreated__
+__graphic_inj_defensive_cuts_hand_time_treated__

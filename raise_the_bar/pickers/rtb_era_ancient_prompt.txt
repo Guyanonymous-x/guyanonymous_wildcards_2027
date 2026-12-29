@@ -1,0 +1,15 @@
+__rtb_fig_egypt_prompt__
+__rtb_fig_greece_prompt__
+__rtb_fig_rome_prompt__
+__rtb_fig_zhou_prompt__
+__rtb_fig_aztec_prompt__
+__rtb_fig_maya_prompt__
+__rtb_fig_moche_prompt__
+__rtb_fig_norse_prompt__
+__rtb_fig_celtic_prompt__
+__rtb_fig_d150_prompt__
+__rtb_fig_d1850bc_prompt__
+__rtb_fig_d250_prompt__
+__rtb_fig_d600_prompt__
+__rtb_fig_d790_prompt__
+__rtb_fig_d950_prompt__

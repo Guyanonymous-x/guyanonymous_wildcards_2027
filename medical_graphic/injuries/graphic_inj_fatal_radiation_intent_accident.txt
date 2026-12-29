@@ -1,0 +1,3 @@
+from carrying an unshielded industrial radiation source, an accident
+from a criticality burst at a nuclear fuel plant, an accident
+from a reactor explosion at a nuclear power plant, an accident

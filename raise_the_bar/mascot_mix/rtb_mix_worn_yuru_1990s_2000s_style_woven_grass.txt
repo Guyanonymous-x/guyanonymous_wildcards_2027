@@ -1,0 +1,3 @@
+Mochimaru is a costume of __rtb_subj_any__, made as __rtb_style_woven_grass_wholeskin_build__, with __rtb_style_woven_grass_face__. Inside Mochimaru is Duane, __rtb_masc_wearer_m__, hidden from view.
+Mochimaru is a costume of __rtb_subj_any__, made as __rtb_style_woven_grass_cape_build__. Wearing Mochimaru over the shoulders is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Mochimaru is a costume of __rtb_subj_any__, made as __rtb_style_woven_grass_headdress_build__. Wearing Mochimaru on the head is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.

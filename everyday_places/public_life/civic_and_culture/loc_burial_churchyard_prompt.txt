@@ -1,0 +1,1 @@
+The location is a village churchyard. The layout is __loc_burial_churchyard_layout__. The ground is __loc_burial_churchyard_surface__. Details include __loc_burial_churchyard_detail__. __loc_burial_churchyard_activity__ __loc_burial_churchyard_light__

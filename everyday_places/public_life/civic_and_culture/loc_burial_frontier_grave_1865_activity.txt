@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a homespun shirt, wool trousers with suspenders, worn boots and a wide slouch hat, carving a name into the headboard with a knife, looking at the letters.
+__f_create_random_woman_short_20up__ The person wears a faded calico dress, a long apron and a deep sunbonnet, standing by the stones with a hand on the board, looking down at the grave.
+__m_create_random_man_short_20up__ The person wears a homespun shirt, wool trousers with suspenders, worn boots and a wide slouch hat, piling stones on the grave, looking at the stone in hand.
+__m_create_random_man_short_20up__ The person wears a homespun shirt, wool trousers with suspenders, worn boots and a wide slouch hat, leading the oxen back to the wagon, looking at the trail ahead.
+__f_create_random_woman_short_20up__ The person wears a faded calico dress, a long apron and a deep sunbonnet, reading from a small Bible, looking at the page.
+__m_create_random_man_short_20up__ The person wears a homespun shirt, wool trousers with suspenders, worn boots and a wide slouch hat, a wagon master's long duster coat and wide hat, waiting on horseback, looking at the sky.

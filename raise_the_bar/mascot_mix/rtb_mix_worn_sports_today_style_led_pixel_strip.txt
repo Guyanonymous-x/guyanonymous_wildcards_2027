@@ -1,0 +1,4 @@
+Grumbo is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_wholeskin_build__, with __rtb_style_led_pixel_strip_face__. Inside Grumbo is Bram, __rtb_masc_wearer_m__, hidden from view.
+Grumbo is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_headdress_build__. Wearing Grumbo on the head is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Grumbo is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_backpiece_build__. Carrying Grumbo strapped to the back is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.
+Grumbo is a costume of __rtb_subj_any__, made as __rtb_style_led_pixel_strip_stilts_build__. Walking on stilts as Grumbo is Bram, __rtb_masc_wearer_m__, with Bram's own face showing.

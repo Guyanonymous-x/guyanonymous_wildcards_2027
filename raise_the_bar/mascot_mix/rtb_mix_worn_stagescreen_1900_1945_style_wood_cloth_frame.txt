@@ -1,0 +1,2 @@
+Tullo is a costume of __rtb_subj_any__, made as __rtb_style_wood_cloth_frame_giant_build__, with __rtb_style_wood_cloth_frame_face__. Inside Tullo is Dmitri, __rtb_masc_wearer_m__, hidden from view.
+Tullo is a figure of __rtb_subj_any__, made as __rtb_style_wood_cloth_frame_carried_build__, with __rtb_style_wood_cloth_frame_face__. Carrying Tullo is Dmitri, __rtb_masc_wearer_m__.

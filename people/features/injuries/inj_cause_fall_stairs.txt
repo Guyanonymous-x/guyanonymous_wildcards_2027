@@ -1,0 +1,18 @@
+__inj_contusion_face_name__ from a fall down a flight of stairs; __inj_contusion_face_course__
+__inj_contusion_face_name__ from striking a stair edge in a fall; __inj_contusion_face_course__
+__inj_contusion_body_name__ from a fall down a flight of stairs; __inj_contusion_body_course__
+__inj_contusion_body_name__ from striking a stair edge in a fall; __inj_contusion_body_course__
+__inj_forehead_hematoma_name__ from a fall down a flight of stairs; __inj_forehead_hematoma_course__
+__inj_forehead_hematoma_name__ from striking a stair edge in a fall; __inj_forehead_hematoma_course__
+__inj_laceration_scalp_name_fall_stairs__ from a fall down a flight of stairs; __inj_laceration_scalp_course__
+__inj_laceration_scalp_name_fall_stairs__ from striking the head on a stair edge in a fall; __inj_laceration_scalp_course__
+__inj_laceration_face_name__ from a fall down a flight of stairs; __inj_laceration_face_course__
+__inj_laceration_face_name__ from striking the face on a stair edge in a fall; __inj_laceration_face_course__
+__inj_abrasion_name__ from a fall down a flight of concrete steps; __inj_abrasion_course__
+__inj_abrasion_name__ from a tumble down outdoor stairs; __inj_abrasion_course__
+__inj_hip_fracture_name__ from a fall down a flight of stairs, landing on the side; __inj_hip_fracture_course__
+__inj_hip_fracture_name__ from a missed step at the foot of the stairs and a fall onto the hip; __inj_hip_fracture_course__
+__inj_ankle_fracture_name__ from a missed step on a flight of stairs, the foot rolled under; __inj_ankle_fracture_course__
+__inj_ankle_fracture_name__ from a fall down a flight of stairs, the ankle twisting under the body; __inj_ankle_fracture_course__
+__inj_ankle_sprain_name__ from twisting the ankle on a stair in a fall; __inj_ankle_sprain_course__
+__inj_ankle_sprain_name__ from a misjudged last step of a flight of stairs; __inj_ankle_sprain_course__

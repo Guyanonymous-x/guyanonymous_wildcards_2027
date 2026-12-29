@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, kneeling on a mat brushing sand from an urn rim, looking at the urn.
+__m_create_random_man_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, lifting a finds tray, looking at the labels.
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, standing at the barrier tape, looking down at the open cists.
+__m_create_random_man_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, drawing a cist to scale on a board, looking from the stones to the drawing.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, walking between the stone rings, looking at the heath.
+__f_create_random_woman_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, photographing a cist from above on a pole, looking at a tablet.

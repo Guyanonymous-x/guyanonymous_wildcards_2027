@@ -1,0 +1,2 @@
+a figure of __rtb_trad_1900_1945_iberia_danced_beasts__, __rtb_style_beast_frame_giant_build__, with __rtb_style_beast_frame_face__, __rtb_style_beast_frame_detail__
+a figure of __rtb_trad_1900_1945_iberia_carried_beasts__, __rtb_style_beast_frame_carried_build__, with __rtb_style_beast_frame_face__, __rtb_style_beast_frame_detail__

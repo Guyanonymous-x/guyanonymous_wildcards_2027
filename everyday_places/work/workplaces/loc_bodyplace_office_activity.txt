@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a blue janitor's smock over a T-shirt, jeans and sneakers, emptying a wastebasket into a cart, looking into the cart.
+__m_create_random_man_short_20up__ The person wears a white shirt with the sleeves rolled up and dark trousers, typing at a desk, looking at the screen.
+__f_create_random_woman_short_20up__ The person wears a gray blazer over a blouse and dark trousers, packing a laptop into a bag, looking at the bag.
+__m_create_random_man_short_20up__ The person wears a security guard's navy uniform shirt and black trousers, walking between the desks with a flashlight, looking along the row.
+__f_create_random_woman_short_20up__ The person wears a cardigan over a blouse and a long skirt, watering a potted plant, looking at the leaves.
+__m_create_random_man_short_20up__ The person wears a blue janitor's smock over a T-shirt, jeans and sneakers, vacuuming between the desks, looking down at the carpet.

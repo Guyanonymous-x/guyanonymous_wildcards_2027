@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, stooping into the stone passage with a headlamp, looking ahead into the chamber.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, touching the carved spirals, looking at the patterns.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, sitting in the shelter of the capstone, looking out across the field.
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, sketching the dolmen in a notebook, looking from the stones to the page.
+__m_create_random_man_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, recording the stones with a handheld laser scanner, looking at its screen.
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, adding a pebble to the small cairn, looking down at the pebble.

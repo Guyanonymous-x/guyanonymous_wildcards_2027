@@ -1,0 +1,3 @@
+__culture_tr1860_hair_f__
+__culture_tr1870_hair_f__
+__culture_tr1890_hair_f__

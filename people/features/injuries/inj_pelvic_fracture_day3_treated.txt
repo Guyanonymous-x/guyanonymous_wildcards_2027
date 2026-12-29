@@ -1,0 +1,3 @@
+__inj_pelvic_fracture_day3_treated_lighter__
+__inj_pelvic_fracture_day3_treated_medium__
+__inj_pelvic_fracture_day3_treated_darker__

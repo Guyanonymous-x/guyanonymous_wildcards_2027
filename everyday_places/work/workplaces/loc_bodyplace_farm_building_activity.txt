@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a canvas barn coat, jeans and rubber boots, forking straw into a wheelbarrow, looking down at the straw.
+__f_create_random_woman_short_20up__ The person wears a flannel shirt, overalls and rubber boots, carrying two feed buckets, looking at the aisle ahead.
+__m_create_random_man_short_20up__ The person wears a cap, a work shirt and coveralls, checking a tractor's engine, looking at the engine.
+__f_create_random_woman_short_20up__ The person wears a quilted vest over a sweatshirt, jeans and work boots, stacking bales of hay, looking at the stack.
+__m_create_random_man_short_20up__ The person wears a canvas barn coat, jeans and work boots, coiling rope on a peg, looking at the rope.
+__f_create_random_woman_short_20up__ The person wears a flannel shirt, jeans and rubber boots, sweeping the floor with a stiff broom, looking down at the straw.

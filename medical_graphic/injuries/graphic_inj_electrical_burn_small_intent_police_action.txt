@@ -1,0 +1,3 @@
+from a police stun weapon, a police action
+from a stun gun used during an arrest, a police action
+during an arrest, a police action

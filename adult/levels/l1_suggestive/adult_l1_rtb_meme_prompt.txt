@@ -1,0 +1,3 @@
+__adult_l1_rtb_meme_bodychallenge_prompt__
+__adult_l1_rtb_meme_thirsttrap_prompt__
+__adult_l1_rtb_meme_silhouette_prompt__

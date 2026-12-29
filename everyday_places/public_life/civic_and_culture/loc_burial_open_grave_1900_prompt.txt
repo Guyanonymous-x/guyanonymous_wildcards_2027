@@ -1,0 +1,1 @@
+The location is an open grave dug by hand about 1900. The layout is __loc_burial_open_grave_1900_layout__. The ground is __loc_burial_open_grave_1900_surface__. Details include __loc_burial_open_grave_1900_detail__. __loc_burial_open_grave_1900_activity__ __loc_burial_open_grave_1900_light__

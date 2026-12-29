@@ -1,0 +1,4 @@
+Don Tadeo is a mascot of __rtb_masc_1900_1945_iberia_giants__, __rtb_style_carton_pierre_giant_build__, with __rtb_style_carton_pierre_face__. Inside Don Tadeo is Gloria, __rtb_masc_wearer_w__, hidden from view.
+Don Tadeo is a mascot of __rtb_masc_1900_1945_iberia_character__, __rtb_style_carton_pierre_bighead_build__, with __rtb_style_carton_pierre_face__, wearing __rtb_masc_1900_1945_iberia_outfit__. Inside Don Tadeo is Gloria, __rtb_masc_wearer_w__, hidden from view.
+Don Tadeo is a mascot of __rtb_masc_1900_1945_iberia_giants__, __rtb_style_wood_cloth_frame_giant_build__, with __rtb_style_wood_cloth_frame_face__. Inside Don Tadeo is Gloria, __rtb_masc_wearer_w__, hidden from view.
+Don Tadeo is a mascot of __rtb_masc_1900_1945_iberia_character__, __rtb_style_wood_cloth_frame_carried_build__, with __rtb_style_wood_cloth_frame_face__. Carrying Don Tadeo is Gloria, __rtb_masc_wearer_w__.

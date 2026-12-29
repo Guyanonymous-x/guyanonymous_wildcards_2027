@@ -1,0 +1,3 @@
+a figure of __rtb_trad_1900_1945_britain_strawcape__, __rtb_style_straw_leaf_cape_build__
+a figure of __rtb_trad_1900_1945_britain_leafcape__, __rtb_style_leaf_cone_cape_build__
+a figure of __rtb_trad_1900_1945_britain_tourney__, __rtb_style_wood_cloth_frame_riding_build__

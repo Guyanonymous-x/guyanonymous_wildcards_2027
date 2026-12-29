@@ -1,0 +1,6 @@
+__inj_superficial_burn_name_lightning__ from a lightning strike nearby; __inj_superficial_burn_course_lightning__
+__inj_superficial_burn_name_lightning__ from being struck by lightning; __inj_superficial_burn_course_lightning__
+__inj_lichtenberg_figure_name__ from a lightning strike on a hilltop in a storm; __inj_lichtenberg_figure_course__
+__inj_lichtenberg_figure_name__ from a nearby lightning strike, the current running over the skin; __inj_lichtenberg_figure_course__
+__inj_ruptured_eardrum_name__ from a lightning strike; __inj_ruptured_eardrum_course__
+__inj_ruptured_eardrum_name__ from a lightning strike close by on a hilltop; __inj_ruptured_eardrum_course__

@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears an air crash investigator's dark jacket with yellow lettering and gloves, kneeling by the engine, looking at the engine.
+__f_create_random_woman_short_20up__ The person wears an air crash investigator's dark jacket and a cap, writing on a tablet, looking at a flag.
+__m_create_random_man_short_20up__ The person wears a firefighter's turnout coat and helmet, spraying foam, looking at the wing.
+__f_create_random_woman_short_20up__ The person wears white coveralls, a face mask and gloves, carrying an evidence bag, looking at the bag.
+__m_create_random_man_short_20up__ The person wears a police officer's navy uniform, guarding the cordon, looking at the wreckage.
+__f_create_random_woman_short_20up__ The person wears a search volunteer's orange vest and boots, walking a line across the field, looking at the ground.

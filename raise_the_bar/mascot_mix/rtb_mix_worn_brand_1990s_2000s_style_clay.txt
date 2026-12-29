@@ -1,0 +1,4 @@
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_clay_bighead_build__, with __rtb_style_clay_face__. Inside Quorry is Dmitri, __rtb_masc_wearer_m__, hidden from view.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_clay_helmet_build__. Wearing Quorry is Dmitri, __rtb_masc_wearer_m__.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_clay_headdress_build__. Wearing Quorry on the head is Dmitri, __rtb_masc_wearer_m__, with Dmitri's own face showing.
+Quorry is a costume of __rtb_subj_any__, made as __rtb_style_clay_onskin_build__. Dressed and painted as Quorry is Dmitri, __rtb_masc_wearer_m__.

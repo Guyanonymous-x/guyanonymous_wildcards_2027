@@ -1,0 +1,2 @@
+__graphic_inj_radiation_dermatitis_time_untreated__
+__graphic_inj_radiation_dermatitis_time_treated__

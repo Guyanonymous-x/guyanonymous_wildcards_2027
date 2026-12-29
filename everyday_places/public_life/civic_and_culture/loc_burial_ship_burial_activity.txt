@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, brushing sand from a line of rivets, looking closely at the soil.
+__m_create_random_man_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, lying on a plank over the trench, looking down at a rivet.
+__f_create_random_woman_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, labelling a finds bag, looking at the label.
+__m_create_random_man_short_20up__ The person wears a sun hat, a work shirt with rolled sleeves, canvas trousers with knee pads and boots, flying a drone over the dig, looking at the controller screen.
+__f_create_random_woman_short_20up__ The person wears hiking clothes, a rain jacket and boots, walking the visitor path, looking at the reconstructed mound.
+__m_create_random_man_short_20up__ The person wears hiking clothes, a rain jacket and boots, walking the path past the opened mound, looking out at the sea.

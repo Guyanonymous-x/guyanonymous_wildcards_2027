@@ -1,0 +1,1 @@
+The location is a garage at a house, __loc_bodyplace_garage_layout__. The floor is __loc_bodyplace_garage_surface__. Details include __loc_bodyplace_garage_detail__. __loc_bodyplace_garage_light__

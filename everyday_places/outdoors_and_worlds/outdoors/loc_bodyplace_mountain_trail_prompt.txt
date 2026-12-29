@@ -1,0 +1,1 @@
+The location is a mountain trail. The layout is __loc_bodyplace_mountain_trail_layout__. The trail is __loc_bodyplace_mountain_trail_surface__. Details include __loc_bodyplace_mountain_trail_detail__. __loc_bodyplace_mountain_trail_activity__ __loc_bodyplace_mountain_trail_light__

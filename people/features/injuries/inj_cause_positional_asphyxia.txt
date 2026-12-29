@@ -1,0 +1,3 @@
+__inj_contusion_body_name_positional_asphyxia__ from being held face down with weight pressed on the back; __inj_contusion_body_course__
+__inj_contusion_body_name_positional_asphyxia__ from being pinned face down under a heavy weight; __inj_contusion_body_course__
+__inj_petechiae_face_name__ from positional asphyxia, held face down with weight on the back; __inj_petechiae_face_course__

@@ -1,0 +1,2 @@
+a mascot of __rtb_masc_1900_1945_character__, __rtb_style_plaster_prop_notworn_build__, with __rtb_style_plaster_prop_face__
+a mascot of __rtb_masc_1900_1945_character__, __rtb_style_flower_seed_float_notworn_build__

@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, mending the picket fence with a hammer, looking at the nail.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, trimming the grass around a headstone with hand shears, looking at the stone.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, standing at the gate hat in hand, looking at the graves.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, reading the oldest headstone, looking closely at the worn date.
+__m_create_random_man_short_20up__ The person wears a farmer's work jacket and jeans, driving a tractor along the field edge, looking toward the plot.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, placing wild flowers on a grave, looking down at the flowers.

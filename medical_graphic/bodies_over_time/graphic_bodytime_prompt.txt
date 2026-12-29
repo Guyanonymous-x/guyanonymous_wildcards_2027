@@ -1,0 +1,2 @@
+__graphic_bodytime_l3_prompt__
+__graphic_bodytime_l6_prompt__

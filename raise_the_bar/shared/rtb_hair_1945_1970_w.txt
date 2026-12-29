@@ -1,0 +1,2 @@
+__culture_tr1950_hair_f__
+__culture_tr1960_hair_f__

@@ -1,0 +1,4 @@
+from the airbag in a car crash, as the driver
+from the steering-wheel airbag going off in a crash, as the driver
+from the airbag in a car crash, as a front-seat passenger
+from the dashboard airbag going off in a crash, as a passenger

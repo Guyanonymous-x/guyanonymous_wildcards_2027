@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, reading the historical marker, looking at the words on the sign.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, photographing the lone cross against the sky, looking through the viewfinder.
+__m_create_random_man_short_20up__ The person wears a ranch jacket, jeans and a wide-brimmed hat, resetting a fallen stone on the heap, looking at the stone.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, tying a new ribbon to the cross, looking at the knot.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, following the old wagon ruts on foot, looking ahead along the trail.
+__f_create_random_woman_short_20up__ The person wears hiking clothes and a sun hat, standing at the little fence, looking out over the land.

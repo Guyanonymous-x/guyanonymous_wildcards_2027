@@ -1,0 +1,24 @@
+__inj_contusion_face_name__ from a fall from standing onto a hard floor; __inj_contusion_face_course__
+__inj_contusion_face_name__ from a trip and fall, the face striking the ground; __inj_contusion_face_course__
+__inj_periorbital_hematoma_name__ from a trip and fall, the face striking the edge of a table; __inj_periorbital_hematoma_course__
+__inj_periorbital_hematoma_name__ from a fall from standing, the face striking the floor; __inj_periorbital_hematoma_course__
+__inj_forehead_hematoma_name__ from a fall from standing, the forehead striking the floor; __inj_forehead_hematoma_course__
+__inj_forehead_hematoma_name__ from a slip on ice, the forehead striking the pavement; __inj_forehead_hematoma_course__
+__inj_laceration_face_name__ from a trip and fall onto a hard floor; __inj_laceration_face_course__
+__inj_laceration_face_name__ from a fall from standing, the face striking a table edge; __inj_laceration_face_course__
+__inj_split_lip_name__ from a fall from standing, the face striking the floor; __inj_split_lip_course__
+__inj_split_lip_name__ from a trip and fall, the mouth striking the edge of a table; __inj_split_lip_course__
+__inj_abrasion_name__ from a trip on an uneven sidewalk; __inj_abrasion_course__
+__inj_abrasion_name__ from a slip on an icy parking lot; __inj_abrasion_course__
+__inj_wrist_fracture_name__ from a fall onto an outstretched hand on an icy sidewalk; __inj_wrist_fracture_course__
+__inj_wrist_fracture_name__ from a trip and fall onto an outstretched hand; __inj_wrist_fracture_course__
+__inj_hip_fracture_name__ from a fall onto the side on a wet kitchen floor; __inj_hip_fracture_course__
+__inj_hip_fracture_name__ from a trip over a rug and a fall onto the hip; __inj_hip_fracture_course__
+__inj_clavicle_fracture_name__ from a fall onto the shoulder on an icy path; __inj_clavicle_fracture_course__
+__inj_clavicle_fracture_name__ from a fall onto an outstretched arm on a wet floor; __inj_clavicle_fracture_course__
+__inj_nasal_fracture_name__ from a fall onto the face on an icy path; __inj_nasal_fracture_course__
+__inj_nasal_fracture_name__ from tripping and striking the face on the floor; __inj_nasal_fracture_course__
+__inj_ankle_sprain_name__ from rolling the ankle on an icy curb; __inj_ankle_sprain_course__
+__inj_ankle_sprain_name__ from twisting the ankle in a slip on a wet floor; __inj_ankle_sprain_course__
+__inj_shoulder_dislocation_name__ from a fall onto an outstretched arm on an icy path; __inj_shoulder_dislocation_course__
+__inj_shoulder_dislocation_name__ from a slip on a wet floor, landing on the raised arm; __inj_shoulder_dislocation_course__

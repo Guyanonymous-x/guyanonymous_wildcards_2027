@@ -1,0 +1,4 @@
+__inj_full_thickness_burn_grafted_name_electrical_high__ from contact with a high-voltage power line; __inj_full_thickness_burn_grafted_course_electrical_high__
+__inj_full_thickness_burn_grafted_name_electrical_high__ from touching a live high-voltage cable at work; __inj_full_thickness_burn_grafted_course_electrical_high__
+__inj_electrical_burn_entry_exit_name__ from touching a live high-voltage line at work; __inj_electrical_burn_entry_exit_course__
+__inj_electrical_burn_entry_exit_name__ from touching an overhead power line with one hand while standing on wet ground; __inj_electrical_burn_entry_exit_course__

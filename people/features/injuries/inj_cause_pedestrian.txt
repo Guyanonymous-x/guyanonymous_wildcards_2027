@@ -1,0 +1,12 @@
+__inj_contusion_body_name__ from being struck by a car while on foot; __inj_contusion_body_course__
+__inj_contusion_body_name__ from landing on the road after being hit by a car; __inj_contusion_body_course__
+__inj_abrasion_name__ from being knocked down by a slow-moving car in a parking lot; __inj_abrasion_course__
+__inj_abrasion_name__ from being clipped by a car and thrown onto the road; __inj_abrasion_course__
+__inj_road_rash_name__ from being struck by a car and thrown along the road; __inj_road_rash_course__
+__inj_road_rash_name__ from being knocked down by a car and dragged a short way; __inj_road_rash_course__
+__inj_hip_fracture_name__ from being struck side-on by a car while crossing a street; __inj_hip_fracture_course__
+__inj_hip_fracture_name__ from being hit by a car at a crosswalk and thrown onto the road; __inj_hip_fracture_course__
+__inj_tibia_fracture_name__ from the bumper of a car striking the shin, as a pedestrian; __inj_tibia_fracture_course__
+__inj_tibia_fracture_name__ from being hit by a car while crossing a road, the bumper catching the lower leg; __inj_tibia_fracture_course__
+__inj_leg_fracture_external_fixator_name__ from the bumper of a car striking the lower leg at speed, as a pedestrian; __inj_leg_fracture_external_fixator_course__
+__inj_leg_fracture_external_fixator_name__ from being hit by a truck while crossing a road; __inj_leg_fracture_external_fixator_course__

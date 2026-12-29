@@ -1,0 +1,4 @@
+__m_create_random_man_short_20up__ The person is an embalmer in __wear_deathcare_embalmer_1946_1980__, tying on a rubber apron.
+__f_create_random_woman_short_20up__ The person is a mortuary cosmetologist in __wear_deathcare_mortuary_cosmetologist_1946_1980_women__, setting a curl with a comb.
+__f_create_random_woman_short_20up__ The person is a funeral director in __wear_deathcare_funeral_director_1946_1980_women__, writing the details of the service on a clipboard.
+__m_create_random_man_short_20up__ The person is a funeral director in __wear_deathcare_funeral_director_1946_1980__, wheeling a casket on a church truck.

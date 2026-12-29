@@ -1,0 +1,1 @@
+The location is a desert crossing route. The layout is __loc_odd_bodyplace_desert_route_layout__. The ground is __loc_odd_bodyplace_desert_route_surface__. Details include __loc_odd_bodyplace_desert_route_detail__. __loc_odd_bodyplace_desert_route_activity__ __loc_odd_bodyplace_desert_route_light__

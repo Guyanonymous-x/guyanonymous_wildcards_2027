@@ -1,0 +1,6 @@
+__inj_subungual_hematoma_name_struck_hammer__ from a hammer blow that missed its mark and struck the tip; __inj_subungual_hematoma_course__
+__inj_subungual_hematoma_name_struck_hammer__ from being hit with a hammer; __inj_subungual_hematoma_course__
+__inj_laceration_scalp_name__ from a glancing blow with a hammer; __inj_laceration_scalp_course__
+__inj_laceration_scalp_name__ from being struck with a hammer; __inj_laceration_scalp_course__
+__inj_hand_crush_name_struck_hammer__ from a blow with a hammer; __inj_hand_crush_course_struck_hammer__
+__inj_hand_crush_name_struck_hammer__ from a missed hammer blow on a building site; __inj_hand_crush_course_struck_hammer__

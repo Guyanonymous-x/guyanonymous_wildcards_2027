@@ -1,0 +1,1 @@
+__graphic_inj_view_l2__ __inj_chemical_burn_alkali_name__, __graphic_inj_chemical_burn_alkali_intent_accident__; __inj_chemical_burn_alkali_course__

@@ -1,0 +1,2 @@
+a mascot of __rtb_masc_medieval_giants__, __rtb_style_wood_cloth_frame_giant_build__, with __rtb_style_wood_cloth_frame_face__
+a mascot of __rtb_masc_medieval_character__, __rtb_style_wood_cloth_frame_carried_build__, with __rtb_style_wood_cloth_frame_face__

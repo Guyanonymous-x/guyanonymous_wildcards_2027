@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a mountain rescue team's red jacket, a helmet and mountain boots, probing the snow with a pole, looking at the pole.
+__f_create_random_woman_short_20up__ The person wears a climber's down jacket, a harness and a helmet, chipping ice with an axe, looking at the ice.
+__m_create_random_man_short_20up__ The person wears a mountain guide's shell jacket, sunglasses and a helmet, standing on the moraine, looking up the glacier.
+__f_create_random_woman_short_20up__ The person wears a glaciologist's down jacket, a wool hat and boots, planting a stake, looking at the ice.
+__m_create_random_man_short_20up__ The person wears a helicopter crew's flight suit and a helmet, signaling to the pilot, looking up at the rotor.
+__f_create_random_woman_short_20up__ The person wears a park ranger's red parka and a wool hat, marking a map, looking at the map.

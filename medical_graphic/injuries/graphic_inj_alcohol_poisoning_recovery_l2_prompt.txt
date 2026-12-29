@@ -1,0 +1,1 @@
+__graphic_inj_view_l2__ __inj_alcohol_poisoning_recovery_name__, __graphic_inj_alcohol_poisoning_recovery_intent_accident__; __inj_alcohol_poisoning_recovery_course__

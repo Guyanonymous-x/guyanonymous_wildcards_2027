@@ -1,0 +1,3 @@
+__rtb_fig_egypt_figure_prompt__
+__rtb_fig_egypt_group_prompt__
+__rtb_fig_egypt_art_prompt__

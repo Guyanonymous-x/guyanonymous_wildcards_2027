@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a naval dress uniform, standing at attention at the rail, looking out to sea.
+__f_create_random_woman_short_20up__ The person wears a naval dress uniform, folding the flag with another sailor, looking at the folds.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, dropping flower petals over the side, looking at the petals on the water.
+__m_create_random_man_short_20up__ The person wears a captain's uniform and cap, reading from a book at the rail, looking down at the page.
+__m_create_random_man_short_20up__ The person wears a dark suit and a black tie under __occasion_funeral_mourning_layer_dressed__, holding the urn at the rail, looking at the water below.
+__m_create_random_man_short_20up__ The person wears a naval uniform, playing a bugle at the stern, looking out over the sea.

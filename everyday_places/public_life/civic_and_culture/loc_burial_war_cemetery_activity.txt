@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, a red poppy pinned to the coat, standing still at a headstone, looking down at the name.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, writing in the register book at the gate, looking down at the page.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, weeding the flower bed along a row of headstones, looking down at the bed.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__ and a red poppy pin, placing a small wooden cross in the grass, looking at the headstone in front of it.
+__m_create_random_man_short_20up__ The person wears a veteran's beret and blazer with medals, saluting at a headstone, looking at the headstone.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, cleaning a white headstone with a soft brush and water, looking at the carved lettering.

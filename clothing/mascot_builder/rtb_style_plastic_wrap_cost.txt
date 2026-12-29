@@ -1,0 +1,5 @@
+__rtb_style_plastic_wrap_cost_1__
+__rtb_style_plastic_wrap_cost_2__
+__rtb_style_plastic_wrap_cost_3__
+__rtb_style_plastic_wrap_cost_4__
+__rtb_style_plastic_wrap_cost_5__

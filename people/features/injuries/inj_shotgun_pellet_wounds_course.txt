@@ -1,0 +1,2 @@
+__inj_shotgun_pellet_wounds_course_untreated__
+__inj_shotgun_pellet_wounds_course_treated__

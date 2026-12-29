@@ -1,0 +1,2 @@
+__graphic_bodyplace_view__ brought out and laid on the ground nearby, covered by __graphic_bodyplace_cover_l2__. __loc_bodyplace_sea_shore_empty_prompt__
+__graphic_bodyplace_view__ zipped into a closed black body bag on a stretcher, ready to be carried away. __loc_bodyplace_sea_shore_empty_prompt__

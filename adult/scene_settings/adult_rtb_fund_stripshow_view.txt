@@ -1,0 +1,5 @@
+Eye-level view from the front row, a 50mm lens.
+Slightly low view from the foot of the stage, a 35mm lens.
+Eye-level view from the middle of the audience, a 70mm lens.
+Slightly high view from the back of the hall, an 85mm lens.
+Eye-level view from a phone held up in the audience, a 26mm phone lens.

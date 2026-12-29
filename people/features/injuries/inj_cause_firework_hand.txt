@@ -1,0 +1,8 @@
+__inj_finger_amputation_name_firework_hand__ from a firework going off in the hand; __inj_finger_amputation_course_firework_hand__
+__inj_finger_amputation_name_firework_hand__ from a firecracker that exploded while held; __inj_finger_amputation_course_firework_hand__
+__inj_partial_thickness_burn_name_firework_hand__ from a firework that went off in the hand; __inj_partial_thickness_burn_course__
+__inj_partial_thickness_burn_name_firework_hand__ from a firework held too long after lighting; __inj_partial_thickness_burn_course__
+__inj_face_burn_singed_name__ from a firework that flared up into the face when lit by hand; __inj_face_burn_singed_course__
+__inj_face_burn_singed_name__ from a hand-held firework that went off close to the face; __inj_face_burn_singed_course__
+__inj_eye_injury_patched_name_firework_hand__ from a firework that went off in the hand close to the face; __inj_eye_injury_patched_course_firework_hand__
+__inj_eye_injury_patched_name_firework_hand__ from a lit firework held near the face bursting; __inj_eye_injury_patched_course_firework_hand__

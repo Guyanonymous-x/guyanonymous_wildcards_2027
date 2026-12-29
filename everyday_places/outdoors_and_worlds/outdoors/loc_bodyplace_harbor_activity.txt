@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears yellow oilskin bib trousers, waterproof fishing overalls, a sweater and rubber boots, unloading crates from a boat, looking at the crate.
+__f_create_random_woman_short_20up__ The person wears a harbor master's navy jacket and cap, walking the quay with a clipboard, looking at the boats.
+__m_create_random_man_short_20up__ The person wears a hooded sweatshirt, jeans and rubber boots, mending a net, looking down at the net.
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, walking along the quay, looking down at the water.
+__m_create_random_man_short_20up__ The person wears a dockworker's high-visibility vest and hard hat, guiding a forklift, looking at the forks.
+__f_create_random_woman_short_20up__ The person wears yellow oilskin bib trousers, a sweater and rubber boots, hosing down the quay, looking at the water from the hose.

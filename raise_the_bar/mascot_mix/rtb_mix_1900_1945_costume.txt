@@ -1,0 +1,49 @@
+a costume of __rtb_subj_any__, made as __rtb_style_papier_mache_head_bighead_build__, with __rtb_style_papier_mache_head_face__
+a costume of __rtb_subj_any__, made as __rtb_style_carton_pierre_giant_build__, with __rtb_style_carton_pierre_face__
+a costume of __rtb_subj_any__, made as __rtb_style_carton_pierre_bighead_build__, with __rtb_style_carton_pierre_face__
+a costume of __rtb_subj_any__, made as __rtb_style_heavy_studio_head_bighead_build__, with __rtb_style_heavy_studio_head_face__
+a costume of __rtb_subj_any__, made as __rtb_style_heavy_studio_head_wholeskin_build__, with __rtb_style_heavy_studio_head_face__
+a figure of __rtb_subj_any__, made as __rtb_style_plaster_prop_notworn_build__, with __rtb_style_plaster_prop_face__
+a costume of __rtb_subj_any__, made as __rtb_style_painted_burlap_wholeskin_build__, with __rtb_style_painted_burlap_face__
+a costume of __rtb_subj_any__, made as __rtb_style_painted_burlap_bighead_build__, with __rtb_style_painted_burlap_face__
+a costume of __rtb_subj_any__, made as __rtb_style_pantomime_skin_twoperson_build__, with __rtb_style_pantomime_skin_face__
+a costume of __rtb_subj_any__, made as __rtb_style_pantomime_skin_wholeskin_build__, with __rtb_style_pantomime_skin_face__
+a costume of __rtb_subj_any__, made as __rtb_style_wood_cloth_frame_giant_build__, with __rtb_style_wood_cloth_frame_face__
+a figure of __rtb_subj_any__, made as __rtb_style_wood_cloth_frame_carried_build__, with __rtb_style_wood_cloth_frame_face__
+a costume of __rtb_subj_any__, made as __rtb_style_ape_suit_wholeskin_build__, with __rtb_style_ape_suit_face__
+a costume of __rtb_subj_any__, made as __rtb_style_crepe_paper_wholeskin_build__, with __rtb_style_crepe_paper_face__
+a costume of __rtb_subj_any__, made as __rtb_style_crepe_paper_headdress_build__
+a costume of __rtb_subj_any__, made as __rtb_style_wet_formed_leather_facemask_build__, with __rtb_style_wet_formed_leather_face__
+a costume of __rtb_subj_any__, made as __rtb_style_wet_formed_leather_helmet_build__
+a costume of __rtb_subj_any__, made as __rtb_style_tin_sheet_metal_wholeskin_build__, with __rtb_style_tin_sheet_metal_face__
+a costume of __rtb_subj_any__, made as __rtb_style_tin_sheet_metal_helmet_build__
+a costume of __rtb_subj_any__, made as __rtb_style_tin_sheet_metal_bighead_build__, with __rtb_style_tin_sheet_metal_face__
+a costume of __rtb_subj_any__, made as __rtb_style_feather_showgirl_headdress_build__
+a costume of __rtb_subj_any__, made as __rtb_style_feed_sack_patchwork_wholeskin_build__, with __rtb_style_feed_sack_patchwork_face__
+a costume of __rtb_subj_any__, made as __rtb_style_feed_sack_patchwork_bighead_build__, with __rtb_style_feed_sack_patchwork_face__
+a costume of __rtb_subj_any__, made as __rtb_style_ghillie_jute_wholeskin_build__, with __rtb_style_ghillie_jute_face__
+a costume of __rtb_subj_any__, made as __rtb_style_newspaper_wholeskin_build__, with __rtb_style_newspaper_face__
+a costume of __rtb_subj_any__, made as __rtb_style_newspaper_bighead_build__, with __rtb_style_newspaper_face__
+a costume of __rtb_subj_any__, made as __rtb_style_newspaper_headdress_build__
+a costume of __rtb_subj_any__, made as __rtb_style_bad_taxidermy_headdress_build__
+a costume of __rtb_subj_any__, made as __rtb_style_bad_taxidermy_bighead_build__, with __rtb_style_bad_taxidermy_face__
+a costume of __rtb_subj_any__, made as __rtb_style_bad_taxidermy_wholeskin_build__, with __rtb_style_bad_taxidermy_face__
+a costume of __rtb_subj_any__, made as __rtb_style_food_wholeskin_build__, with __rtb_style_food_face__
+a costume of __rtb_subj_any__, made as __rtb_style_food_headdress_build__
+a costume of __rtb_subj_any__, made as __rtb_style_playing_cards_wholeskin_build__, with __rtb_style_playing_cards_face__
+a costume of __rtb_subj_any__, made as __rtb_style_playing_cards_headdress_build__
+a costume of __rtb_subj_any__, made as __rtb_style_buttons_wholeskin_build__, with __rtb_style_buttons_face__
+a costume of __rtb_subj_any__, made as __rtb_style_seashells_wholeskin_build__, with __rtb_style_seashells_face__
+a costume of __rtb_subj_any__, made as __rtb_style_seashells_headdress_build__
+a costume of __rtb_subj_any__, made as __rtb_style_sequin_beaded_wholeskin_build__, with __rtb_style_sequin_beaded_face__
+a costume of __rtb_subj_any__, made as __rtb_style_sequin_beaded_headdress_build__
+a costume of __rtb_subj_any__, made as __rtb_style_flower_seed_float_bighead_build__, with __rtb_style_flower_seed_float_face__
+a figure of __rtb_subj_any__, made as __rtb_style_flower_seed_float_carried_build__, with __rtb_style_flower_seed_float_face__
+a figure of __rtb_subj_any__, made as __rtb_style_flower_seed_float_notworn_build__
+a costume of __rtb_subj_any__, made as __rtb_style_corn_husk_cape_build__
+a costume of __rtb_subj_any__, made as __rtb_style_corn_husk_headdress_build__
+a costume of __rtb_subj_any__, made as __rtb_style_corn_husk_wholeskin_build__, with __rtb_style_corn_husk_face__
+a costume of __rtb_subj_any__, made as __rtb_style_sandwich_board_plywood_cape_build__
+a costume of __rtb_subj_any__, made as __rtb_style_sandwich_board_plywood_bighead_build__, with __rtb_style_sandwich_board_plywood_face__
+a costume of __rtb_subj_any__, made as __rtb_style_cotton_batting_wholeskin_build__, with __rtb_style_cotton_batting_face__
+a costume of __rtb_subj_any__, made as __rtb_style_cotton_batting_bighead_build__, with __rtb_style_cotton_batting_face__

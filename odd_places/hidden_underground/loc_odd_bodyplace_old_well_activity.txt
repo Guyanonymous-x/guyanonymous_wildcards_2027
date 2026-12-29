@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears a firefighter's turnout coat, a harness and a helmet, lowering into the shaft, looking down.
+__f_create_random_woman_short_20up__ The person wears a firefighter's turnout coat and helmet, working the rope at the tripod, looking at the rope.
+__m_create_random_man_short_20up__ The person wears a farmer's quilted vest, jeans and rubber boots, leaning over the wall, looking down the shaft.
+__f_create_random_woman_short_20up__ The person wears a police officer's navy uniform, shining a flashlight down the shaft, looking at the water.
+__m_create_random_man_short_20up__ The person wears a well driller's coveralls and a cap, measuring the shaft with a weighted line, looking at the line.
+__f_create_random_woman_short_20up__ The person wears a rescue diver's black drysuit, a waterproof suit sealed at the neck and wrists, and a helmet, sitting on the wall, looking at the opening.

@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_1800s__, digging a grave with a long-handled spade, looking down into the earth.
+__m_create_random_man_short_20up__ The person wears a dark wool frock coat, a waistcoat, knee breeches, wool stockings, buckled shoes and a tricorn hat, reading a headstone with a hand on the stone, looking at the carved name.
+__f_create_random_woman_short_20up__ The person wears a dark wool gown with a white fichu at the neck, a linen cap under a black hood and a long cloak, walking to the church porch with a prayer book, looking ahead to the door.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_1800s__, scything the long grass between the graves, looking at the blade.
+__m_create_random_man_short_20up__ The person wears a parson's black gown, white bands and a black tricorn hat, waiting at the lychgate, looking down the lane.
+__f_create_random_woman_short_20up__ The person wears a dark wool gown with a white fichu at the neck, a linen cap under a black hood and a long cloak, laying a bunch of wild flowers on a grassy grave, looking down at the flowers.

@@ -1,0 +1,1 @@
+The location is a river town after a flood. The layout is __loc_odd_bodyplace_flood_debris_layout__. The ground is __loc_odd_bodyplace_flood_debris_surface__. Details include __loc_odd_bodyplace_flood_debris_detail__. __loc_odd_bodyplace_flood_debris_activity__ __loc_odd_bodyplace_flood_debris_light__

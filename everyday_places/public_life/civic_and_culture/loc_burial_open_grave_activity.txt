@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_today__, digging the last of the grave with a spade, looking down into the hole.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_today__, operating the small excavator, looking at the bucket.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, straightening the green mats around the grave, looking at the edges.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, setting out the folding chairs, looking along the row.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_gravedigger_today__, checking the depth with a measuring stick, looking at the marks.
+__m_create_random_man_short_20up__ The person wears a funeral director's dark suit and tie, testing the lowering straps, looking at the frame.

@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person wears white coveralls, a hood and blue gloves, scraping soil with a trowel, looking at the trowel.
+__f_create_random_woman_short_20up__ The person wears white coveralls and blue gloves, shaking soil through the sieve, looking at the mesh.
+__m_create_random_man_short_20up__ The person wears a police officer's navy uniform, guarding the tape, looking along the path.
+__f_create_random_woman_short_20up__ The person wears a forensic archaeologist's khaki trousers, a fleece and knee pads, measuring with a tape, looking at the tape.
+__m_create_random_man_short_20up__ The person wears a search team's high-visibility vest, pushing a probe rod into the soil, looking at the rod.
+__f_create_random_woman_short_20up__ The person wears a dog handler's green jacket and boots, holding a search dog on a lead, looking at the dog.

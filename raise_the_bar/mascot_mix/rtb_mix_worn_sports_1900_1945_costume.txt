@@ -1,0 +1,47 @@
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_papier_mache_head_bighead_build__, with __rtb_style_papier_mache_head_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_carton_pierre_giant_build__, with __rtb_style_carton_pierre_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_carton_pierre_bighead_build__, with __rtb_style_carton_pierre_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_heavy_studio_head_bighead_build__, with __rtb_style_heavy_studio_head_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_heavy_studio_head_wholeskin_build__, with __rtb_style_heavy_studio_head_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_painted_burlap_wholeskin_build__, with __rtb_style_painted_burlap_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_painted_burlap_bighead_build__, with __rtb_style_painted_burlap_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_pantomime_skin_twoperson_build__, with __rtb_style_pantomime_skin_face__. Inside Zibby are Duane at the front, __rtb_masc_wearer_m__, and Marcus at the back, __rtb_masc_wearer_m__, both hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_pantomime_skin_wholeskin_build__, with __rtb_style_pantomime_skin_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_wood_cloth_frame_giant_build__, with __rtb_style_wood_cloth_frame_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a figure of __rtb_subj_any__, made as __rtb_style_wood_cloth_frame_carried_build__, with __rtb_style_wood_cloth_frame_face__. Carrying Zibby is Duane, __rtb_masc_wearer_m__.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_ape_suit_wholeskin_build__, with __rtb_style_ape_suit_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_crepe_paper_wholeskin_build__, with __rtb_style_crepe_paper_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_crepe_paper_headdress_build__. Wearing Zibby on the head is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_wet_formed_leather_facemask_build__, with __rtb_style_wet_formed_leather_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_wet_formed_leather_helmet_build__. Wearing Zibby is Duane, __rtb_masc_wearer_m__.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_tin_sheet_metal_wholeskin_build__, with __rtb_style_tin_sheet_metal_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_tin_sheet_metal_helmet_build__. Wearing Zibby is Duane, __rtb_masc_wearer_m__.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_tin_sheet_metal_bighead_build__, with __rtb_style_tin_sheet_metal_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_feather_showgirl_headdress_build__. Wearing Zibby on the head is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_feed_sack_patchwork_wholeskin_build__, with __rtb_style_feed_sack_patchwork_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_feed_sack_patchwork_bighead_build__, with __rtb_style_feed_sack_patchwork_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_ghillie_jute_wholeskin_build__, with __rtb_style_ghillie_jute_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_newspaper_wholeskin_build__, with __rtb_style_newspaper_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_newspaper_bighead_build__, with __rtb_style_newspaper_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_newspaper_headdress_build__. Wearing Zibby on the head is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_bad_taxidermy_headdress_build__. Wearing Zibby on the head is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_bad_taxidermy_bighead_build__, with __rtb_style_bad_taxidermy_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_bad_taxidermy_wholeskin_build__, with __rtb_style_bad_taxidermy_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_food_wholeskin_build__, with __rtb_style_food_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_food_headdress_build__. Wearing Zibby on the head is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_playing_cards_wholeskin_build__, with __rtb_style_playing_cards_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_playing_cards_headdress_build__. Wearing Zibby on the head is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_buttons_wholeskin_build__, with __rtb_style_buttons_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_seashells_wholeskin_build__, with __rtb_style_seashells_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_seashells_headdress_build__. Wearing Zibby on the head is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_sequin_beaded_wholeskin_build__, with __rtb_style_sequin_beaded_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_sequin_beaded_headdress_build__. Wearing Zibby on the head is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_flower_seed_float_bighead_build__, with __rtb_style_flower_seed_float_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a figure of __rtb_subj_any__, made as __rtb_style_flower_seed_float_carried_build__, with __rtb_style_flower_seed_float_face__. Carrying Zibby is Duane, __rtb_masc_wearer_m__.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_corn_husk_cape_build__. Wearing Zibby over the shoulders is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_corn_husk_headdress_build__. Wearing Zibby on the head is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_corn_husk_wholeskin_build__, with __rtb_style_corn_husk_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_sandwich_board_plywood_cape_build__. Wearing Zibby over the shoulders is Duane, __rtb_masc_wearer_m__, with Duane's own face showing.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_sandwich_board_plywood_bighead_build__, with __rtb_style_sandwich_board_plywood_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_cotton_batting_wholeskin_build__, with __rtb_style_cotton_batting_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.
+Zibby is a costume of __rtb_subj_any__, made as __rtb_style_cotton_batting_bighead_build__, with __rtb_style_cotton_batting_face__. Inside Zibby is Duane, __rtb_masc_wearer_m__, hidden from view.

@@ -1,0 +1,8 @@
+__inj_contusion_body_name__ from a fall from a ladder; __inj_contusion_body_course__
+__inj_contusion_body_name__ from striking the rungs in a fall from a ladder; __inj_contusion_body_course__
+__inj_wrist_fracture_name__ from a fall from a stepladder onto an outstretched hand; __inj_wrist_fracture_course__
+__inj_wrist_fracture_name__ from a fall from a ladder, landing on the hand; __inj_wrist_fracture_course__
+__inj_heel_fracture_name__ from a fall from a ladder, landing on the heel; __inj_heel_fracture_course__
+__inj_heel_fracture_name__ from a fall as a ladder slid out, the heel striking the ground first; __inj_heel_fracture_course__
+__inj_rib_fracture_name_fall_ladder__ from a fall from a ladder onto hard ground; __inj_rib_fracture_course__
+__inj_rib_fracture_name_fall_ladder__ from a fall from a ladder across a railing; __inj_rib_fracture_course__

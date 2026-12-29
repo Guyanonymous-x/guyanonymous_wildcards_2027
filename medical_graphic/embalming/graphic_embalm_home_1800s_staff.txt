@@ -1,0 +1,4 @@
+__m_create_random_man_short_20up__ The person is a traveling embalmer in __wear_deathcare_embalmer_1800s__, unpacking a black leather bag.
+__m_create_random_man_short_20up__ The person is an undertaker in __wear_deathcare_funeral_director_1800s__, unfolding a wicker cooling board.
+__f_create_random_woman_short_20up__ The person is a lady assistant of the undertaker in __wear_deathcare_funeral_director_1800s_women__, laying out towels on the washstand.
+__m_create_random_man_short_20up__ The person is a traveling embalmer in __wear_deathcare_embalmer_1800s__, hanging a glass bottle from the picture rail.

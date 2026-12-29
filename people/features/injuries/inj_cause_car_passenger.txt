@@ -1,0 +1,12 @@
+__inj_contusion_face_name__ from the airbag in a car crash, as a passenger; __inj_contusion_face_course__
+__inj_contusion_face_name__ from striking the inside of the car in a crash, as a passenger; __inj_contusion_face_course__
+__inj_contusion_body_name_car_passenger__ from striking the door in a car crash, as a passenger; __inj_contusion_body_course__
+__inj_contusion_body_name_car_passenger__ from the force of a car crash, as a passenger; __inj_contusion_body_course__
+__inj_seatbelt_contusion_name__ from the seat belt in a car crash, as a passenger; __inj_seatbelt_contusion_course__
+__inj_seatbelt_contusion_name__ from the seat belt holding a passenger back in the sudden stop of a crash; __inj_seatbelt_contusion_course__
+__inj_laceration_scalp_name_car_passenger__ from a car crash, as a passenger; __inj_laceration_scalp_course__
+__inj_laceration_scalp_name_car_passenger__ from the head striking the frame of the car in a crash, as a passenger; __inj_laceration_scalp_course__
+__inj_laceration_face_name__ from striking the dashboard in a car crash, as a passenger; __inj_laceration_face_course__
+__inj_laceration_face_name__ from a car crash, as a passenger; __inj_laceration_face_course__
+__inj_airbag_abrasion_name__ from the airbag in a car crash, as a front-seat passenger; __inj_airbag_abrasion_course__
+__inj_airbag_abrasion_name__ from the dashboard airbag going off in a crash, as a passenger; __inj_airbag_abrasion_course__

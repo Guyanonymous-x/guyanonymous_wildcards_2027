@@ -1,0 +1,6 @@
+__m_create_random_man_short_20up__ The person is a mortuary keeper in __wear_deathcare_morgue_attendant_1800s__, unlocking the heavy door of the dead-house.
+__m_create_random_man_short_20up__ The person is a parish surgeon in __wear_deathcare_forensic_pathologist_1800s__, setting out instruments on the shelf for a post-mortem ordered by the coroner.
+__m_create_random_man_short_20up__ The person is a mortuary keeper in __wear_deathcare_morgue_attendant_1800s__, scrubbing the stone slab with a brush and a bucket.
+__f_create_random_woman_short_20up__ The person is a medical student in __wear_deathcare_anatomist_1800s_women__, writing notes in a ledger beside the slab.
+__m_create_random_man_short_20up__ The person is a police photographer in __wear_deathcare_police_photographer_1800s__, setting up a large wooden plate camera on a tripod.
+__m_create_random_man_short_20up__ The person is a hospital surgeon in __wear_deathcare_anatomist_1800s__, rolling up the sleeves before the post-mortem.

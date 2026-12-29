@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person is a forensic pathologist in __wear_deathcare_forensic_pathologist_today_women__, reviewing the case file on the monitor.
+__m_create_random_man_short_20up__ The person is a forensic pathologist in __wear_deathcare_forensic_pathologist_today__, pulling on a second pair of gloves.
+__f_create_random_woman_short_20up__ The person is an autopsy technician in __wear_deathcare_autopsy_technician_today__, scanning a barcode tag with a handheld reader.
+__m_create_random_man_short_20up__ The person is a morgue attendant in __wear_deathcare_morgue_attendant_today__, pushing a steel gurney through a swing door.
+__f_create_random_woman_short_20up__ The person is a forensic photographer in __wear_deathcare_police_photographer_today__, checking the settings on a digital camera.
+__f_create_random_woman_short_20up__ The person is a medicolegal death investigator in __wear_deathcare_death_investigator_today_women__, writing notes on a tablet.

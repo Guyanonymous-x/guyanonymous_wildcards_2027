@@ -1,0 +1,7 @@
+a costume of __rtb_subj_any__, made as __rtb_style_modern_pro_wholeskin_build__, with __rtb_style_modern_pro_face__
+a costume of __rtb_subj_any__, made as __rtb_style_modern_pro_bighead_build__, with __rtb_style_modern_pro_face__
+a costume of __rtb_subj_any__, made as __rtb_style_plush_wholeskin_build__, with __rtb_style_plush_face__
+a costume of __rtb_subj_any__, made as __rtb_style_plush_bighead_build__, with __rtb_style_plush_face__
+a costume of __rtb_subj_any__, made as __rtb_style_fiberglass_shell_bighead_build__, with __rtb_style_fiberglass_shell_face__
+a costume of __rtb_subj_any__, made as __rtb_style_fiberglass_shell_helmet_build__
+a figure of __rtb_subj_any__, made as __rtb_style_fiberglass_shell_notworn_build__

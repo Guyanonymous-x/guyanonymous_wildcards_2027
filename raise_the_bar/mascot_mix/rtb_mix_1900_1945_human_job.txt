@@ -1,0 +1,91 @@
+a big cartoon human mascot of a nurse, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_nurse_1900_1945__
+a big cartoon human mascot of a surgeon, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_surgeon_1900_1945__
+a big cartoon human mascot of a general practitioner, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_general_practitioner_1900_1945__
+a big cartoon human mascot of a dentist, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_dentist_1900_1945__
+a big cartoon human mascot of a pharmacist, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_pharmacist_1900_1945__
+a big cartoon human mascot of a physiotherapist, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_physiotherapist_1900_1945__
+a big cartoon human mascot of a veterinarian, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_veterinarian_1900_1945__
+a big cartoon human mascot of a midwife, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_midwife_1900_1945__
+a big cartoon human mascot of a radiographer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_radiographer_1900_1945__
+a big cartoon human mascot of an electrician, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_electrician_1900_1945__
+a big cartoon human mascot of a plumber, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_plumber_1900_1945__
+a big cartoon human mascot of a carpenter, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_carpenter_1900_1945__
+a big cartoon human mascot of a bricklayer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_bricklayer_1900_1945__
+a big cartoon human mascot of a welder, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_welder_1900_1945__
+a big cartoon human mascot of a painter and decorator, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_painter_and_decorator_1900_1945__
+a big cartoon human mascot of a mechanic, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_mechanic_1900_1945__
+a big cartoon human mascot of a roofer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_roofer_1900_1945__
+a big cartoon human mascot of a mason, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_mason_1900_1945__
+a big cartoon human mascot of a glazier, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_glazier_1900_1945__
+a big cartoon human mascot of a miner, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_miner_1900_1945__
+a big cartoon human mascot of a farmer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_farmer_1900_1945__
+a big cartoon human mascot of a fisher, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_fisher_1900_1945__
+a big cartoon human mascot of a forester, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_forester_1900_1945__
+a big cartoon human mascot of a chef, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_chef_1900_1945__
+a big cartoon human mascot of a baker, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_baker_1900_1945__
+a big cartoon human mascot of a butcher, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_butcher_1900_1945__
+a big cartoon human mascot of a barista, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_barista_1900_1945__
+a big cartoon human mascot of a barber, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_barber_1900_1945__
+a big cartoon human mascot of a hairdresser, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_hairdresser_1900_1945__
+a big cartoon human mascot of a tailor, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_tailor_1900_1945__
+a big cartoon human mascot of a cobbler, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_cobbler_1900_1945__
+a big cartoon human mascot of a police officer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_police_officer_1900_1945__
+a big cartoon human mascot of a firefighter, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_firefighter_1900_1945__
+a big cartoon human mascot of a soldier, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_soldier_1900_1945__
+a big cartoon human mascot of a lifeguard, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_lifeguard_1900_1945__
+a big cartoon human mascot of a postal worker, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_postal_worker_1900_1945__
+a big cartoon human mascot of a bus driver, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_bus_driver_1900_1945__
+a big cartoon human mascot of a train conductor, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_train_conductor_1900_1945__
+a big cartoon human mascot of a pilot, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_pilot_1900_1945__
+a big cartoon human mascot of an air traffic controller, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_air_traffic_controller_1900_1945__
+a big cartoon human mascot of a judge, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_judge_1900_1945__
+a big cartoon human mascot of a lawyer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_lawyer_1900_1945__
+a big cartoon human mascot of a politician, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_politician_1900_1945__
+a big cartoon human mascot of a librarian, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_librarian_1900_1945__
+a big cartoon human mascot of a teacher, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_teacher_1900_1945__
+a big cartoon human mascot of a professor, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_professor_1900_1945__
+a big cartoon human mascot of a social worker, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_social_worker_1900_1945__
+a big cartoon human mascot of a coach, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_coach_1900_1945__
+a big cartoon human mascot of an accountant, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_accountant_1900_1945__
+a big cartoon human mascot of an architect, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_architect_1900_1945__
+a big cartoon human mascot of an engineer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_engineer_1900_1945__
+a big cartoon human mascot of a scientist, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_scientist_1900_1945__
+a big cartoon human mascot of a journalist, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_journalist_1900_1945__
+a big cartoon human mascot of a photographer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_photographer_1900_1945__
+a big cartoon human mascot of a graphic designer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_graphic_designer_1900_1945__
+a big cartoon human mascot of a receptionist, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_receptionist_1900_1945__
+a big cartoon human mascot of a bank teller, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_bank_teller_1900_1945__
+a big cartoon human mascot of a secretary, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_secretary_1900_1945__
+a big cartoon human mascot of a travel agent, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_travel_agent_1900_1945__
+a big cartoon human mascot of a real estate agent, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_real_estate_agent_1900_1945__
+a big cartoon human mascot of an interpreter, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_interpreter_1900_1945__
+a big cartoon human mascot of a painter, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_painter_1900_1945__
+a big cartoon human mascot of a sculptor, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_sculptor_1900_1945__
+a big cartoon human mascot of a potter, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_potter_1900_1945__
+a big cartoon human mascot of a musician, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_musician_1900_1945__
+a big cartoon human mascot of a singer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_singer_1900_1945__
+a big cartoon human mascot of a dancer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_dancer_1900_1945__
+a big cartoon human mascot of an actor, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_actor_1900_1945__
+a big cartoon human mascot of a magician, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_magician_1900_1945__
+a big cartoon human mascot of a circus performer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_circus_performer_1900_1945__
+a big cartoon human mascot of a film director, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_film_director_1900_1945__
+a big cartoon human mascot of a writer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_writer_1900_1945__
+a big cartoon human mascot of a fashion designer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_fashion_designer_1900_1945__
+a big cartoon human mascot of a jeweller, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_jeweller_1900_1945__
+a big cartoon human mascot of a florist, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_florist_1900_1945__
+a big cartoon human mascot of a tattoo artist, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_tattoo_artist_1900_1945__
+a big cartoon human mascot of a chocolatier, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_chocolatier_1900_1945__
+a big cartoon human mascot of a taxi driver, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_taxi_driver_1900_1945__
+a big cartoon human mascot of a waiter, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_waiter_1900_1945__
+a big cartoon human mascot of a hotel concierge, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_hotel_concierge_1900_1945__
+a big cartoon human mascot of a flight attendant, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_flight_attendant_1900_1945__
+a big cartoon human mascot of a cleaner, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_cleaner_1900_1945__
+a big cartoon human mascot of a security guard, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_security_guard_1900_1945__
+a big cartoon human mascot of a shop assistant, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_shop_assistant_1900_1945__
+a big cartoon human mascot of a market trader, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_market_trader_1900_1945__
+a big cartoon human mascot of a street musician, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_street_musician_1900_1945__
+a big cartoon human mascot of a delivery rider, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_delivery_rider_1900_1945__
+a big cartoon human mascot of a tour guide, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_tour_guide_1900_1945__
+a big cartoon human mascot of a gardener, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_gardener_1900_1945__
+a big cartoon human mascot of a childminder, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_childminder_1900_1945__
+a big cartoon human mascot of a carer, __rtb_masc_1900_1945_build_bighead__, wearing __rtb_jobwear_carer_1900_1945__

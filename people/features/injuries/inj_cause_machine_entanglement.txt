@@ -1,0 +1,8 @@
+__inj_scalp_avulsion_grafted_name__ from hair caught in a spinning drill press; __inj_scalp_avulsion_grafted_course__
+__inj_scalp_avulsion_grafted_name__ from hair wound into a spinning farm machine shaft; __inj_scalp_avulsion_grafted_course__
+__inj_finger_amputation_name__ from a glove caught in a turning machine; __inj_finger_amputation_course_machine_entanglement__
+__inj_finger_amputation_name__ from a hand pulled into a belt drive; __inj_finger_amputation_course_machine_entanglement__
+__inj_degloving_grafted_name_machine_entanglement__ from a hand and arm drawn into the rollers of a conveyor; __inj_degloving_grafted_course__
+__inj_degloving_grafted_name_machine_entanglement__ from a sleeve caught on a turning farm machine shaft, the arm wound in with it; __inj_degloving_grafted_course__
+__inj_hand_crush_name__ from a hand drawn between the rollers of a machine; __inj_hand_crush_course__
+__inj_hand_crush_name__ from a hand caught in the belt and pulley of a machine; __inj_hand_crush_course__

@@ -1,0 +1,1 @@
+The location is a wooded area, __loc_bodyplace_woods_layout__. The ground is __loc_bodyplace_woods_surface__. Details include __loc_bodyplace_woods_detail__. __loc_bodyplace_woods_light__

@@ -1,0 +1,6 @@
+__f_create_random_woman_short_20up__ The person wears __f_outfit_casual_mixed__, walking the mown path through the meadow, looking at the wild flowers.
+__m_create_random_man_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, planting a young tree with a spade, looking down at the hole.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, sitting on the log bench, looking out over the meadow.
+__f_create_random_woman_short_20up__ The person wears __occasion_funeral_mourning_onepiece_dressed__, scattering wild flower seed on a mound, looking at the seed falling to the ground.
+__m_create_random_man_short_20up__ The person wears __m_outfit_casual_mixed__, reading a small oak plaque on a post, looking closely at the carved name.
+__f_create_random_woman_short_20up__ The person wears __wear_deathcare_cemetery_staff_today__, guiding a visitor along the path with a GPS handset, looking at the screen.

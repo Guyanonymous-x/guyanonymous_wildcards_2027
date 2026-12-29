@@ -1,0 +1,1 @@
+The location is a monumental cemetery of sculpted tombs, __loc_burial_monumental_layout__. The ground is __loc_burial_monumental_surface__. Details include __loc_burial_monumental_detail__. __loc_burial_monumental_light__

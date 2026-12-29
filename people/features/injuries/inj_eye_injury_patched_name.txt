@@ -1,0 +1,8 @@
+an eye injury, blunt trauma to the eyeball and the lids around it, to the right eye
+an eye injury, blunt trauma to the eyeball and the lids around it, to the left eye
+a closed-globe eye injury, the eyeball injured by a blow, its wall intact, to the right eye
+a closed-globe eye injury, the eyeball damaged by a blow, its wall intact, to the left eye
+ocular trauma, an injury to the eye itself and the soft tissue around it, to the left eye
+ocular trauma, an injury to the eye itself and the soft tissue around it, to the right eye
+an injured eye, the eyeball struck hard, on the right side of the face
+an injured eye, the eyeball struck hard, on the left side of the face

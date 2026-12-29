@@ -1,0 +1,95 @@
+a big cartoon human mascot of a nurse, __rtb_masc_today_china_build_bighead__, wearing __job_nurse_outfit__
+a big cartoon human mascot of a surgeon, __rtb_masc_today_china_build_bighead__, wearing __job_surgeon_outfit__
+a big cartoon human mascot of a general practitioner, __rtb_masc_today_china_build_bighead__, wearing __job_general_practitioner_outfit__
+a big cartoon human mascot of a dentist, __rtb_masc_today_china_build_bighead__, wearing __job_dentist_outfit__
+a big cartoon human mascot of a paramedic, __rtb_masc_today_china_build_bighead__, wearing __job_paramedic_outfit__
+a big cartoon human mascot of a pharmacist, __rtb_masc_today_china_build_bighead__, wearing __job_pharmacist_outfit__
+a big cartoon human mascot of a physiotherapist, __rtb_masc_today_china_build_bighead__, wearing __job_physiotherapist_outfit__
+a big cartoon human mascot of a veterinarian, __rtb_masc_today_china_build_bighead__, wearing __job_veterinarian_outfit__
+a big cartoon human mascot of a midwife, __rtb_masc_today_china_build_bighead__, wearing __job_midwife_outfit__
+a big cartoon human mascot of a radiographer, __rtb_masc_today_china_build_bighead__, wearing __job_radiographer_outfit__
+a big cartoon human mascot of an electrician, __rtb_masc_today_china_build_bighead__, wearing __job_electrician_outfit__
+a big cartoon human mascot of a plumber, __rtb_masc_today_china_build_bighead__, wearing __job_plumber_outfit__
+a big cartoon human mascot of a carpenter, __rtb_masc_today_china_build_bighead__, wearing __job_carpenter_outfit__
+a big cartoon human mascot of a bricklayer, __rtb_masc_today_china_build_bighead__, wearing __job_bricklayer_outfit__
+a big cartoon human mascot of a welder, __rtb_masc_today_china_build_bighead__, wearing __job_welder_outfit__
+a big cartoon human mascot of a painter and decorator, __rtb_masc_today_china_build_bighead__, wearing __job_painter_and_decorator_outfit__
+a big cartoon human mascot of a mechanic, __rtb_masc_today_china_build_bighead__, wearing __job_mechanic_outfit__
+a big cartoon human mascot of a roofer, __rtb_masc_today_china_build_bighead__, wearing __job_roofer_outfit__
+a big cartoon human mascot of a mason, __rtb_masc_today_china_build_bighead__, wearing __job_mason_outfit__
+a big cartoon human mascot of a glazier, __rtb_masc_today_china_build_bighead__, wearing __job_glazier_outfit__
+a big cartoon human mascot of a miner, __rtb_masc_today_china_build_bighead__, wearing __job_miner_outfit__
+a big cartoon human mascot of a farmer, __rtb_masc_today_china_build_bighead__, wearing __job_farmer_outfit__
+a big cartoon human mascot of a fisher, __rtb_masc_today_china_build_bighead__, wearing __job_fisher_outfit__
+a big cartoon human mascot of a forester, __rtb_masc_today_china_build_bighead__, wearing __job_forester_outfit__
+a big cartoon human mascot of a chef, __rtb_masc_today_china_build_bighead__, wearing __job_chef_outfit__
+a big cartoon human mascot of a baker, __rtb_masc_today_china_build_bighead__, wearing __job_baker_outfit__
+a big cartoon human mascot of a butcher, __rtb_masc_today_china_build_bighead__, wearing __job_butcher_outfit__
+a big cartoon human mascot of a barista, __rtb_masc_today_china_build_bighead__, wearing __job_barista_outfit__
+a big cartoon human mascot of a barber, __rtb_masc_today_china_build_bighead__, wearing __job_barber_outfit__
+a big cartoon human mascot of a hairdresser, __rtb_masc_today_china_build_bighead__, wearing __job_hairdresser_outfit__
+a big cartoon human mascot of a tailor, __rtb_masc_today_china_build_bighead__, wearing __job_tailor_outfit__
+a big cartoon human mascot of a cobbler, __rtb_masc_today_china_build_bighead__, wearing __job_cobbler_outfit__
+a big cartoon human mascot of a police officer, __rtb_masc_today_china_build_bighead__, wearing __job_police_officer_outfit__
+a big cartoon human mascot of a firefighter, __rtb_masc_today_china_build_bighead__, wearing __job_firefighter_outfit__
+a big cartoon human mascot of a soldier, __rtb_masc_today_china_build_bighead__, wearing __job_soldier_outfit__
+a big cartoon human mascot of a lifeguard, __rtb_masc_today_china_build_bighead__, wearing __job_lifeguard_outfit__
+a big cartoon human mascot of a postal worker, __rtb_masc_today_china_build_bighead__, wearing __job_postal_worker_outfit__
+a big cartoon human mascot of a bus driver, __rtb_masc_today_china_build_bighead__, wearing __job_bus_driver_outfit__
+a big cartoon human mascot of a train conductor, __rtb_masc_today_china_build_bighead__, wearing __job_train_conductor_outfit__
+a big cartoon human mascot of a pilot, __rtb_masc_today_china_build_bighead__, wearing __job_pilot_outfit__
+a big cartoon human mascot of an air traffic controller, __rtb_masc_today_china_build_bighead__, wearing __job_air_traffic_controller_outfit__
+a big cartoon human mascot of a judge, __rtb_masc_today_china_build_bighead__, wearing __job_judge_outfit__
+a big cartoon human mascot of a lawyer, __rtb_masc_today_china_build_bighead__, wearing __job_lawyer_outfit__
+a big cartoon human mascot of a politician, __rtb_masc_today_china_build_bighead__, wearing __job_politician_outfit__
+a big cartoon human mascot of a librarian, __rtb_masc_today_china_build_bighead__, wearing __job_librarian_outfit__
+a big cartoon human mascot of a teacher, __rtb_masc_today_china_build_bighead__, wearing __job_teacher_outfit__
+a big cartoon human mascot of a professor, __rtb_masc_today_china_build_bighead__, wearing __job_professor_outfit__
+a big cartoon human mascot of a social worker, __rtb_masc_today_china_build_bighead__, wearing __job_social_worker_outfit__
+a big cartoon human mascot of a coach, __rtb_masc_today_china_build_bighead__, wearing __job_coach_outfit__
+a big cartoon human mascot of an accountant, __rtb_masc_today_china_build_bighead__, wearing __job_accountant_outfit__
+a big cartoon human mascot of a software developer, __rtb_masc_today_china_build_bighead__, wearing __job_software_developer_outfit__
+a big cartoon human mascot of an architect, __rtb_masc_today_china_build_bighead__, wearing __job_architect_outfit__
+a big cartoon human mascot of an engineer, __rtb_masc_today_china_build_bighead__, wearing __job_engineer_outfit__
+a big cartoon human mascot of a scientist, __rtb_masc_today_china_build_bighead__, wearing __job_scientist_outfit__
+a big cartoon human mascot of a journalist, __rtb_masc_today_china_build_bighead__, wearing __job_journalist_outfit__
+a big cartoon human mascot of a photographer, __rtb_masc_today_china_build_bighead__, wearing __job_photographer_outfit__
+a big cartoon human mascot of a graphic designer, __rtb_masc_today_china_build_bighead__, wearing __job_graphic_designer_outfit__
+a big cartoon human mascot of a receptionist, __rtb_masc_today_china_build_bighead__, wearing __job_receptionist_outfit__
+a big cartoon human mascot of a bank teller, __rtb_masc_today_china_build_bighead__, wearing __job_bank_teller_outfit__
+a big cartoon human mascot of a secretary, __rtb_masc_today_china_build_bighead__, wearing __job_secretary_outfit__
+a big cartoon human mascot of a travel agent, __rtb_masc_today_china_build_bighead__, wearing __job_travel_agent_outfit__
+a big cartoon human mascot of a call centre agent, __rtb_masc_today_china_build_bighead__, wearing __job_call_centre_agent_outfit__
+a big cartoon human mascot of a real estate agent, __rtb_masc_today_china_build_bighead__, wearing __job_real_estate_agent_outfit__
+a big cartoon human mascot of an interpreter, __rtb_masc_today_china_build_bighead__, wearing __job_interpreter_outfit__
+a big cartoon human mascot of a painter, __rtb_masc_today_china_build_bighead__, wearing __job_painter_outfit__
+a big cartoon human mascot of a sculptor, __rtb_masc_today_china_build_bighead__, wearing __job_sculptor_outfit__
+a big cartoon human mascot of a potter, __rtb_masc_today_china_build_bighead__, wearing __job_potter_outfit__
+a big cartoon human mascot of a musician, __rtb_masc_today_china_build_bighead__, wearing __job_musician_outfit__
+a big cartoon human mascot of a singer, __rtb_masc_today_china_build_bighead__, wearing __job_singer_outfit__
+a big cartoon human mascot of a dancer, __rtb_masc_today_china_build_bighead__, wearing __job_dancer_outfit__
+a big cartoon human mascot of an actor, __rtb_masc_today_china_build_bighead__, wearing __job_actor_outfit__
+a big cartoon human mascot of a magician, __rtb_masc_today_china_build_bighead__, wearing __job_magician_outfit__
+a big cartoon human mascot of a circus performer, __rtb_masc_today_china_build_bighead__, wearing __job_circus_performer_outfit__
+a big cartoon human mascot of a film director, __rtb_masc_today_china_build_bighead__, wearing __job_film_director_outfit__
+a big cartoon human mascot of a writer, __rtb_masc_today_china_build_bighead__, wearing __job_writer_outfit__
+a big cartoon human mascot of a fashion designer, __rtb_masc_today_china_build_bighead__, wearing __job_fashion_designer_outfit__
+a big cartoon human mascot of a jeweller, __rtb_masc_today_china_build_bighead__, wearing __job_jeweller_outfit__
+a big cartoon human mascot of a florist, __rtb_masc_today_china_build_bighead__, wearing __job_florist_outfit__
+a big cartoon human mascot of a tattoo artist, __rtb_masc_today_china_build_bighead__, wearing __job_tattoo_artist_outfit__
+a big cartoon human mascot of a chocolatier, __rtb_masc_today_china_build_bighead__, wearing __job_chocolatier_outfit__
+a big cartoon human mascot of a taxi driver, __rtb_masc_today_china_build_bighead__, wearing __job_taxi_driver_outfit__
+a big cartoon human mascot of a waiter, __rtb_masc_today_china_build_bighead__, wearing __job_waiter_outfit__
+a big cartoon human mascot of a hotel concierge, __rtb_masc_today_china_build_bighead__, wearing __job_hotel_concierge_outfit__
+a big cartoon human mascot of a flight attendant, __rtb_masc_today_china_build_bighead__, wearing __job_flight_attendant_outfit__
+a big cartoon human mascot of a cleaner, __rtb_masc_today_china_build_bighead__, wearing __job_cleaner_outfit__
+a big cartoon human mascot of a security guard, __rtb_masc_today_china_build_bighead__, wearing __job_security_guard_outfit__
+a big cartoon human mascot of a shop assistant, __rtb_masc_today_china_build_bighead__, wearing __job_shop_assistant_outfit__
+a big cartoon human mascot of a market trader, __rtb_masc_today_china_build_bighead__, wearing __job_market_trader_outfit__
+a big cartoon human mascot of a street musician, __rtb_masc_today_china_build_bighead__, wearing __job_street_musician_outfit__
+a big cartoon human mascot of a delivery rider, __rtb_masc_today_china_build_bighead__, wearing __job_delivery_rider_outfit__
+a big cartoon human mascot of a dog walker, __rtb_masc_today_china_build_bighead__, wearing __job_dog_walker_outfit__
+a big cartoon human mascot of a tour guide, __rtb_masc_today_china_build_bighead__, wearing __job_tour_guide_outfit__
+a big cartoon human mascot of a gardener, __rtb_masc_today_china_build_bighead__, wearing __job_gardener_outfit__
+a big cartoon human mascot of a childminder, __rtb_masc_today_china_build_bighead__, wearing __job_childminder_outfit__
+a big cartoon human mascot of a carer, __rtb_masc_today_china_build_bighead__, wearing __job_carer_outfit__

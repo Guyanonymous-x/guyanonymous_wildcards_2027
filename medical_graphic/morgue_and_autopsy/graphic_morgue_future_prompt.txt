@@ -1,0 +1,4 @@
+__graphic_morgue_future_l1_prompt__
+__graphic_morgue_future_l2_prompt__
+__graphic_morgue_future_l3_prompt__
+__graphic_morgue_future_l4_prompt__
